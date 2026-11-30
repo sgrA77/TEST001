@@ -1,200 +1,241 @@
 {
  "version": 2,
- "data_as_of": "2026-11-25 미국 장 마감(11/26 휴장, 11/27 단축거래 전)",
+ "data_as_of": "2026-11-30 미국 장 마감",
  "market_view": {
-  "label": "Bearish",
-  "summary": "11/25 종가 기준 S&P 500 -0.25%(7,182.78)·나스닥 -0.62%(23,585.80)로 장중 -3.2%·-4.6% 낙폭을 대부분 만회했고, 다우는 +0.33%로 이틀 연속 50,000선 위에서 마감했다. 다만 나스닥100은 장중 10월 고점 대비 정확히 -20%를 찍었고 S&P 500은 10/6 고점 대비 -10%, 최근 10거래일 중 9일 하락이다. 근원 PCE 3.3% 상회로 12월 인상 확률은 94~99%로 반영됐다.",
-  "ai_line": "Nvidia -3.91%($149.30, 장중 -9% 이상), Oracle -5.1%로 52주 신저가: 은행권의 AI 데이터센터 대출 매각과 CoreWeave·Oracle CDS 급등이 부담",
+  "label": "Neutral",
+  "summary": "추수감사절 주간에 S&P 500 +5.6%·나스닥 +6.7%로 2025년 4월 이후 최고의 한 주를 보냈고, 11/30에도 S&P +0.65%(7,344.70)·나스닥 +1.45%(24,479.21)로 마감했다. 다만 11월 전체로는 S&P -3.1%·나스닥 -3.8%이고, 12/9 FOMC 25bp 인상 확률은 예측시장 기준 94~95%로 부담이 여전하다.",
+  "ai_line": "메모리(Micron·SK hynix)·Broadcom이 반도체 반등을 이끌고 Anthropic이 약 +10%로 100달러를 회복했지만, Nvidia는 보합권이며 11월 -25% 이상 하락했다.",
   "src": [
    "s1",
    "s2",
    "s3",
-   "s4"
+   "s4",
+   "s7"
   ]
  },
  "key_changes": [
   {
-   "title": "종가 확정: 나스닥 장중 -4.6% → -0.62%, 다우 +0.33%로 반전",
-   "detail": "다우는 장중 1,100포인트 넘게 빠졌다가 플러스로 마감했고 7개 섹터가 상승, 동일가중 S&P는 3일 연속 올랐다. 낙폭은 AI 반도체·소프트웨어에 집중됐다.",
+   "title": "추수감사절 주간 반등: 나스닥 주간 +6.7%, S&P +5.6%",
+   "detail": "11/27 단축거래일에 나스닥 +2.3%·다우 +1.2%·S&P +1.6%로 11개 업종이 모두 올랐고, VIX는 22.81로 내려왔다.",
    "importance": "HIGH",
    "src": [
-    "s2",
     "s3",
     "s4"
    ]
   },
   {
-   "title": "WSJ: 기밀 브리핑서 '중국 정보기관 지시 증거 없음' → 기술주 낙폭 축소",
-   "detail": "미 당국자들이 의회 측에 황 사건 관련 중국 인사가 정보기관 지시로 황을 감시했다는 증거가 없다고 보고했다는 보도 후 기술주가 낙폭을 줄였다. Nvidia는 장중 -9% 이상에서 -3.9%로 마감했다.",
-   "importance": "HIGH",
+   "title": "11/30 나스닥 +1.45%로 11월 마감, 월간은 S&P -3.1%·나스닥 -3.8%",
+   "detail": "11월은 2025년 4월 이후 가장 변동성이 큰 달이었고, 나스닥은 7개월 연속 상승을 멈췄다. 10년물은 4.92%로 소폭 하락했다.",
+   "importance": "MEDIUM",
    "src": [
+    "s1",
     "s2"
    ]
   },
   {
-   "title": "10년물 4.84%로 8거래일 연속 하락(12일 전 5.174%)",
-   "detail": "인플레 상회에도 장기금리는 장중 4.80% 아래까지 내려가 주식 반등을 도왔다.",
-   "importance": "MEDIUM",
+   "title": "Anthropic, 차기 모델 사전학습 1월로 연기·5원칙 입법 제안: ANT 약 +10%",
+   "detail": "아모데이는 위험평가·의무 테스트·개발 '속도 제한' 등 프런티어 AI 연방 입법 5원칙을 제안하고 사전학습을 최소 6주 미뤘다. ANT는 100.76달러로 상장 후 처음 100달러 위에서 마감했다.",
+   "importance": "HIGH",
    "src": [
-    "s3",
+    "s5",
+    "s6",
     "s1"
    ]
   },
   {
-   "title": "브렌트유 +3.5%(94.61달러): 후티, 사우디 최대 정유시설 공격 주장",
-   "detail": "WTI도 +2%로 83.68달러에 마감했다. 인플레 상회와 겹쳐 금리 인상 부담을 키운다.",
+   "title": "AI 암호 해독 추측에 사이버보안주 급등(PANW +10.1%, NET +11.8%)",
+   "detail": "Anthropic의 양자내성암호(ML-KEM) 관련 발표 계획 보도가 계기였으며, 즉각적 위협은 아니라는 반론도 함께 나왔다.",
    "importance": "MEDIUM",
    "src": [
-    "s3",
-    "s2"
+    "s1",
+    "s2",
+    "s6"
    ]
   }
  ],
  "issues": [
   {
-   "title": "AI 반도체 급락과 하루 단위 급등락 지속",
-   "detail": "Nvidia는 11/25 장중 -9% 이상에서 -3.91%로 마감, 거래량은 3개월 평균의 약 2배였다. 나스닥100은 장중 약세장 문턱(-20%)을 찍고 반등했다.",
+   "title": "AI 반도체 반등 시도: 메모리·Broadcom 주도, Nvidia는 보합권",
+   "detail": "전주 2001년 이후 최악의 한 주를 보낸 반도체가 메모리 중심으로 반등했지만, Nvidia는 11월 -25% 이상 하락 후 회복이 더디다. Morgan Stanley는 최선호 칩주를 Nvidia에서 Broadcom으로 바꿨다(2차 보도).",
    "tag": "지속",
-   "trend": "steady",
+   "trend": "down",
+   "importance": "HIGH",
+   "src": [
+    "s4",
+    "s2",
+    "s1"
+   ]
+  },
+  {
+   "title": "Nvidia 의회 증언: 12/1 하원 비공개·12/3 상원 은행위 공개 질의",
+   "detail": "Nvidia는 수출통제·국가안보 준법을 강화하고 해외 클라우드에 칩 위치 추적 도구 사용을 요구했다. 황의 증언 내용이 기술주 방향을 가를 변수로 꼽힌다.",
+   "tag": "신규",
+   "trend": "up",
    "importance": "HIGH",
    "src": [
     "s1",
-    "s2",
-    "s3"
-   ]
-  },
-  {
-   "title": "AI 데이터센터 신용 경색: 은행 대출 매각·CDS 급등",
-   "detail": "CoreWeave·Oracle CDS 비용이 6개월간 2배 이상 올랐고 ING(5억$)·HSBC(Stargate 관련 3억$, 액면 80% 중반)·SocGen(3억$)이 대출 매각에 나섰다. Oracle은 -5.1%로 52주 신저가다.",
-   "tag": "지속",
-   "trend": "up",
-   "importance": "HIGH",
-   "src": [
-    "s3",
-    "s5",
-    "s2"
-   ]
-  },
-  {
-   "title": "끈적한 인플레와 12월 FOMC 인상 기정사실",
-   "detail": "근원 PCE 3.3%(예상 3.2%), 3분기 GDP 4.3% 상향, 실업수당 청구 18.9만 건으로 12/9 인상 확률은 94~99%로 반영됐다.",
-   "tag": "지속",
-   "trend": "up",
-   "importance": "HIGH",
-   "src": [
-    "s3",
     "s4",
     "s2"
    ]
   },
   {
-   "title": "Nvidia 독립 조사·정부 압박: 첩보 의혹은 약화",
-   "detail": "WSJ는 기밀 브리핑에서 중국 정보기관 지시 증거가 없다고 보고됐다고 전했다. SEC 조사와 수출통제 강화 위험은 남아 있다.",
+   "title": "12월 FOMC 인상 기정사실: 예측시장 94~95%, 12/4 고용지표 대기",
+   "detail": "근원 PCE 3.3%(예상 3.2%) 이후 인상 확률이 11월 초 70%대에서 95%로 뛰었다. 11월 고용은 약 8만 명 증가가 예상된다.",
    "tag": "지속",
-   "trend": "down",
-   "importance": "MEDIUM",
+   "trend": "steady",
+   "importance": "HIGH",
    "src": [
+    "s7",
     "s2",
-    "s1",
-    "s3"
+    "s4"
    ]
   },
   {
-   "title": "Anthropic(ANT) 공모가(83달러) 공방",
-   "detail": "장중 73.85달러까지 밀렸다가 82.79달러(+1.1%)로 마감하며 공모가 부근을 회복했다.",
+   "title": "AI 데이터센터 신용 경색: CoreWeave CDS 1,314bp",
+   "detail": "Oracle·Alphabet·CoreWeave 등의 5년 CDS가 기록적 수준이고, Oracle은 356bp, SoftBank는 501bp로 2022년 10월 이후 최고다.",
    "tag": "지속",
    "trend": "steady",
+   "importance": "HIGH",
+   "src": [
+    "s8"
+   ]
+  },
+  {
+   "title": "Anthropic 개발 속도 조절과 AI 규제 논의",
+   "detail": "아모데이는 '대형 기술기업의 자율규제만으로는 부족하다'며 정부 차단 권한을 가진 연방기관까지 제안했다. 소프트웨어 내재화 언급에 Salesforce·ServiceNow 등 소프트웨어주는 약세였다.",
+   "tag": "신규",
+   "trend": "up",
    "importance": "MEDIUM",
    "src": [
-    "s2",
-    "s3"
+    "s5",
+    "s6",
+    "s2"
    ]
   }
  ],
  "risks": [
   {
-   "title": "신규 관세 확정과 무역 보복",
-   "detail": "USTR이 과잉생산을 이유로 중국·EU·일본·한국·대만 등 14개국에 신규 관세를 제안했고 중국이 최고세율 대상이다.",
-   "watch": "의견 제출 1/5·공청회 1/25, 상대국 보복 발표",
+   "title": "14개국 신규 관세 확정과 무역 보복",
+   "detail": "USTR이 Section 301로 중국 20%(기존 약 25%에 추가)·베트남 20% 등 14개국 관세를 제안했고, 의견수렴·공청회 후 1월 시행 가능성이 있다.",
+   "watch": "관보 공고·공청회 일정, 1/10 미·중 휴전 만료",
    "importance": "HIGH",
    "src": [
-    "s3",
-    "s1"
+    "s9",
+    "s10"
    ]
   },
   {
    "title": "연속 인상과 금융여건 긴축",
-   "detail": "12월 인상이 거의 반영된 상태에서 유가 반등(브렌트 94달러대)까지 겹치면 1월 추가 인상 압력이 커진다.",
-   "watch": "12/9 FOMC 결과와 1월 인상 확률",
+   "detail": "시장은 12월 25bp 인상에 이어 이번 사이클 최대 세 차례 추가 인상을 반영하고 있다. Morgan Stanley는 Fed 긴축이 우려보다 덜할 것으로 본다.",
+   "watch": "12/4 11월 고용, 12/9 FOMC 점도표",
    "importance": "HIGH",
    "src": [
-    "s3",
-    "s4"
+    "s2",
+    "s7"
    ]
   },
   {
-   "title": "AI 신용 이벤트(네오클라우드·데이터센터 부채)",
-   "detail": "은행들이 데이터센터 대출을 할인 매각하고 신용보험을 사는 단계로, 차환 실패나 디폴트가 나오면 AI 설비투자 전반으로 번질 수 있다.",
-   "watch": "CoreWeave·Oracle CDS, 데이터센터 ABS 스프레드",
+   "title": "AI 신용 이벤트: 네오클라우드·데이터센터 부채",
+   "detail": "CoreWeave CDS가 내재 5년 부도확률 68% 수준에 이르렀고, Anthropic도 약 9,010억달러의 구매·리스 약정을 공시했다.",
+   "watch": "CoreWeave·Oracle CDS, 하이퍼스케일러 회사채 발행 수요",
    "importance": "HIGH",
    "src": [
-    "s3",
-    "s5"
+    "s8"
    ]
   },
   {
-   "title": "중동 공급 차질에 따른 유가 급등",
-   "detail": "후티가 사우디 최대 정유시설 공격을 주장하며 브렌트가 하루 +3.5% 올랐다.",
-   "watch": "사우디 정유시설 피해 확인, 브렌트 100달러 근접 여부",
+   "title": "OPEC 균열과 유가 변동성",
+   "detail": "OPEC이 생산 결정을 2027년 6월로 미뤘고 이라크의 감산 중단·탈퇴 검토가 보도됐다. 사우디는 분열은 없다고 밝혔다. WTI는 약 83달러.",
+   "watch": "이라크 OPEC 거취, 중동 공급 차질 뉴스",
    "importance": "MEDIUM",
    "src": [
-    "s3"
+    "s2"
    ]
   }
  ],
- "flow": "Bearish 유지: 종가 기준으로는 장중 급락을 대부분 만회했지만(나스닥 -0.62%) 나스닥100 약세장 문턱 터치, Nvidia -3.9%, 은행권 AI 대출 매각과 12월 인상 94~99%·유가 반등이 부담이다.",
+ "flow": "Neutral 전환: 추수감사절 주간 S&P +5.6%·나스닥 +6.7% 급반등과 Anthropic 강세로 투매가 진정됐지만, 12월 인상 확률 95%·14개국 관세안·AI 신용 스프레드 최고치와 Nvidia 의회 증언(12/3)이 남은 변수다.",
  "sources": [
   {
    "id": "s1",
-   "title": "Stock Market Today, Nov. 25: Nvidia Slides 3.9% as the Market Considers Hot PCE Inflation Data and New Tariff Proposals",
-   "publisher": "Motley Fool / Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-25-220645995.html",
-   "date": "2026-11-25",
+   "title": "Stocks Close Out Volatile November With a Win: Stock Market Today",
+   "publisher": "Kiplinger",
+   "url": "https://www.kiplinger.com/investing/stocks/stocks-close-out-volatile-november-with-a-win-stock-market-today",
+   "date": "2026-11-30",
    "tier": "언론"
   },
   {
    "id": "s2",
-   "title": "U.S. Stocks Nov. 25 Close: Dow Erases 1,100-Point Intraday Drop to Finish Up 0.33%; Nvidia Falls 3.9% to $149.30",
-   "publisher": "GSM Global News",
-   "url": "https://gsmglobalnews.com/article/d20261125-mktclose1.html",
-   "date": "2026-11-25",
+   "title": "Stocks Rally Into Month-End November 30, 2026",
+   "publisher": "Vista Partners",
+   "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/",
+   "date": "2026-11-30",
    "tier": "집계"
   },
   {
    "id": "s3",
-   "title": "Market Review: November 25, 2026",
-   "publisher": "Investrade",
-   "url": "https://investrade.com/market-review-november-25-2026/",
-   "date": "2026-11-25",
+   "title": "Stock Market News for Nov 30, 2026",
+   "publisher": "Zacks",
+   "url": "https://www.zacks.com/stock/news/3036955/stock-market-news-for-nov-30-2026",
+   "date": "2026-11-30",
    "tier": "집계"
   },
   {
    "id": "s4",
-   "title": "US stock market holiday November 26: NYSE, Nasdaq closed for Thanksgiving",
-   "publisher": "CNBC TV18 (TradingView)",
-   "url": "https://www.tradingview.com/news/cnbctv:372043c8b094b:0/",
-   "date": "2026-11-26",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq rally to cap volatile month",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html",
+   "date": "2026-11-30",
    "tier": "언론"
   },
   {
    "id": "s5",
-   "title": "AI bubble fears push lenders that bankrolled boom to pull back",
-   "publisher": "Korea JoongAng Daily",
-   "url": "https://www.koreajoongangdaily.com/business/ai-bubble-fears-push-lenders-that-bankrolled-boom-to-pull-back/12972392",
-   "date": "2026-11-20",
+   "title": "Anthropic's CEO Just Warned AI Is Moving Too Fast Again",
+   "publisher": "Motley Fool",
+   "url": "https://www.fool.com/investing/2026/11/30/anthropic-s-ceo-just-warned-ai-is-moving-too-fast-again-should-you-buy-ant-stock/",
+   "date": "2026-11-30",
+   "tier": "언론"
+  },
+  {
+   "id": "s6",
+   "title": "Anthropic Stock Climbs About 10% on Post-Quantum Security Report",
+   "publisher": "BigGo Finance",
+   "url": "https://finance.biggo.com/news/89fa9c8a-e320-4f23-9725-e94501a99c54",
+   "date": "2026-11-30",
+   "tier": "집계"
+  },
+  {
+   "id": "s7",
+   "title": "Prediction Markets Price 95% Odds of December Fed Hike",
+   "publisher": "Wisevoter",
+   "url": "https://wisevoter.com/world/us/2026/11/29/prediction-markets-price-december-fed-hike",
+   "date": "2026-11-29",
+   "tier": "집계"
+  },
+  {
+   "id": "s8",
+   "title": "Why Are AI Credit Default Swaps Hitting Record Spreads?",
+   "publisher": "Disruption Banking",
+   "url": "https://www.disruptionbanking.com/2026/11/25/why-are-ai-credit-default-swaps-hitting-record-spreads/",
+   "date": "2026-11-25",
+   "tier": "언론"
+  },
+  {
+   "id": "s9",
+   "title": "US proposes new tariffs on 14 trading partners to fight excess factory capacity",
+   "publisher": "Reuters via Yahoo Finance",
+   "url": "https://ca.finance.yahoo.com/news/us-proposes-tariffs-14-trading-131528199.html",
+   "date": "2026-11-25",
+   "tier": "언론"
+  },
+  {
+   "id": "s10",
+   "title": "Trump announces new trade tariffs: Which countries are affected?",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/25/trump-announces-new-trade-tariffs-which-countries-will-they-target",
+   "date": "2026-11-25",
    "tier": "언론"
   }
  ],
- "date": "2026-11-27",
- "generated_at": "2026-11-27T06:26:47+09:00"
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T06:27:55+09:00"
 }

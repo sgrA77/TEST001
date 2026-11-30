@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-11-26",
+ "updated": "2026-12-01",
  "window": "최근 3개월(기간 밖 항목은 표시)",
  "summary": [
-  "빅테크 수장 다수는 **수요가 용량을 앞선다**고 말함 (MS·Alphabet·Amazon·AMD). 저커버그는 공격적 투자 지속을 밝혔으나 FCF는 적자 전환, 머스크는 컴퓨팅 회수 단축을 주장하면서도 10/26 네오클라우드 다수 도산 가능성을 경고. 피차이는 10/28 검색 쿼리 성장 최고라 반박했으나 FCF 적자 속 Alphabet은 -13%. MS는 10/28 Azure +48%로 호조였으나 FCF 커버율은 51%로 하락. 리사 수는 11/3 Q4 가이던스 170억$로 수요를 재확인. 11/5 칩 급락 속 리사 수는 시장이 근시안적이라고 반응. Nvidia는 11/12 황 CEO 사임으로 리더십 공백이고, 11/15경 거스트너·베이커는 황 복귀 옵션을 열어두라는 서한을 냈다(2차 보도). 11/17 WSJ의 SEC 조사 보도 이후 Nvidia는 11/20 -14%였으나, 11/23 이사회가 황을 즉시 복귀시켜 장중 약 +30% 반등했다(보도자료·2차 집계). 머스크는 11/21 내년 AI 자금 부족이 극심할 것이라 경고했다(2차 보도).",
-  "투자업계는 핑크(강세) vs 달리오·그리핀·건들락·버리(경계)로 갈림. 버리는 11/24 황 복귀에도 Nvidia 공매도 논리가 유효하다고 했다(2차 보도). 드러켄밀러는 향후 12개월 가시성이 낮다고 했다(요약). 그레이·거스트너는 중립.",
+  "빅테크 수장 다수는 **수요가 용량을 앞선다**고 말함 (MS·Alphabet·Amazon·AMD). 저커버그는 공격적 투자 지속을 밝혔으나 FCF는 적자 전환, 머스크는 컴퓨팅 회수 단축을 주장하면서도 10/26 네오클라우드 다수 도산 가능성을 경고. 피차이는 10/28 검색 쿼리 성장 최고라 반박했으나 FCF 적자 속 Alphabet은 -13%. MS는 10/28 Azure +48%로 호조였으나 FCF 커버율은 51%로 하락. 리사 수는 11/3 Q4 가이던스 170억$로 수요를 재확인. 11/5 칩 급락 속 리사 수는 시장이 근시안적이라고 반응. Nvidia는 11/12 황 CEO 사임으로 리더십 공백이고, 11/15경 거스트너·베이커는 황 복귀 옵션을 열어두라는 서한을 냈다(2차 보도). 11/17 WSJ의 SEC 조사 보도 이후 Nvidia는 11/20 -14%였으나, 11/23 이사회가 황을 즉시 복귀시켜 장중 약 +30% 반등했다(보도자료·2차 집계). 머스크는 11/21 내년 AI 자금 부족이 극심할 것이라 경고했다(2차 보도). 아모데이는 11/30 차기 모델 학습을 1월로 미루고 '속도 제한' 등 연방 입법 5원칙을 제안했다.",
+  "투자업계는 핑크·윌슨(강세, 윌슨은 11/30 \"it's go time\") vs 달리오·그리핀·건들락·버리(경계)로 갈림. 버리는 11/24 황 복귀에도 Nvidia 공매도 논리가 유효하다고 했다(2차 보도). 드러켄밀러는 향후 12개월 가시성이 낮다고 했다(요약). 그레이·거스트너는 중립.",
   "워시는 10/28 동결하며 인플레가 여전히 높다고 했고(AI 투자 붐이 물가 압력이라는 입장 유지), 트럼프는 데이터센터 전력·지역 배당 의무화 11/6에는 트럼프가 AI 구축 전폭 지지를 밝힘(2차 보도). 트럼프는 11/16 황 복귀를 반대하지 않는다고 했다(2차 보도). 베센트 재무장관은 11/15 Nvidia에 외부 인사 영입을 요구했다(2차 보도). 베센트는 11/17 Nvidia 이사회에 10일 내 답변을 요구했다. 베센트는 11/22 CBS에서 Nvidia에 '답이 필요하다'며 Fed 과잉 긴축도 경계했다."
  ],
  "groups": [
@@ -120,14 +120,11 @@
      "who": "아모데이",
      "org": "Anthropic",
      "stance": "신중",
-     "quote": "속도 규제 옵션 제안, 3Q 매출 168억$",
-     "date": "10/21 X 글",
-     "detail": "\"PRC 통제 기업 판매를 제한한 유일한 프런티어 기업\", 안전 관련 비용 큰 결정 9가지, 연방 선점은 '너무 거칠다', 2027.1.15까지 AI 속도 규제 옵션 제안 약속. 10/14 투자자 설명(FT): 3분기 매출 168억$, 11월 상장 추진. 10/26 Anthropic이 나스닥 상장 신청서(티커 ANT) 제출(보도, 아모데이 직접 발언 아님).",
+     "quote": "\"no one should trust self-regulation by large tech companies as a complete solution\"",
+     "date": "11/30 에세이",
+     "detail": "11/30 에세이 'We Must Pace the Frontier, Part 2'에서 프런티어 AI 연방 입법 5원칙(위험평가·의무 테스트·내장 평가자·60~90일 '속도 제한'·차단 권한 가진 연방기관)을 제안. 차기 모델 사전학습을 11월→1월로 최소 6주 연기. ANT는 당일 약 +10%(2차 보도 기준).",
      "src": [
-      12,
-      13,
-      14,
-      29
+      54
      ],
      "outside": false
     },
@@ -197,6 +194,18 @@
       16
      ],
      "outside": true
+    },
+    {
+     "who": "마이클 윌슨",
+     "org": "Morgan Stanley",
+     "stance": "강세",
+     "quote": "\"Don't hesitate, it's go time.\"",
+     "date": "11/30 (Kiplinger 인용)",
+     "detail": "Morgan Stanley 전략팀은 Fed 긴축이 시장 우려보다 덜할 것이라 보며 매수 리스트(GEV·AVGO 등)를 제시. 언론 인용 기준.",
+     "src": [
+      55
+     ],
+     "outside": false
     },
     {
      "who": "거스트너",
@@ -568,6 +577,16 @@
    "n": 53,
    "title": "Michael Burry warns AI stocks mirror 1929 and 2000 crashes (Moneywise via Yahoo, 2026-11-20)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-ai-stocks-223000286.html"
+  },
+  {
+   "n": 54,
+   "title": "Anthropic's CEO Just Warned AI Is Moving Too Fast Again (Motley Fool, 2026-11-30)",
+   "url": "https://www.fool.com/investing/2026/11/30/anthropic-s-ceo-just-warned-ai-is-moving-too-fast-again-should-you-buy-ant-stock/"
+  },
+  {
+   "n": 55,
+   "title": "Stocks Close Out Volatile November With a Win (Kiplinger, 2026-11-30)",
+   "url": "https://www.kiplinger.com/investing/stocks/stocks-close-out-volatile-november-with-a-win-stock-market-today"
   }
  ]
 }
