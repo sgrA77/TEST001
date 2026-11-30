@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30 03:55 KST",
+ "updated_at": "2026-11-30 10:05 KST",
  "warnings": [],
  "macro": {
   "유동성 / 환율": {
@@ -14,7 +14,7 @@
     "suffix": "T"
    },
    "USD/KRW": {
-    "value": 1333.0,
+    "value": 1338.48,
     "prev_month": 1337.98,
     "prev_year": 1437.91,
     "prev_2year": 1467.39,
@@ -22,7 +22,7 @@
     "kind": "pct"
    },
    "USD/JPY": {
-    "value": 159.548,
+    "value": 159.438,
     "prev_month": 157.804,
     "prev_year": 156.413,
     "prev_2year": 156.995,
@@ -203,7 +203,7 @@
      "eps_est": 3.238,
      "eps_act": 3.32,
      "rev_est": null,
-     "rev_act": 29591000000
+     "rev_act": null
     }
    ]
   },
@@ -726,9 +726,9 @@
     "ticker": "BTC-USD",
     "theme": "Crypto",
     "currency": "USD",
-    "price": 60600.37,
+    "price": 60004.61,
     "prev_day": 59321.4219,
-    "turnover": 18905468928,
+    "turnover": 23079446528,
     "prev_month": 77434.75,
     "prev_year": 87508.8281,
     "prev_2year": 93429.2031
@@ -737,8 +737,8 @@
     "ticker": "GC=F",
     "theme": "귀금속",
     "currency": "USD",
-    "price": 3668.5,
-    "prev_day": 3535.8,
+    "price": 3709.6,
+    "prev_day": 3639.6001,
     "turnover": null,
     "prev_month": 3898.8999,
     "prev_year": 4341.1001,
@@ -748,8 +748,8 @@
     "ticker": "SI=F",
     "theme": "귀금속",
     "currency": "USD",
-    "price": 43.702,
-    "prev_day": 40.052,
+    "price": 44.485,
+    "prev_day": 43.167,
     "turnover": null,
     "prev_month": 49.097,
     "prev_year": 70.134,
@@ -759,8 +759,8 @@
     "ticker": "HG=F",
     "theme": "산업금속",
     "currency": "USD",
-    "price": 5.6005,
-    "prev_day": 5.3325,
+    "price": 5.6275,
+    "prev_day": 5.517,
     "turnover": null,
     "prev_month": 6.4585,
     "prev_year": 5.63,
@@ -770,8 +770,8 @@
     "ticker": "CL=F",
     "theme": "원유",
     "currency": "USD",
-    "price": 83.08,
-    "prev_day": 83.68,
+    "price": 83.06,
+    "prev_day": 83.08,
     "turnover": null,
     "prev_month": 104.12,
     "prev_year": 57.42,
@@ -781,8 +781,8 @@
     "ticker": "NG=F",
     "theme": "천연가스",
     "currency": "USD",
-    "price": 3.491,
-    "prev_day": 3.269,
+    "price": 3.416,
+    "prev_day": 3.491,
     "turnover": null,
     "prev_month": 2.898,
     "prev_year": 3.686,
@@ -1048,9 +1048,9 @@
     "ticker": "000660.KS",
     "theme": "DRAM · HBM",
     "currency": "KRW",
-    "price": 1110000.0,
-    "prev_day": 1053000.0,
-    "turnover": 3368048580000.0,
+    "price": 1188000.0,
+    "prev_day": 1110000.0,
+    "turnover": 1226712168000.0,
     "prev_month": 1418000.0,
     "prev_year": 651000.0,
     "prev_2year": 173900.0
@@ -1059,9 +1059,9 @@
     "ticker": "005930.KS",
     "theme": "메모리 · 파운드리",
     "currency": "KRW",
-    "price": 179100.0,
-    "prev_day": 171300.0,
-    "turnover": 2586428770500.0,
+    "price": 185000.0,
+    "prev_day": 179100.0,
+    "turnover": 779445330000.0,
     "prev_month": 225000.0,
     "prev_year": 119900.0,
     "prev_2year": 53200.0
@@ -1382,21 +1382,21 @@
   },
   "KOSPI": {
    "ticker": "^KS11",
-   "price": 4915.68,
-   "3Y": 25.2,
-   "5Y": 10.62,
-   "10Y": 9.57,
-   "15Y": 6.48,
-   "20Y": 6.35
+   "price": 5084.59,
+   "3Y": 26.61,
+   "5Y": 11.37,
+   "10Y": 9.94,
+   "15Y": 6.72,
+   "20Y": 6.53
   },
   "KOSDAQ": {
    "ticker": "^KQ11",
-   "price": 708.99,
-   "3Y": -5.01,
-   "5Y": -6.62,
-   "10Y": 1.91,
-   "15Y": 2.38,
-   "20Y": 0.67
+   "price": 722.67,
+   "3Y": -4.4,
+   "5Y": -6.26,
+   "10Y": 2.11,
+   "15Y": 2.51,
+   "20Y": 0.77
   }
  },
  "gpu_rental": {
