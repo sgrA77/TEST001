@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "window": "최근 3개월(기간 밖 항목은 표시)",
  "summary": [
   "빅테크 수장 다수는 **수요가 용량을 앞선다**고 말함 (MS·Alphabet·Amazon·AMD). 저커버그는 공격적 투자 지속을 밝혔으나 FCF는 적자 전환, 머스크는 컴퓨팅 회수 단축을 주장하면서도 10/26 네오클라우드 다수 도산 가능성을 경고. 피차이는 10/28 검색 쿼리 성장 최고라 반박했으나 FCF 적자 속 Alphabet은 -13%. MS는 10/28 Azure +48%로 호조였으나 FCF 커버율은 51%로 하락. 리사 수는 11/3 Q4 가이던스 170억$로 수요를 재확인. 11/5 칩 급락 속 리사 수는 시장이 근시안적이라고 반응. Nvidia는 11/12 황 CEO 사임으로 리더십 공백이고, 11/15경 거스트너·베이커는 황 복귀 옵션을 열어두라는 서한을 냈다(2차 보도). 11/17 WSJ의 SEC 조사 보도 이후 Nvidia는 11/20 -14%였으나, 11/23 이사회가 황을 즉시 복귀시켜 장중 약 +30% 반등했다(보도자료·2차 집계). 머스크는 11/21 내년 AI 자금 부족이 극심할 것이라 경고했다(2차 보도). 아모데이는 11/30 차기 모델 학습을 1월로 미루고 '속도 제한' 등 연방 입법 5원칙을 제안했다.",
@@ -15,10 +15,11 @@
      "who": "젠슨 황",
      "org": "Nvidia",
      "stance": "중립",
-     "quote": "황: \"I am honored to return to NVIDIA\"; 의장 Jones: \"Jensen is the right person to lead NVIDIA\"",
-     "date": "11/23 보도자료",
-     "detail": "11/23 Nvidia 이사회가 만장일치로 황을 사장·CEO·이사로 즉시 복귀시켰다. 이사회는 미 정부 고위층 의견을 듣고 국가안보 위험이 없다고 판단했으며, 독립위원회 조사는 결론까지 진행되고 황은 협조한다고 밝혔다. 국가안보·수출통제 위원회 신설, 준법감시 책임자 탐색. 크레스는 CFO 유지. 황의 시장 전망 직접 발언은 없음(공식 보도자료 기준). 11/17 WSJ의 SEC 조사 보도는 2차 보도.",
+     "quote": "Megaspeed 前 임원이 중국 정보요원이라고 보지 않았다(서면 진술 요지, 2차 보도)",
+     "date": "12/1 하원 비공개 면담(2차 보도)",
+     "detail": "12/1 하원 외교위 등 비공개 면담 후 Nvidia +2.7%(보도는 국가안보 훼손 없다고 밝혔다고 전함). Mast 위원장은 '전방위 피해 평가'를 요구하고 CEO 적합성에는 답하지 않았으며 여야 모두 더 많은 설명을 요구. 12/3 공개 청문 예정(위원회명은 출처 간 상이). 직접 인용은 확인 못 함. 11/23 이사회 복귀 발표는 기존 보도자료 기준.",
      "src": [
+      56,
       48,
       45
      ],
@@ -587,6 +588,11 @@
    "n": 55,
    "title": "Stocks Close Out Volatile November With a Win (Kiplinger, 2026-11-30)",
    "url": "https://www.kiplinger.com/investing/stocks/stocks-close-out-volatile-november-with-a-win-stock-market-today"
+  },
+  {
+   "n": 56,
+   "title": "Stock market today: Dow rises, S&P 500 and Nasdaq jump for third day as Nvidia leads AI trade rebound (Yahoo Finance, 2026-12-01)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
   }
  ]
 }
