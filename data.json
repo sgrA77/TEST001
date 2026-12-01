@@ -1,6 +1,10 @@
 {
- "updated_at": "2026-12-01 07:56 KST",
+ "updated_at": "2026-12-01 20:33 KST",
  "warnings": [
+  "MACRO HY Spread ← fred:BAMLH0A0HYM2 실패: FRED 실패 → BAMLH0A0HYM2: HTTPError 403 Client Error: Forbidden for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLH0A0HYM2 | BAMLH0A0HYM2: 연결 실패 ReadTimeout | BAMLH0A0H",
+  "MACRO HY Spread 전체 실패 → 캐시/static 사용",
+  "MACRO BBB Spread ← fred:BAMLC0A4CBBB 실패: FRED 실패 → BAMLC0A4CBBB: HTTPError 403 Client Error: Forbidden for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLC0A4CBBB | BAMLC0A4CBBB: 연결 실패 ReadTimeout | BAMLC0A4",
+  "MACRO BBB Spread 전체 실패 → 캐시/static 사용",
   "IPO 캘린더 응답에 종목이 0개 (Nasdaq 차단/구조 변경 가능성) - MANUAL_EVENTS 로 추가 가능"
  ],
  "macro": {
@@ -16,19 +20,19 @@
     "suffix": "T"
    },
    "USD/KRW": {
-    "value": 1325.45,
-    "prev_month": 1337.98,
+    "value": 1327.78,
+    "prev_month": 1331.47,
     "prev_year": 1437.91,
     "prev_2year": 1467.39,
-    "prev_day": 1343.53,
+    "prev_day": 1331.47,
     "kind": "pct"
    },
    "USD/JPY": {
-    "value": 159.559,
-    "prev_month": 157.804,
+    "value": 159.828,
+    "prev_month": 159.561,
     "prev_year": 156.413,
     "prev_2year": 156.995,
-    "prev_day": 159.281,
+    "prev_day": 159.561,
     "kind": "pct"
    }
   },
@@ -110,11 +114,11 @@
     "suffix": "%"
    },
    "VIX": {
-    "value": 21.96,
-    "prev_month": 19.42,
+    "value": 20.43,
+    "prev_month": 21.96,
     "prev_year": 14.95,
     "prev_2year": 17.35,
-    "prev_day": 23.81,
+    "prev_day": 21.96,
     "kind": "pct"
    },
    "HY Spread": {
@@ -124,7 +128,8 @@
     "prev_2year": 2.92,
     "prev_day": 3.77,
     "kind": "pp",
-    "suffix": "%"
+    "suffix": "%",
+    "stale": true
    },
    "BBB Spread": {
     "value": 1.22,
@@ -133,7 +138,8 @@
     "prev_2year": 1.02,
     "prev_day": 1.24,
     "kind": "pp",
-    "suffix": "%"
+    "suffix": "%",
+    "stale": true
    }
   }
  },
@@ -205,7 +211,7 @@
      "eps_est": 3.238,
      "eps_act": 3.32,
      "rev_est": null,
-     "rev_act": 29591000000
+     "rev_act": null
     }
    ]
   },
@@ -728,10 +734,10 @@
     "ticker": "BTC-USD",
     "theme": "Crypto",
     "currency": "USD",
-    "price": 59270.97,
-    "prev_day": 59959.4844,
-    "turnover": 30160838656,
-    "prev_month": 77434.75,
+    "price": 61233.93,
+    "prev_day": 59535.6602,
+    "turnover": 34562048000,
+    "prev_month": 59535.6602,
     "prev_year": 87508.8281,
     "prev_2year": 93429.2031
    },
@@ -739,10 +745,10 @@
     "ticker": "GC=F",
     "theme": "귀금속",
     "currency": "USD",
-    "price": 3653.2,
-    "prev_day": 3639.6001,
+    "price": 3690.2,
+    "prev_day": 3665.8,
     "turnover": null,
-    "prev_month": 3898.8999,
+    "prev_month": 3665.8,
     "prev_year": 4341.1001,
     "prev_2year": 2641.0
    },
@@ -750,10 +756,10 @@
     "ticker": "SI=F",
     "theme": "귀금속",
     "currency": "USD",
-    "price": 43.18,
-    "prev_day": 43.167,
+    "price": 44.515,
+    "prev_day": 42.918,
     "turnover": null,
-    "prev_month": 49.097,
+    "prev_month": 42.918,
     "prev_year": 70.134,
     "prev_2year": 28.94
    },
@@ -761,10 +767,10 @@
     "ticker": "HG=F",
     "theme": "산업금속",
     "currency": "USD",
-    "price": 5.546,
-    "prev_day": 5.517,
+    "price": 5.631,
+    "prev_day": 5.462,
     "turnover": null,
-    "prev_month": 6.4585,
+    "prev_month": 5.462,
     "prev_year": 5.63,
     "prev_2year": 3.986
    },
@@ -772,10 +778,10 @@
     "ticker": "CL=F",
     "theme": "원유",
     "currency": "USD",
-    "price": 82.51,
-    "prev_day": 83.08,
+    "price": 83.5,
+    "prev_day": 82.4,
     "turnover": null,
-    "prev_month": 104.12,
+    "prev_month": 82.4,
     "prev_year": 57.42,
     "prev_2year": 71.72
    },
@@ -783,10 +789,10 @@
     "ticker": "NG=F",
     "theme": "천연가스",
     "currency": "USD",
-    "price": 3.408,
-    "prev_day": 3.491,
+    "price": 3.429,
+    "prev_day": 3.383,
     "turnover": null,
-    "prev_month": 2.898,
+    "prev_month": 3.383,
     "prev_year": 3.686,
     "prev_2year": 3.633
    }
@@ -1050,10 +1056,10 @@
     "ticker": "000660.KS",
     "theme": "DRAM · HBM",
     "currency": "KRW",
-    "price": 1237000.0,
-    "prev_day": 1110000.0,
-    "turnover": 8906684510000.0,
-    "prev_month": 1418000.0,
+    "price": 1260000.0,
+    "prev_day": 1237000.0,
+    "turnover": 6771430260000.0,
+    "prev_month": 1237000.0,
     "prev_year": 651000.0,
     "prev_2year": 173900.0
    },
@@ -1061,10 +1067,10 @@
     "ticker": "005930.KS",
     "theme": "메모리 · 파운드리",
     "currency": "KRW",
-    "price": 191700.0,
-    "prev_day": 179100.0,
-    "turnover": 4697885506500.0,
-    "prev_month": 225000.0,
+    "price": 193200.0,
+    "prev_day": 191700.0,
+    "turnover": 3721815039600.0,
+    "prev_month": 191700.0,
     "prev_year": 119900.0,
     "prev_2year": 53200.0
    }
@@ -1134,7 +1140,7 @@
     "theme": "NAND",
     "currency": "USD",
     "price": 89.83,
-    "prev_day": 94.395,
+    "prev_day": 97.0275,
     "turnover": 12815798439.0,
     "prev_month": 143.8613,
     "prev_year": 29.6725,
@@ -1384,65 +1390,65 @@
   },
   "KOSPI": {
    "ticker": "^KS11",
-   "price": 5221.17,
-   "3Y": 27.74,
-   "5Y": 11.96,
-   "10Y": 10.23,
-   "15Y": 6.91,
-   "20Y": 6.67
+   "price": 5284.58,
+   "3Y": 28.25,
+   "5Y": 12.23,
+   "10Y": 10.37,
+   "15Y": 7.0,
+   "20Y": 6.74
   },
   "KOSDAQ": {
    "ticker": "^KQ11",
-   "price": 736.55,
-   "3Y": -3.8,
-   "5Y": -5.9,
-   "10Y": 2.3,
-   "15Y": 2.64,
-   "20Y": 0.87
+   "price": 731.72,
+   "3Y": -4.01,
+   "5Y": -6.03,
+   "10Y": 2.23,
+   "15Y": 2.59,
+   "20Y": 0.83
   }
  },
  "gpu_rental": {
   "H100 SXM": {
    "spec": "Hopper · 80GB HBM3",
-   "price": 3.2,
-   "date": "2026-11-29",
-   "prev_day": 3.13,
-   "w1": 2.91,
-   "m1": 3.03,
-   "m3": 2.91,
+   "price": 3.13,
+   "date": "2026-11-30",
+   "prev_day": 3.2,
+   "w1": 3.03,
+   "m1": 3.0,
+   "m3": 2.82,
    "m6": null,
    "y1": null
   },
   "H200": {
    "spec": "Hopper · 141GB HBM3e",
-   "price": 7.15,
-   "date": "2026-11-29",
-   "prev_day": 7.13,
-   "w1": 5.79,
-   "m1": 5.49,
-   "m3": 4.45,
+   "price": 6.7,
+   "date": "2026-11-30",
+   "prev_day": 7.15,
+   "w1": 6.12,
+   "m1": 5.64,
+   "m3": 4.41,
    "m6": null,
    "y1": null
   },
   "B200": {
    "spec": "Blackwell · 180GB HBM3e",
-   "price": 9.49,
-   "date": "2026-11-29",
-   "prev_day": 9.53,
-   "w1": 9.08,
-   "m1": 9.77,
-   "m3": 6.16,
+   "price": 9.25,
+   "date": "2026-11-30",
+   "prev_day": 9.49,
+   "w1": 9.06,
+   "m1": 9.54,
+   "m3": 6.46,
    "m6": null,
    "y1": null
   },
   "A100 SXM4": {
    "spec": "Ampere · 80GB HBM2e",
-   "price": 1.06,
-   "date": "2026-11-29",
-   "prev_day": 1.04,
-   "w1": 0.99,
-   "m1": 1.08,
-   "m3": 1.01,
+   "price": 1.0,
+   "date": "2026-11-30",
+   "prev_day": 1.06,
+   "w1": 0.98,
+   "m1": 1.04,
+   "m3": 1.0,
    "m6": null,
    "y1": null
   }
@@ -1836,7 +1842,8 @@
    "2026-11-26": 3.19,
    "2026-11-27": 3.07,
    "2026-11-28": 3.13,
-   "2026-11-29": 3.2
+   "2026-11-29": 3.2,
+   "2026-11-30": 3.13
   },
   "GPU H200": {
    "2026-07-02": 4.02,
@@ -1989,7 +1996,8 @@
    "2026-11-26": 6.79,
    "2026-11-27": 6.78,
    "2026-11-28": 7.13,
-   "2026-11-29": 7.15
+   "2026-11-29": 7.15,
+   "2026-11-30": 6.7
   },
   "GPU B200": {
    "2026-07-02": 5.13,
@@ -2142,7 +2150,8 @@
    "2026-11-26": 9.78,
    "2026-11-27": 9.64,
    "2026-11-28": 9.53,
-   "2026-11-29": 9.49
+   "2026-11-29": 9.49,
+   "2026-11-30": 9.25
   },
   "GPU A100 SXM4": {
    "2026-07-02": 1.01,
@@ -2295,7 +2304,8 @@
    "2026-11-26": 1.04,
    "2026-11-27": 1.03,
    "2026-11-28": 1.04,
-   "2026-11-29": 1.06
+   "2026-11-29": 1.06,
+   "2026-11-30": 1.0
   }
  }
 }
