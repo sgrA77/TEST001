@@ -1,173 +1,194 @@
 {
  "version": 2,
- "data_as_of": "2026-12-01 미국 장 마감",
+ "data_as_of": "2026-12-02 미국 장 마감(지수), 금리·개별주는 장중",
  "market_view": {
   "label": "Neutral",
-  "summary": "12/1 S&P 500 +0.81%(7,404.20)·나스닥 +1.31%(24,800.05)로 3일 연속 상승했지만, 10년물이 5%를 다시 넘고 유가가 4%대 급등해 반등의 질은 아직 확인되지 않았다. 다음 주 FOMC 인상 기대가 강화되고 있고 Huang의 의회 증언이 AI 반도체의 단기 변수다.",
-  "ai_line": "Nvidia 마감 156.67(+2.70%)로 AI 반도체 반등을 주도했으나 12/3 공개 청문이 남아 있다.",
+  "summary": "12/2 다우는 +0.63%(51,257.32) 올랐지만 S&P 500 -0.04%(7,401.26), 나스닥 -0.45%(24,689.01)로 3일 반등이 멈췄고 필라델피아 반도체는 -2.59%였다. Nvidia의 대중국 수출 의혹과 5%대 금리가 부담이며, 12/3 청문·12/4 고용·12/8~9 FOMC 확인이 필요하다.",
+  "ai_line": "AWS는 AI칩 수요가 강하다고 했지만, Nvidia 의혹 확대에 반도체가 하루 만에 되밀렸다.",
   "src": [
    "s1",
-   "s2"
+   "s2",
+   "s10"
   ]
  },
  "key_changes": [
   {
-   "title": "3일 연속 반등: S&P +0.81%·나스닥 +1.31%, Nvidia +2.7% 주도",
-   "detail": "S&P 500 7,404.20, 나스닥 24,800.05, 다우 50,935.33(+0.22%)로 마감했다. Huang이 의원들에게 사생활 문제가 국가안보를 해치지 않았다고 말했다는 보도 속에 Nvidia가 올랐다.",
+   "title": "3일 반등 중단: 반도체 지수 -2.59%, 나스닥 -0.45%·다우 +0.63%",
+   "detail": "필라델피아 반도체는 전날 +4.71% 급등 뒤 되밀렸고 WTI는 장 마감 직전 87.42달러(+1.17%)였다. Nvidia는 장중 낮 12시 15분 기준 -3.1%였다.",
    "importance": "HIGH",
    "src": [
-    "s1"
+    "s1",
+    "s4"
    ]
   },
   {
-   "title": "10년물 5% 재돌파·유가 급등: 10년물 13bp↑, WTI 86달러",
-   "detail": "10년물 금리가 13bp 올라 5%를 넘었고(약 2주 만) 브렌트는 4% 넘게 올랐다. 다음 주 Fed 인상 기대를 강화하는 재료로 해석됐다.",
+   "title": "Huang 비공개 증언 후폭풍: 일부 칩의 중국 전용 인정 보도, 법무총괄 조사",
+   "detail": "12/1 약 12시간 증언 뒤 하원 외교위원장은 '의도적 외면'이라고 비판했다. 의원들은 Huang이 책임자로 거듭 지목한 Teter 법무총괄을 12/2 비공개 조사했다.",
    "importance": "HIGH",
    "src": [
-    "s1",
-    "s2"
-   ]
-  },
-  {
-   "title": "11월 ISM 제조업 55.4로 예상(55.0) 상회, JOLTS 770만",
-   "detail": "제조업 경기는 확장 속도만 소폭 둔화됐고, 10월 구인건수는 770만 건으로 큰 변화가 없었다. 경기가 견조해 금리 인하 여지를 줄인다.",
-   "importance": "MEDIUM",
-   "src": [
-    "s1",
-    "s2"
-   ]
-  },
-  {
-   "title": "Huang 하원 비공개 면담 완료, 12/3 공개 청문 대기",
-   "detail": "하원 외교위 비공개 조사에서 Huang은 Megaspeed 前 임원이 중국 정보요원이라고 보지 않았다고 서면 진술했다. Mast 위원장은 '전방위 피해 평가'를 요구했고 여야 모두 더 많은 설명을 원했다.",
-   "importance": "HIGH",
-   "src": [
-    "s1",
-    "s2"
-   ]
-  }
- ],
- "issues": [
-  {
-   "title": "Nvidia 의회 청문: 12/1 비공개 면담 후 12/3(목) 공개 청문",
-   "detail": "비공개 면담 후 Nvidia는 상승했으나 Mast 위원장이 CEO 적합성에 답하지 않았고 의원들은 추가 설명을 요구했다. 공개 청문 위원회명은 출처 간 달라 확인이 필요하다(Yahoo: 미명시, Seeking Alpha: 상원 은행위).",
-   "tag": "지속",
-   "trend": "steady",
-   "importance": "HIGH",
-   "src": [
-    "s1",
     "s2",
     "s3"
    ]
   },
   {
-   "title": "AI 반도체 반등 지속성: Nvidia +2.7%, Marvell 장 마감 후 실적",
-   "detail": "Nvidia가 반등을 이끌었고 Amazon은 AWS의 Trainium3 발표에 올랐다. Marvell이 장 마감 후 실적을 발표해 다음 방향을 정한다.",
+   "title": "ADP 7.6만 명으로 예상(약 8만) 하회, 10년물은 5.078%로 상승(장중)",
+   "detail": "11월 민간고용이 예상에 못 미치고 10월도 6.7만 명으로 하향됐지만 10년물은 오후 장중 2.4bp 올랐다.",
+   "importance": "MEDIUM",
+   "src": [
+    "s5"
+   ]
+  }
+ ],
+ "issues": [
+  {
+   "title": "Nvidia 대중국 칩 전용 의혹: 12/3 상원 은행위 공개 청문",
+   "detail": "TechCrunch는 Huang이 선서 후 일부 칩의 중국 전용을 인정했다고 전했고, Huang은 알면서 판 적은 없다는 입장이다. 법무부가 Nvidia에 증인 자격(수사 대상 아님)으로 소환장을 보냈다는 Bloomberg 보도도 인용됐다.",
    "tag": "지속",
    "trend": "up",
    "importance": "HIGH",
    "src": [
-    "s1"
+    "s2",
+    "s3",
+    "s4"
    ]
   },
   {
-   "title": "금리 재상승: 10년물 5.05%·2년물 4.84%",
-   "detail": "10년물이 5%를 넘고 2년물·30년물(5.41%)도 7bp씩 올랐다. Fed 인상 기대 강화가 증시 밸류에이션에 부담이다.",
-   "tag": "지속",
-   "trend": "up",
-   "importance": "HIGH",
-   "src": [
-    "s1",
-    "s2"
-   ]
-  },
-  {
-   "title": "유가 급등: OPEC+ 합의 실패와 호르무즈 우려",
-   "detail": "11월 WTI -21%로 급락했으나 11/30 OPEC+가 신규 생산 목표에 합의하지 못했고 호르무즈 해협에서 유조선 폭발이 보도됐다. 12/1 WTI는 약 86달러로 급반등했다.",
+   "title": "미 정부의 Nvidia 지분 참여론",
+   "detail": "Trump는 지분 확보를 생각해 봤다며 아직 늦지 않았을 것이라 말했고, 백악관 관계자들은 진지하게 받아들여야 한다고 전했다(Semafor 인용). Bessent는 Nvidia에 정부 지원이 필요 없다며 반대했다.",
    "tag": "신규",
    "trend": "up",
    "importance": "MEDIUM",
    "src": [
-    "s1",
-    "s4"
+    "s8",
+    "s9"
+   ]
+  },
+  {
+   "title": "AI 인프라 수요: AWS 'AI칩이 진열대에 남지 않는다'",
+   "detail": "Garman AWS CEO는 re:Invent에서 자체 AI칩 수요를 강조하고 Trainium 4(2027년 하반기 생산)를 공개했다. 수요 신호는 강하지만 반도체 주가는 12/2 하락했다.",
+   "tag": "지속",
+   "trend": "steady",
+   "importance": "MEDIUM",
+   "src": [
+    "s10",
+    "s1"
    ]
   }
  ],
  "risks": [
   {
-   "title": "12/9 FOMC 추가 인상과 긴축 장기화",
-   "detail": "10년물 5% 재돌파로 다음 주 인상 기대가 강화됐고, 연준은 이미 9월 인상한 뒤 10월 동결했다. 인상 시 밸류에이션 부담이 커진다.",
-   "watch": "12/4 11월 고용지표, 12/8~9 FOMC",
+   "title": "12/8~9 FOMC 인상과 이후 추가 긴축",
+   "detail": "12/2 발표 전 시장은 12월 25bp 인상 90.9%, 50bp 인상 9.1%를 반영했다. 파생시장은 내년 두 차례 추가 인상도 시사해 5%대 장기금리가 고착될 수 있다.",
+   "watch": "12/4 11월 고용보고서, 12/8~9 FOMC",
    "importance": "HIGH",
    "src": [
-    "s1",
-    "s5"
+    "s6",
+    "s7"
    ]
   },
   {
-   "title": "Nvidia 수출통제·국가안보 조사 악화",
-   "detail": "하원이 AI칩 밀수·수출통제 방해 의혹을 조사 중이다. 공개 청문에서 새 사실이 나오면 AI 반도체 전반이 흔들릴 수 있다.",
-   "watch": "12/3 공개 청문, 12/2 Teter 면담 후속",
-   "importance": "HIGH",
-   "src": [
-    "s3",
-    "s2"
-   ]
-  },
-  {
-   "title": "호르무즈·OPEC+ 불안에 따른 에너지발 인플레",
-   "detail": "OPEC+ 합의 실패와 유조선 사고로 유가가 반등해 인플레와 금리 부담을 다시 키울 수 있다.",
-   "watch": "브렌트 90달러 유지 여부, OPEC+ 후속 회의",
+   "title": "중국 고객의 Nvidia 이탈",
+   "detail": "Tencent·Alibaba·ByteDance가 2027년 Nvidia 예산 일부를 중국산 칩으로 옮기고 있다는 Reuters 보도가 인용됐다. 확산되면 AI 반도체 매출 전망에 타격이다.",
+   "watch": "중국 빅테크의 2027년 칩 발주, 수출통제 추가 조치",
    "importance": "MEDIUM",
    "src": [
-    "s4",
-    "s1"
+    "s4"
+   ]
+  },
+  {
+   "title": "유가 상승발 인플레 재점화",
+   "detail": "WTI는 12/1 4%대 급등에 이어 12/2에도 올라 87달러대다. 추가 상승은 금리 부담을 키울 수 있다.",
+   "watch": "WTI 90달러 접근 여부, 호르무즈 해협 상황",
+   "importance": "MEDIUM",
+   "src": [
+    "s1",
+    "s10"
    ]
   }
  ],
- "flow": "Neutral 유지: 3일 연속 반등(S&P +0.81%·나스닥 +1.31%)과 Nvidia 상승에도 10년물 5% 재돌파·유가 급등과 12/3 Huang 공개 청문 불확실성이 남았다.",
+ "flow": "Neutral 유지: Nvidia 중국 칩 전용 의혹 확대로 반도체 -2.59%·나스닥 -0.45%(다우 +0.63%), 10년물 5%대와 FOMC 인상 경계가 부담이다.",
  "sources": [
   {
    "id": "s1",
-   "title": "Stock market today: Dow rises, S&P 500 and Nasdaq jump for third day as Nvidia leads AI trade rebound",
-   "publisher": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html",
-   "date": "2026-12-01",
+   "title": "Dow Jones Industrial Average Gains 321.99 Points to 51,257.32 as Chip Stocks Slide 2.59%",
+   "publisher": "JBizNews",
+   "url": "https://jbiznews.com/dow-jones-industrial-average-gains-321-99-points-to-51257-32-as-chip-stocks-slide-2-59-and-nasdaq-composite-falls-0-45/",
+   "date": "2026-12-02",
    "tier": "언론"
   },
   {
    "id": "s2",
-   "title": "U.S. stocks in the green as Wall Street cautiously awaits Huang's Congress hearing",
-   "publisher": "Seeking Alpha (TradingView)",
-   "url": "https://www.tradingview.com/news/seekingalpha:b47d2e686094b:0-u-s-stocks-in-the-green-as-wall-street-cautiously-awaits-huang-s-congress-hearing/",
-   "date": "2026-12-01",
+   "title": "Nvidia CEO Jensen Huang's hearing in a word: Yikes",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+   "date": "2026-12-02",
    "tier": "언론"
   },
   {
    "id": "s3",
-   "title": "Jensen Huang agrees to face Congress over Nvidia scandal",
-   "publisher": "Axios",
-   "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates",
-   "date": "2026-11-17",
+   "title": "Nvidia's top lawyer faces Congress after CEO shifts scrutiny onto him",
+   "publisher": "AFP (Yahoo)",
+   "url": "https://www.yahoo.com/news/politics/articles/nvidias-top-lawyer-faces-congress-151717698.html",
+   "date": "2026-12-02",
    "tier": "언론"
   },
   {
    "id": "s4",
-   "title": "Stock Market News for Dec 1, 2026",
-   "publisher": "Zacks (Yahoo Finance UK)",
-   "url": "https://uk.finance.yahoo.com/news/stock-market-news-dec-1-075900786.html",
-   "date": "2026-11-30",
-   "tier": "리서치"
+   "title": "Why Nvidia Stock Is Down Today",
+   "publisher": "Motley Fool (Yahoo)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-nvidia-stock-down-today-173702821.html",
+   "date": "2026-12-02",
+   "tier": "언론"
   },
   {
    "id": "s5",
-   "title": "Odds of a December Rate Hike Jump to 77% After a Blowout Jobs Report",
-   "publisher": "Webull (24/7 Wall St)",
-   "url": "https://www.webull.com/news/15883683924537344",
-   "date": "2026-11-07",
+   "title": "Treasury yields rise as equities pare losses (ADP November payrolls)",
+   "publisher": "Wisevoter",
+   "url": "https://wisevoter.com/world/us/2026/12/02/treasury-yields-rise-adp-november-payrolls",
+   "date": "2026-12-02",
+   "tier": "집계"
+  },
+  {
+   "id": "s6",
+   "title": "Markets Price 90.9% Chance of December Fed Rate Increase Ahead of ADP Data",
+   "publisher": "TokenPost",
+   "url": "https://www.tokenpost.com/news/investing/66919",
+   "date": "2026-12-02",
+   "tier": "언론"
+  },
+  {
+   "id": "s7",
+   "title": "US 10-Year Yield Holds Above 5%",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/606320",
+   "date": "2026-12-02",
+   "tier": "집계"
+  },
+  {
+   "id": "s8",
+   "title": "Nvidia shares jump after report says Trump is weighing government stake",
+   "publisher": "Forbes",
+   "url": "https://www.forbes.com/sites/siladityaray/2026/12/01/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker/",
+   "date": "2026-12-01",
+   "tier": "언론"
+  },
+  {
+   "id": "s9",
+   "title": "Trump Pushes Federal Stake in Nvidia As Cabinet Official Warns Against It",
+   "publisher": "Townhall",
+   "url": "https://townhall.com/news/jeff-charles/2026/12/01/trump-pushes-federal-stake-in-nvidia-as-bessent-warns-against-it-n2687300",
+   "date": "2026-12-01",
+   "tier": "언론"
+  },
+  {
+   "id": "s10",
+   "title": "Amazon AWS CEO on AI chips: 'We can't keep them on the shelf'",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/amazon-aws-ceo-on-ai-chips-we-cant-keep-them-on-the-shelf-214632582.html",
+   "date": "2026-12-01",
    "tier": "언론"
   }
  ],
- "date": "2026-12-02",
- "generated_at": "2026-12-02T06:26:35+09:00"
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T06:29:45+09:00"
 }
