@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "window": "최근 3개월(기간 밖 항목은 표시)",
  "summary": [
-  "빅테크·AI 수장은 대체로 **수요 강세**(MS·Alphabet·Amazon·AMD, 올트먼은 re:Invent에서 AI 진전이 \"astonishing\"), 머스크는 내년 AI 자금 부족을, 아모데이는 속도 제한을 말함. Nvidia 황 CEO는 12/1 증언에서 수출통제 준수를 주장했으나 의원 비판이 커져 12/3 공개 청문이 남음.",
-  "투자업계는 강세·낙관(핑크·윌슨·그레이)과 경계(달리오·그리핀·건들락·버리)로 갈림. 거스트너는 중립, 드러켄밀러는 가시성이 낮다는 신중론.",
-  "정책: 트럼프는 정부의 Nvidia 지분 참여를 거론했고 베센트는 반대(2차 보도). 워시는 10/28 동결 당시 인플레가 여전히 높다고 발언."
+  "빅테크·AI 수장은 대체로 **수요 강세**(MS·Alphabet·Amazon·AMD·올트먼), 머스크는 내년 AI 자금 부족을, 아모데이는 속도 제한을 말함. Nvidia 황 CEO는 12/3 청문에서 칩 밀수는 있다고 보지만 알면서 판 적은 없다는 입장.",
+  "투자업계는 강세·낙관(핑크·윌슨·그레이)과 경계(달리오·그리핀·건들락·버리)로 갈림. 달리오는 AI 주식 차입 투자를 경고. 거스트너는 중립, 드러켄밀러는 신중.",
+  "정책: 트럼프는 12/3 Nvidia 조사에 대해 혐의가 없으면 끝내야 한다며 황을 옹호. 베센트는 정부의 Nvidia 지분 참여에 반대(2차 보도). 워시는 10/28 인플레가 여전히 높다고 발언."
  ],
  "groups": [
   {
@@ -15,12 +15,12 @@
      "who": "젠슨 황",
      "org": "Nvidia",
      "stance": "중립",
-     "quote": "Nvidia는 \"has complied with all applicable export control and national security laws\"",
-     "date": "12/1 하원 비공개 증언(2차 보도)",
-     "detail": "약 12시간 비공개 증언. TechCrunch는 선서 후 일부 칩의 중국 전용을 인정했다고 전함(녹취록 미공개). Alice Huang을 스파이로 생각하지 않았다는 입장. 위 인용은 Motley Fool 보도 기준. 12/3 상원 은행위 공개 청문 예정.",
+     "quote": "\"Regretfully, I do believe that computers are being smuggled with our chips in it.\"",
+     "date": "12/3 상원 은행위 공개 청문",
+     "detail": "Nvidia가 전용을 한다고 믿는 고객에게 제한 칩을 판 적은 없다고 믿으며, 방문·조사에서 우려를 뒷받침할 증거를 찾지 못했다고 증언(자동 생성 녹취 기준). 의원들은 신뢰성을 강하게 비판.",
      "src": [
-      58,
-      57
+      63,
+      64
      ],
      "outside": false
     },
@@ -28,12 +28,12 @@
      "who": "나델라",
      "org": "Microsoft",
      "stance": "강세",
-     "quote": "Azure +48% 가속(가이던스 약 45%), 분기 capex 394억$ (경영진 직접 발언은 못 찾음)",
-     "date": "10/28 실적(2차 보도)",
-     "detail": "3분기 매출 922.8억$(+19%), Azure 331.7억$로 +48% 성장. capex 393.7억$(+103%), FCF 186.3억$로 순이익 대비 51%(전년 92%). 올해 capex 약 1,750억$ 전망(데이터센터 내용연수 15→25년 변경 일부 반영). 실적 후 시간외 +3~4%. 직원 6만 명 대상 자발적 퇴직 제안(실적 며칠 전). 경영진 직접 인용은 못 찾음. 7/29 콜: 1GW 추가, 용량 2배 계획, 수요가 용량 상회.",
+     "quote": "\"They're playing a vertical stack game. I am playing a model system game.\"",
+     "date": "11/18 DealBook(제3자 녹취)",
+     "detail": "AI 모델 경쟁에서 시스템 전략을 강조(미검수 녹취). 앞서 10/28 실적(2차 보도): 매출 922.8억$(+19%), Azure +48%, 분기 capex 393.7억$(+103%).",
      "src": [
-      32,
-      18
+      66,
+      32
      ],
      "outside": false
     },
@@ -163,10 +163,11 @@
      "who": "달리오",
      "org": "Bridgewater",
      "stance": "경계",
-     "quote": "고전적 버블, 가까이 왔다",
-     "date": "10/7 Forbes 싱가포르",
-     "detail": "AI는 \"고전적 버블\"이며 \"터지기 전 단계지만 가까이 와 있다\". 금리 상승과, 부를 현금화해야 하는 순간이 트리거. 당시 S&P·나스닥100은 사상 최고.",
+     "quote": "빚내서 산 AI 주식은 금리가 오르면 강제 매도 위험(요약 표기)",
+     "date": "12/1 발언(2차 보도)",
+     "detail": "이자 부담과 부유세가 매도를 강제할 수 있고 FOMO가 과도한 위험을 키운다는 취지. 직접 인용은 확인 못 함. 10/7에는 AI를 \"고전적 버블\"로 평가.",
      "src": [
+      67,
       3
      ],
      "outside": false
@@ -225,14 +226,12 @@
      "who": "버리",
      "org": "Scion",
      "stance": "경계",
-     "quote": "Nvidia 공매도 논리 \"still valid, still has legs\", 황 복귀는 \"precarious normal\"",
-     "date": "11/24 Substack(2차 보도)",
-     "detail": "11/24 Substack에서 황 복귀에도 Nvidia 공매도 논리가 유효하다며 \"precarious normal\"이 돌아올 뿐이라고 썼다(Stocktwits 인용, 원문 미확인). 11/19 X에 \"Coreweave, Nebius, Nvidia, semis, I tried to warn you all\", 1929·2000년과 비교. 9/14 공매도 확대 보도.",
+     "quote": "\"So, I am loaded for bear.\"",
+     "date": "11/30 Substack(2차 보도)",
+     "detail": "11/30 글에서 공매도 목록을 공개(24/7 Wall St. 인용, 원문 미확인). 다만 11/25 점검에서는 \"temporarily almost entirely long\", 현금 약 25%이며 공매도 기회를 계속 검토한다고 밝힘.",
      "src": [
-      50,
-      51,
-      53,
-      15
+      68,
+      69
      ],
      "outside": false
     },
@@ -282,10 +281,11 @@
      "who": "트럼프",
      "org": "대통령",
      "stance": "정책",
-     "quote": "Nvidia 지분: \"I thought about it\", \"probably not too late\"",
-     "date": "NY Post 인터뷰(12/1 보도)",
-     "detail": "정부의 Nvidia 지분 참여를 생각해 봤으나 당시엔 꺼내지 않았다고 말함. 백악관 관계자는 진지하게 받아들여야 한다고 전함(Semafor 인용, 2차 보도). Nvidia에 공식 제안은 아직 없음.",
+     "quote": "\"if nothing is found, it should be ended\"",
+     "date": "12/3 소셜미디어 글(Bloomberg 보도)",
+     "detail": "의회는 철저히 하되 아무것도 없으면 조사를 끝내야 한다며 Huang을 옹호, \"I don't want to be presiding over a Financial Collapse\"라고 씀. 12/1 보도에서는 정부의 Nvidia 지분 참여를 생각해 봤다고 언급.",
      "src": [
+      65,
       59,
       60
      ],
@@ -621,6 +621,41 @@
    "n": 62,
    "title": "Sam Altman calls AI leaps 'astonishing' at AWS re:Invent 2026 (NewsBytes, 2026-12-02)",
    "url": "https://www.newsbytesapp.com/news/science/sam-altman-calls-ai-leaps-astonishing-at-aws-reinvent-2026/tldr"
+  },
+  {
+   "n": 63,
+   "title": "Huang 상원 은행위 증언 녹취 (Tech Policy Press, 2026-12-03)",
+   "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/"
+  },
+  {
+   "n": 64,
+   "title": "Huang 상원 청문 라이브 (Boston Globe, 2026-12-03)",
+   "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/"
+  },
+  {
+   "n": 65,
+   "title": "Trump Says Nvidia Investigation Should End If 'Nothing Is Found' (Bloomberg/Yahoo, 2026-12-03)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/trump-says-nvidia-investigation-end-165941738.html"
+  },
+  {
+   "n": 66,
+   "title": "Transcript: Satya Nadella at DealBook Summit 2026 (Singju Post, 2026-11-20)",
+   "url": "https://singjupost.com/transcript-satya-nadella-on-new-algorithm-dealbook-summit-2026/"
+  },
+  {
+   "n": 67,
+   "title": "Dalio Warns of A.I. Stock Borrowing Risks (Wisevoter, 2026-12-02)",
+   "url": "https://wisevoter.com/world/us/2026/12/02/dalio-warns-ai-stock-borrowing-risk"
+  },
+  {
+   "n": 68,
+   "title": "Michael Burry Said He'd Short Palo Alto (24/7 Wall St., 2026-12-03)",
+   "url": "https://247wallst.com/investing/2026/12/03/michael-burry-said-hed-short-palo-alto-it-jumped-16-on-the-encryption-push-while-crowdstrike-and-cloudflare-surged-15/"
+  },
+  {
+   "n": 69,
+   "title": "Michael Burry Is Almost All Long (24/7 Wall St., 2026-11-30)",
+   "url": "https://247wallst.com/investing/2026/11/30/michael-burry-is-almost-all-long-but-he-wants-you-to-read-this-ai-debt-warning-first"
   }
  ]
 }

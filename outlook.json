@@ -1,89 +1,109 @@
 {
  "version": 2,
- "data_as_of": "2026-12-02 미국 장 마감(지수), 금리·개별주는 장중",
+ "data_as_of": "2026-12-03 미국 장 마감",
  "market_view": {
   "label": "Neutral",
-  "summary": "12/2 다우는 +0.63%(51,257.32) 올랐지만 S&P 500 -0.04%(7,401.26), 나스닥 -0.45%(24,689.01)로 3일 반등이 멈췄고 필라델피아 반도체는 -2.59%였다. Nvidia의 대중국 수출 의혹과 5%대 금리가 부담이며, 12/3 청문·12/4 고용·12/8~9 FOMC 확인이 필요하다.",
-  "ai_line": "AWS는 AI칩 수요가 강하다고 했지만, Nvidia 의혹 확대에 반도체가 하루 만에 되밀렸다.",
+  "summary": "12/3 나스닥 +0.34%(24,773.02), S&P 500 +0.06%(7,405.98), 다우 -0.20%(51,156.87)의 혼조였고 필라델피아 반도체는 +3.9% 반등했다. Nvidia 청문 파장과 비트코인 급락, 5%대 금리가 남아 있어 12/4 고용보고서와 12/8~9 FOMC 확인이 필요하다.",
+  "ai_line": "Micron 투자의견 상향에 AI 메모리·칩이 급반등했지만 Nvidia는 청문 부담으로 -0.76%였다.",
   "src": [
    "s1",
-   "s2",
-   "s10"
+   "s2"
   ]
  },
  "key_changes": [
   {
-   "title": "3일 반등 중단: 반도체 지수 -2.59%, 나스닥 -0.45%·다우 +0.63%",
-   "detail": "필라델피아 반도체는 전날 +4.71% 급등 뒤 되밀렸고 WTI는 장 마감 직전 87.42달러(+1.17%)였다. Nvidia는 장중 낮 12시 15분 기준 -3.1%였다.",
+   "title": "반도체 +3.9% 반등: Micron 상향에 AMD +7.14%·Micron +5.78%",
+   "detail": "Goldman이 Micron을 Neutral에서 Buy로 올리면서 전날 -2.59%였던 반도체 지수가 되올랐다. Nvidia는 -0.76%로 소외됐다.",
    "importance": "HIGH",
    "src": [
     "s1",
-    "s4"
-   ]
-  },
-  {
-   "title": "Huang 비공개 증언 후폭풍: 일부 칩의 중국 전용 인정 보도, 법무총괄 조사",
-   "detail": "12/1 약 12시간 증언 뒤 하원 외교위원장은 '의도적 외면'이라고 비판했다. 의원들은 Huang이 책임자로 거듭 지목한 Teter 법무총괄을 12/2 비공개 조사했다.",
-   "importance": "HIGH",
-   "src": [
-    "s2",
     "s3"
    ]
   },
   {
-   "title": "ADP 7.6만 명으로 예상(약 8만) 하회, 10년물은 5.078%로 상승(장중)",
-   "detail": "11월 민간고용이 예상에 못 미치고 10월도 6.7만 명으로 하향됐지만 10년물은 오후 장중 2.4bp 올랐다.",
+   "title": "Huang 상원 공개 청문: 'Nvidia 칩 든 컴퓨터 밀수' 인정, 의원들 맹공",
+   "detail": "Huang은 밀수가 있다고 본다면서도 우려를 뒷받침할 증거는 찾지 못했다고 했다. Trump는 아무것도 안 나오면 조사를 끝내야 한다며 옹호했다.",
+   "importance": "HIGH",
+   "src": [
+    "s4",
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "title": "암호체계 경고에 비트코인 장중 -13.7%, 보안주 14%대 급등",
+   "detail": "NSA 등이 양자내성암호 전환을 서두르라고 하자 비트코인은 뉴욕 오후 2시15분 약 5.15만 달러였다. Palo Alto는 +14.17%로 마감했다.",
    "importance": "MEDIUM",
    "src": [
-    "s5"
+    "s7",
+    "s1"
+   ]
+  },
+  {
+   "title": "실업수당 18.1만 건(1969년 이후 최저), 12월 인상 확률 약 92%",
+   "detail": "10년물은 5.0744%(+1.21bp)로 마감했고 WTI는 재고 증가에 84.36달러(-3.02%)로 내렸다.",
+   "importance": "MEDIUM",
+   "src": [
+    "s8",
+    "s2",
+    "s9",
+    "s10"
    ]
   }
  ],
  "issues": [
   {
-   "title": "Nvidia 대중국 칩 전용 의혹: 12/3 상원 은행위 공개 청문",
-   "detail": "TechCrunch는 Huang이 선서 후 일부 칩의 중국 전용을 인정했다고 전했고, Huang은 알면서 판 적은 없다는 입장이다. 법무부가 Nvidia에 증인 자격(수사 대상 아님)으로 소환장을 보냈다는 Bloomberg 보도도 인용됐다.",
+   "title": "Nvidia 대중국 칩 전용 의혹: 공개 청문 후 신뢰·지배구조 쟁점",
+   "detail": "공화·민주 의원 모두 Huang의 신뢰성과 이사회 지배구조를 비판했고 Warren 의원은 범죄가 확인되면 기소해야 한다고 했다. Huang은 의심되는 고객에게 제한 칩을 판 적은 없다고 믿는다고 답했다.",
    "tag": "지속",
    "trend": "up",
    "importance": "HIGH",
    "src": [
-    "s2",
-    "s3",
-    "s4"
+    "s4",
+    "s5"
    ]
   },
   {
-   "title": "미 정부의 Nvidia 지분 참여론",
-   "detail": "Trump는 지분 확보를 생각해 봤다며 아직 늦지 않았을 것이라 말했고, 백악관 관계자들은 진지하게 받아들여야 한다고 전했다(Semafor 인용). Bessent는 Nvidia에 정부 지원이 필요 없다며 반대했다.",
+   "title": "AI 데이터센터·메모리 수요 재평가",
+   "detail": "Goldman은 AI 데이터센터 구축이 2027년 약 35GW에서 2028년 약 57GW로 늘 것으로 봤다. 다음 확인점은 12/17 Micron 실적이다.",
+   "tag": "지속",
+   "trend": "up",
+   "importance": "HIGH",
+   "src": [
+    "s3"
+   ]
+  },
+  {
+   "title": "AI발 암호 보안 경고: 가상자산 급락·보안주 급등",
+   "detail": "미 기관들은 AI 기업들이 알린 발견이 일부 암호체계에 영향을 준다면서도 즉각적이고 광범위한 위협은 없다고 했다. Amazon·Anthropic·Microsoft 등 8개사가 새 표준의 조속한 도입을 지지했다.",
    "tag": "신규",
    "trend": "up",
    "importance": "MEDIUM",
    "src": [
-    "s8",
-    "s9"
-   ]
-  },
-  {
-   "title": "AI 인프라 수요: AWS 'AI칩이 진열대에 남지 않는다'",
-   "detail": "Garman AWS CEO는 re:Invent에서 자체 AI칩 수요를 강조하고 Trainium 4(2027년 하반기 생산)를 공개했다. 수요 신호는 강하지만 반도체 주가는 12/2 하락했다.",
-   "tag": "지속",
-   "trend": "steady",
-   "importance": "MEDIUM",
-   "src": [
-    "s10",
-    "s1"
+    "s11",
+    "s7"
    ]
   }
  ],
  "risks": [
   {
    "title": "12/8~9 FOMC 인상과 이후 추가 긴축",
-   "detail": "12/2 발표 전 시장은 12월 25bp 인상 90.9%, 50bp 인상 9.1%를 반영했다. 파생시장은 내년 두 차례 추가 인상도 시사해 5%대 장기금리가 고착될 수 있다.",
-   "watch": "12/4 11월 고용보고서, 12/8~9 FOMC",
+   "detail": "12월 25bp 인상은 대부분 반영됐고 ABN Amro 분석을 인용한 보도 기준 1월 인상도 약 75% 반영됐다. 고용이 강하면 5%대 장기금리가 더 부담이 될 수 있다.",
+   "watch": "12/4 11월 고용보고서(예상 비농업 9.2만 명, 실업률 4.1%), 12/9 FOMC 결정",
    "importance": "HIGH",
    "src": [
-    "s6",
-    "s7"
+    "s2",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "title": "AI 차입 투자와 신용 부담",
+   "detail": "Dalio는 빚으로 AI 주식을 산 투자자가 금리 상승 때 강제 매도에 몰릴 수 있다고 경고했다(2차 보도). 대형 클라우드 기업은 올해 2,790억 달러의 부채를 조달했다(LSEG 인용).",
+   "watch": "장기금리, AI 기업 CDS·회사채 발행 여건",
+   "importance": "MEDIUM",
+   "src": [
+    "s14"
    ]
   },
   {
@@ -92,103 +112,133 @@
    "watch": "중국 빅테크의 2027년 칩 발주, 수출통제 추가 조치",
    "importance": "MEDIUM",
    "src": [
-    "s4"
-   ]
-  },
-  {
-   "title": "유가 상승발 인플레 재점화",
-   "detail": "WTI는 12/1 4%대 급등에 이어 12/2에도 올라 87달러대다. 추가 상승은 금리 부담을 키울 수 있다.",
-   "watch": "WTI 90달러 접근 여부, 호르무즈 해협 상황",
-   "importance": "MEDIUM",
-   "src": [
-    "s1",
-    "s10"
+    "s15"
    ]
   }
  ],
- "flow": "Neutral 유지: Nvidia 중국 칩 전용 의혹 확대로 반도체 -2.59%·나스닥 -0.45%(다우 +0.63%), 10년물 5%대와 FOMC 인상 경계가 부담이다.",
+ "flow": "Neutral 유지: Micron 상향으로 반도체 +3.9% 반등(나스닥 +0.34%, 다우 -0.20%)했지만 Nvidia 청문 파장·비트코인 급락과 FOMC 인상 경계(약 92%)가 부담이다.",
  "sources": [
   {
    "id": "s1",
-   "title": "Dow Jones Industrial Average Gains 321.99 Points to 51,257.32 as Chip Stocks Slide 2.59%",
-   "publisher": "JBizNews",
-   "url": "https://jbiznews.com/dow-jones-industrial-average-gains-321-99-points-to-51257-32-as-chip-stocks-slide-2-59-and-nasdaq-composite-falls-0-45/",
-   "date": "2026-12-02",
+   "title": "미 증시 혼조 마감…반도체 강세에 나스닥·S&P500 상승, 다우는 하락",
+   "publisher": "서울신문",
+   "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500006",
+   "date": "2026-12-04",
    "tier": "언론"
   },
   {
    "id": "s2",
-   "title": "Nvidia CEO Jensen Huang's hearing in a word: Yikes",
-   "publisher": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-   "date": "2026-12-02",
+   "title": "[뉴욕증시 마감] 앤트로픽 8.3%↑ 증시 혼조, 나스닥 상승",
+   "publisher": "블록미디어",
+   "url": "https://www.blockmedia.co.kr/archives/1174249",
+   "date": "2026-12-04",
    "tier": "언론"
   },
   {
    "id": "s3",
-   "title": "Nvidia's top lawyer faces Congress after CEO shifts scrutiny onto him",
-   "publisher": "AFP (Yahoo)",
-   "url": "https://www.yahoo.com/news/politics/articles/nvidias-top-lawyer-faces-congress-151717698.html",
-   "date": "2026-12-02",
+   "title": "Why Micron Stock Is Up Today",
+   "publisher": "Motley Fool",
+   "url": "https://www.fool.com/investing/2026/12/03/why-micron-stock-is-up-today/",
+   "date": "2026-12-03",
    "tier": "언론"
   },
   {
    "id": "s4",
+   "title": "Transcript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee",
+   "publisher": "Tech Policy Press",
+   "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+   "date": "2026-12-03",
+   "tier": "언론"
+  },
+  {
+   "id": "s5",
+   "title": "Nvidia CEO Jensen Huang's Senate hearing: Live updates",
+   "publisher": "Boston Globe",
+   "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/",
+   "date": "2026-12-03",
+   "tier": "언론"
+  },
+  {
+   "id": "s6",
+   "title": "Trump Says Nvidia Investigation Should End If 'Nothing Is Found'",
+   "publisher": "Bloomberg (Yahoo)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/trump-says-nvidia-investigation-end-165941738.html",
+   "date": "2026-12-03",
+   "tier": "언론"
+  },
+  {
+   "id": "s7",
+   "title": "Bitcoin plunges on encryption warnings",
+   "publisher": "Al Jazeera (Reuters)",
+   "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings",
+   "date": "2026-12-03",
+   "tier": "언론"
+  },
+  {
+   "id": "s8",
+   "title": "Chip Stocks Rally on Quantum-Resistant Encryption (jobless claims)",
+   "publisher": "Chip Dispatch",
+   "url": "https://chipdispatch.com/articles/chip-stocks-rally-as-post-quantum-encryption-warnings-sink-banks",
+   "date": "2026-12-03",
+   "tier": "집계"
+  },
+  {
+   "id": "s9",
+   "title": "U.S. Treasury Prices Surge Then Retreat on Eve of Non-Farm Employment Report",
+   "publisher": "Longbridge",
+   "url": "https://longbridge.com/en/news/307657746",
+   "date": "2026-12-03",
+   "tier": "언론"
+  },
+  {
+   "id": "s10",
+   "title": "WTI Crude Settles Lower on Rising U.S. Inventories",
+   "publisher": "Wisevoter",
+   "url": "https://wisevoter.com/world/2026/12/03/wti-crude-settles-lower-rising-us-inventories",
+   "date": "2026-12-03",
+   "tier": "집계"
+  },
+  {
+   "id": "s11",
+   "title": "U.S. government urges faster move to quantum-resistant encryption",
+   "publisher": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+   "date": "2026-12-03",
+   "tier": "언론"
+  },
+  {
+   "id": "s12",
+   "title": "Fed Expected to Raise Rates to 4.00-4.25% in December",
+   "publisher": "Wisevoter",
+   "url": "https://wisevoter.com/world/us/2026/12/03/fed-expected-raise-rates-december-fomc",
+   "date": "2026-12-03",
+   "tier": "집계"
+  },
+  {
+   "id": "s13",
+   "title": "Jobs report and Michigan sentiment among key economic data due Friday",
+   "publisher": "Investing.com",
+   "url": "https://ca.investing.com/news/stock-market-news/jobs-report-and-michigan-sentiment-among-key-economic-data-due-friday-93CH-4994055",
+   "date": "2026-12-03",
+   "tier": "언론"
+  },
+  {
+   "id": "s14",
+   "title": "Dalio Warns of A.I. Stock Borrowing Risks",
+   "publisher": "Wisevoter",
+   "url": "https://wisevoter.com/world/us/2026/12/02/dalio-warns-ai-stock-borrowing-risk",
+   "date": "2026-12-02",
+   "tier": "집계"
+  },
+  {
+   "id": "s15",
    "title": "Why Nvidia Stock Is Down Today",
    "publisher": "Motley Fool (Yahoo)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/why-nvidia-stock-down-today-173702821.html",
    "date": "2026-12-02",
    "tier": "언론"
-  },
-  {
-   "id": "s5",
-   "title": "Treasury yields rise as equities pare losses (ADP November payrolls)",
-   "publisher": "Wisevoter",
-   "url": "https://wisevoter.com/world/us/2026/12/02/treasury-yields-rise-adp-november-payrolls",
-   "date": "2026-12-02",
-   "tier": "집계"
-  },
-  {
-   "id": "s6",
-   "title": "Markets Price 90.9% Chance of December Fed Rate Increase Ahead of ADP Data",
-   "publisher": "TokenPost",
-   "url": "https://www.tokenpost.com/news/investing/66919",
-   "date": "2026-12-02",
-   "tier": "언론"
-  },
-  {
-   "id": "s7",
-   "title": "US 10-Year Yield Holds Above 5%",
-   "publisher": "Trading Economics",
-   "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/606320",
-   "date": "2026-12-02",
-   "tier": "집계"
-  },
-  {
-   "id": "s8",
-   "title": "Nvidia shares jump after report says Trump is weighing government stake",
-   "publisher": "Forbes",
-   "url": "https://www.forbes.com/sites/siladityaray/2026/12/01/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker/",
-   "date": "2026-12-01",
-   "tier": "언론"
-  },
-  {
-   "id": "s9",
-   "title": "Trump Pushes Federal Stake in Nvidia As Cabinet Official Warns Against It",
-   "publisher": "Townhall",
-   "url": "https://townhall.com/news/jeff-charles/2026/12/01/trump-pushes-federal-stake-in-nvidia-as-bessent-warns-against-it-n2687300",
-   "date": "2026-12-01",
-   "tier": "언론"
-  },
-  {
-   "id": "s10",
-   "title": "Amazon AWS CEO on AI chips: 'We can't keep them on the shelf'",
-   "publisher": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/article/amazon-aws-ceo-on-ai-chips-we-cant-keep-them-on-the-shelf-214632582.html",
-   "date": "2026-12-01",
-   "tier": "언론"
   }
  ],
- "date": "2026-12-03",
- "generated_at": "2026-12-03T06:29:45+09:00"
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T06:32:06+09:00"
 }
