@@ -1,6 +1,8 @@
 {
- "updated_at": "2026-12-05 08:25 KST",
+ "updated_at": "2026-12-05 13:36 KST",
  "warnings": [
+  "MACRO HY Spread ← fred:BAMLH0A0HYM2 실패: FRED 실패 → BAMLH0A0HYM2: HTTPError 403 Client Error: Forbidden for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLH0A0HYM2 | BAMLH0A0HYM2: 연결 실패 ReadTimeout | BAMLH0A0H",
+  "MACRO HY Spread 전체 실패 → 캐시/static 사용",
   "MACRO BBB Spread ← fred:BAMLC0A4CBBB 실패: FRED 실패 → BAMLC0A4CBBB: HTTPError 403 Client Error: Forbidden for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLC0A4CBBB | BAMLC0A4CBBB: 연결 실패 ReadTimeout | BAMLC0A4",
   "MACRO BBB Spread 전체 실패 → 캐시/static 사용",
   "IPO 캘린더 1건 중 AI 관련 0건 (정상일 수 있음. 키워드는 IPO_AI_KEYWORDS)"
@@ -18,11 +20,11 @@
     "suffix": "T"
    },
    "USD/KRW": {
-    "value": 1318.08,
+    "value": 1322.7,
     "prev_month": 1331.47,
     "prev_year": 1437.91,
     "prev_2year": 1467.39,
-    "prev_day": 1325.58,
+    "prev_day": 1316.39,
     "kind": "pct"
    },
    "USD/JPY": {
@@ -126,7 +128,8 @@
     "prev_2year": 2.92,
     "prev_day": 3.48,
     "kind": "pp",
-    "suffix": "%"
+    "suffix": "%",
+    "stale": true
    },
    "BBB Spread": {
     "value": 1.17,
@@ -202,7 +205,7 @@
      "eps_est": 3.238,
      "eps_act": 3.32,
      "rev_est": null,
-     "rev_act": 29591000000
+     "rev_act": null
     }
    ]
   },
@@ -340,7 +343,7 @@
    "date": "2027-01-27",
    "ts": 1801083600,
    "d_day": 53,
-   "eps_est": 0.5047,
+   "eps_est": 0.5033,
    "rev_est": 29097152960,
    "quarters": [
     {
@@ -725,9 +728,9 @@
     "ticker": "BTC-USD",
     "theme": "Crypto",
     "currency": "USD",
-    "price": 45057.48,
+    "price": 44619.29,
     "prev_day": 52760.8906,
-    "turnover": 89414705152,
+    "turnover": 105154723840,
     "prev_month": 59535.6602,
     "prev_year": 87508.8281,
     "prev_2year": 93429.2031
@@ -736,7 +739,7 @@
     "ticker": "GC=F",
     "theme": "귀금속",
     "currency": "USD",
-    "price": 3820.1,
+    "price": 3783.3,
     "prev_day": 3770.8999,
     "turnover": null,
     "prev_month": 3665.8,
@@ -747,7 +750,7 @@
     "ticker": "SI=F",
     "theme": "귀금속",
     "currency": "USD",
-    "price": 46.5,
+    "price": 46.123,
     "prev_day": 45.926,
     "turnover": null,
     "prev_month": 42.918,
@@ -758,7 +761,7 @@
     "ticker": "HG=F",
     "theme": "산업금속",
     "currency": "USD",
-    "price": 5.6765,
+    "price": 5.6555,
     "prev_day": 5.618,
     "turnover": null,
     "prev_month": 5.462,
@@ -769,7 +772,7 @@
     "ticker": "CL=F",
     "theme": "원유",
     "currency": "USD",
-    "price": 83.07,
+    "price": 83.15,
     "prev_day": 84.36,
     "turnover": null,
     "prev_month": 82.4,
@@ -780,7 +783,7 @@
     "ticker": "NG=F",
     "theme": "천연가스",
     "currency": "USD",
-    "price": 3.553,
+    "price": 3.584,
     "prev_day": 3.659,
     "turnover": null,
     "prev_month": 3.383,
@@ -1049,7 +1052,7 @@
     "currency": "KRW",
     "price": 1253000.0,
     "prev_day": 1337000.0,
-    "turnover": 7473974592000.0,
+    "turnover": 7166667571000.0,
     "prev_month": 1237000.0,
     "prev_year": 651000.0,
     "prev_2year": 173900.0
@@ -1060,7 +1063,7 @@
     "currency": "KRW",
     "price": 188800.0,
     "prev_day": 201000.0,
-    "turnover": 5255255929600.0,
+    "turnover": 4948559014400.0,
     "prev_month": 191700.0,
     "prev_year": 119900.0,
     "prev_2year": 53200.0
@@ -1512,7 +1515,7 @@
      "rev_est": 28253140390
     },
     "4Q2026": {
-     "eps_est": 0.50473,
+     "eps_est": 0.5033,
      "rev_est": 29097152960
     }
    },
