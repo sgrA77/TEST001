@@ -1,0 +1,857 @@
+{
+ "version": 3,
+ "week_start": "2026-11-30",
+ "week_end": "2026-12-04",
+ "label": "2026.11.30 ~ 12.04",
+ "generated_at": "2026-12-05T18:38:26+09:00",
+ "thresholds": {
+  "KOSPI": 20.0,
+  "KOSDAQ": 30.0,
+  "ACCUM_BAND": 3.0,
+  "ACCUM_MAX_UP": 10.0,
+  "ACCUM_VOL": 0.0,
+  "ACCUM_MIN_CAP": 1000,
+  "ACCUM_LOOKBACK_WEEKS": 26,
+  "ACCUM_PAST_SURGE": 30.0,
+  "THEME_ORDER": [
+   "반도체",
+   "AI",
+   "방산",
+   "우주항공",
+   "친환경에너지",
+   "은행",
+   "증권",
+   "석유와가스"
+  ],
+  "ACCUM_THEMES": [
+   "반도체",
+   "AI",
+   "방산",
+   "우주항공",
+   "친환경에너지",
+   "은행",
+   "증권",
+   "석유와가스",
+   "제약",
+   "생명과학도구",
+   "조선",
+   "유류"
+  ],
+  "ACCUM_STREAK_BAND": 5.0,
+  "SURGE_MIN_CAP": 2000
+ },
+ "scanned": 2674,
+ "failed": 0,
+ "accum_before_history_filter": 125,
+ "kospi": [
+  {
+   "code": "281820",
+   "name": "케이씨텍",
+   "market": "KOSPI",
+   "price": 101100,
+   "cap_eok": 20016,
+   "vol_ratio": 1.1,
+   "last_day": "2026-12-04",
+   "prev_price": 83800,
+   "chg": 20.64,
+   "flags": [],
+   "sector": "반도체와반도체장비",
+   "theme": "반도체",
+   "news": [
+    {
+     "title": "케이씨텍, 333억 규모 반도체 제조 장비 공급계약",
+     "url": "https://n.news.naver.com/mnews/article/016/0002732258",
+     "office": "헤럴드경제",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "code": "010120",
+   "name": "LS ELECTRIC",
+   "market": "KOSPI",
+   "price": 160600,
+   "cap_eok": 240900,
+   "vol_ratio": 1.9,
+   "last_day": "2026-12-04",
+   "prev_price": 121500,
+   "chg": 32.18,
+   "flags": [],
+   "sector": "전기장비",
+   "theme": "친환경에너지",
+   "news": [
+    {
+     "title": "하루 8~9% 밀린 전력기기주…美 송전망 투자에 수주 앞당겨질까",
+     "url": "https://n.news.naver.com/mnews/article/014/0005614662",
+     "office": "파이낸셜뉴스",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "code": "298040",
+   "name": "효성중공업",
+   "market": "KOSPI",
+   "price": 2217000,
+   "cap_eok": 206725,
+   "vol_ratio": 1.7,
+   "last_day": "2026-12-04",
+   "prev_price": 1710000,
+   "chg": 29.65,
+   "flags": [],
+   "sector": "전기장비",
+   "theme": "친환경에너지",
+   "news": [
+    {
+     "title": "급등한 삼전닉스, 상위 1%는 추가 베팅…우선주까지 ‘폭풍 매수’ [주...",
+     "url": "https://n.news.naver.com/mnews/article/011/0004689423",
+     "office": "서울경제",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "code": "267260",
+   "name": "HD현대일렉트릭",
+   "market": "KOSPI",
+   "price": 548000,
+   "cap_eok": 197538,
+   "vol_ratio": 2.2,
+   "last_day": "2026-12-04",
+   "prev_price": 418000,
+   "chg": 31.1,
+   "flags": [],
+   "sector": "전기장비",
+   "theme": "친환경에너지",
+   "news": [
+    {
+     "title": "하루 8~9% 밀린 전력기기주…美 송전망 투자에 수주 앞당겨질까",
+     "url": "https://n.news.naver.com/mnews/article/014/0005614662",
+     "office": "파이낸셜뉴스",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "code": "000500",
+   "name": "가온전선",
+   "market": "KOSPI",
+   "price": 258500,
+   "cap_eok": 76975,
+   "vol_ratio": 2.1,
+   "last_day": "2026-12-04",
+   "prev_price": 209000,
+   "chg": 23.68,
+   "flags": [],
+   "sector": "전기장비",
+   "theme": "친환경에너지",
+   "news": [
+    {
+     "title": "美 전력망 투자 기대에 폭등한 전력기기주…다음 주 ETF 수급 희비 갈...",
+     "url": "https://n.news.naver.com/mnews/article/016/0002732808",
+     "office": "헤럴드경제",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "code": "006260",
+   "name": "LS",
+   "market": "KOSPI",
+   "price": 216500,
+   "cap_eok": 67548,
+   "vol_ratio": 1.6,
+   "last_day": "2026-12-04",
+   "prev_price": 167700,
+   "chg": 29.1,
+   "flags": [],
+   "sector": "전기장비",
+   "theme": "친환경에너지",
+   "news": [
+    {
+     "title": "韓 전력·반도체 對美 투자 시계 빨라지나…트럼프 BAAJA법 서명",
+     "url": "https://n.news.naver.com/mnews/article/009/0005773640",
+     "office": "매일경제",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "code": "001440",
+   "name": "대한전선",
+   "market": "KOSPI",
+   "price": 21650,
+   "cap_eok": 42432,
+   "vol_ratio": 4.5,
+   "last_day": "2026-12-04",
+   "prev_price": 17760,
+   "chg": 21.9,
+   "flags": [],
+   "sector": "전기장비",
+   "theme": "친환경에너지",
+   "news": [
+    {
+     "title": "트럼프도 2200조 투자 빗장 풀었다…다시 뛰는 K-전력기기",
+     "url": "https://n.news.naver.com/mnews/article/215/0001275080",
+     "office": "한국경제TV",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "code": "062040",
+   "name": "산일전기",
+   "market": "KOSPI",
+   "price": 137800,
+   "cap_eok": 42226,
+   "vol_ratio": 2.1,
+   "last_day": "2026-12-04",
+   "prev_price": 103100,
+   "chg": 33.66,
+   "flags": [],
+   "sector": "전기장비",
+   "theme": "친환경에너지",
+   "news": [
+    {
+     "title": "급등한 삼전닉스, 상위 1%는 추가 베팅…우선주까지 ‘폭풍 매수’ [주...",
+     "url": "https://n.news.naver.com/mnews/article/011/0004689423",
+     "office": "서울경제",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "code": "103590",
+   "name": "일진전기",
+   "market": "KOSPI",
+   "price": 65000,
+   "cap_eok": 30996,
+   "vol_ratio": 1.7,
+   "last_day": "2026-12-04",
+   "prev_price": 53800,
+   "chg": 20.82,
+   "flags": [],
+   "sector": "전기장비",
+   "theme": "친환경에너지",
+   "news": [
+    {
+     "title": "전선주, 美 BAAJA 하원 통과에 동반 강세",
+     "url": "https://n.news.naver.com/mnews/article/003/0014358200",
+     "office": "뉴시스",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "code": "006340",
+   "name": "대원전선",
+   "market": "KOSPI",
+   "price": 10930,
+   "cap_eok": 8571,
+   "vol_ratio": 13.6,
+   "last_day": "2026-12-04",
+   "prev_price": 7730,
+   "chg": 41.4,
+   "flags": [],
+   "sector": "전기장비",
+   "theme": "친환경에너지",
+   "news": [
+    {
+     "title": "엔비디아 3% 내렸는데 ‘삼전닉스’ 동반 상승…코스닥 2%대 강세",
+     "url": "https://n.news.naver.com/mnews/article/009/0005772670",
+     "office": "매일경제",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "code": "317400",
+   "name": "자이에스앤디",
+   "market": "KOSPI",
+   "price": 7550,
+   "cap_eok": 2928,
+   "vol_ratio": 1.5,
+   "last_day": "2026-12-04",
+   "prev_price": 6210,
+   "chg": 21.58,
+   "flags": [],
+   "sector": "건설",
+   "theme": "건설",
+   "news": [
+    {
+     "title": "[서울데이터랩]코스피, 장 초반 5,299.53로 강세…외국인·개인 동반 매...",
+     "url": "https://n.news.naver.com/mnews/article/081/0003704796",
+     "office": "서울신문",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "code": "085620",
+   "name": "미래에셋생명",
+   "market": "KOSPI",
+   "price": 24500,
+   "cap_eok": 33119,
+   "vol_ratio": 15.6,
+   "last_day": "2026-12-04",
+   "prev_price": 17690,
+   "chg": 38.5,
+   "flags": [],
+   "sector": "생명보험",
+   "theme": "생명보험",
+   "news": [
+    {
+     "title": "'투자의 귀재' 버핏의 숨은 무기는 '보험'…투자 실탄 9200배 불렸다",
+     "url": "https://n.news.naver.com/mnews/article/421/0009322294",
+     "office": "뉴스1",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "code": "009155",
+   "name": "삼성전기우",
+   "market": "KOSPI",
+   "price": 353500,
+   "cap_eok": 10276,
+   "vol_ratio": 1.4,
+   "last_day": "2026-12-04",
+   "prev_price": 292500,
+   "chg": 20.85,
+   "flags": [],
+   "sector": "전자장비와기기",
+   "theme": "전자장비와기기",
+   "news": [
+    {
+     "title": "[특징주] 삼성전기, 엔비디아와 협력 강화에 7%대 상승(종합)",
+     "url": "https://n.news.naver.com/mnews/article/001/0016449691",
+     "office": "연합뉴스",
+     "date": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "code": "002240",
+   "name": "고려제강",
+   "market": "KOSPI",
+   "price": 16720,
+   "cap_eok": 4514,
+   "vol_ratio": 19.0,
+   "last_day": "2026-12-04",
+   "prev_price": 13710,
+   "chg": 21.95,
+   "flags": [],
+   "sector": "철강",
+   "theme": "철강",
+   "news": [
+    {
+     "title": "[서울데이터랩]코스피, 장 초반 5619.51로 출발 후 강세 지속…반도체...",
+     "url": "https://n.news.naver.com/mnews/article/081/0003705991",
+     "office": "서울신문",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "code": "489790",
+   "name": "한화비전",
+   "market": "KOSPI",
+   "price": 43850,
+   "cap_eok": 22139,
+   "vol_ratio": 1.5,
+   "last_day": "2026-12-04",
+   "prev_price": 35850,
+   "chg": 22.32,
+   "flags": [],
+   "sector": "통신장비",
+   "theme": "통신장비",
+   "news": [
+    {
+     "title": "[증시 인사이트] \"오전엔 천국 오후엔 지옥\"…코스피, 급등락 계속 될...",
+     "url": "https://n.news.naver.com/mnews/article/374/0000547715",
+     "office": "SBS Biz",
+     "date": "2026-12-04"
+    }
+   ]
+  }
+ ],
+ "kosdaq": [
+  {
+   "code": "356680",
+   "name": "엑스게이트",
+   "market": "KOSDAQ",
+   "price": 31650,
+   "cap_eok": 9034,
+   "vol_ratio": 10.5,
+   "last_day": "2026-12-04",
+   "prev_price": 14290,
+   "chg": 121.48,
+   "flags": [],
+   "sector": "소프트웨어",
+   "theme": "AI",
+   "news": [
+    {
+     "title": "상한가부터 하락 전환까지…폭락장 속 희비 엇갈린 테마는 [이런국장...",
+     "url": "https://n.news.naver.com/mnews/article/011/0004689666",
+     "office": "서울경제",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "code": "052400",
+   "name": "코나아이",
+   "market": "KOSDAQ",
+   "price": 24850,
+   "cap_eok": 5299,
+   "vol_ratio": 4.5,
+   "last_day": "2026-12-04",
+   "prev_price": 18660,
+   "chg": 33.17,
+   "flags": [],
+   "sector": "IT서비스",
+   "theme": "AI",
+   "news": [
+    {
+     "title": "[특징주] 코나아이, 지역화폐 예산확대에 21% 급등후 하락 마감(종합)",
+     "url": "https://n.news.naver.com/mnews/article/001/0016481401",
+     "office": "연합뉴스",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "code": "263860",
+   "name": "지니언스",
+   "market": "KOSDAQ",
+   "price": 54800,
+   "cap_eok": 4976,
+   "vol_ratio": 1.2,
+   "last_day": "2026-12-04",
+   "prev_price": 40850,
+   "chg": 34.15,
+   "flags": [],
+   "sector": "소프트웨어",
+   "theme": "AI",
+   "news": [
+    {
+     "title": "상한가부터 하락 전환까지…폭락장 속 희비 엇갈린 테마는 [이런국장...",
+     "url": "https://n.news.naver.com/mnews/article/011/0004689666",
+     "office": "서울경제",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "code": "053300",
+   "name": "한국정보인증",
+   "market": "KOSDAQ",
+   "price": 8420,
+   "cap_eok": 3331,
+   "vol_ratio": 17.7,
+   "last_day": "2026-12-04",
+   "prev_price": 5740,
+   "chg": 46.69,
+   "flags": [],
+   "sector": "IT서비스",
+   "theme": "AI",
+   "news": [
+    {
+     "title": "상한가부터 하락 전환까지…폭락장 속 희비 엇갈린 테마는 [이런국장...",
+     "url": "https://n.news.naver.com/mnews/article/011/0004689666",
+     "office": "서울경제",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "code": "024840",
+   "name": "KBI메탈",
+   "market": "KOSDAQ",
+   "price": 4845,
+   "cap_eok": 2116,
+   "vol_ratio": 3.0,
+   "last_day": "2026-12-04",
+   "prev_price": 3625,
+   "chg": 33.66,
+   "flags": [],
+   "sector": "전기장비",
+   "theme": "친환경에너지",
+   "news": [
+    {
+     "title": "美 전력망 규제 완화 기대에…전선·전력기기株 이틀째 강세[이런국장...",
+     "url": "https://n.news.naver.com/mnews/article/011/0004688923",
+     "office": "서울경제",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "code": "065350",
+   "name": "신성델타테크",
+   "market": "KOSDAQ",
+   "price": 42500,
+   "cap_eok": 11681,
+   "vol_ratio": 5.0,
+   "last_day": "2026-12-04",
+   "prev_price": 32550,
+   "chg": 30.57,
+   "flags": [],
+   "sector": "가정용기기와용품",
+   "theme": "가정용기기와용품",
+   "news": [
+    {
+     "title": "K팝 IP 사업 뮤즈엠, 433억원 투자 유치 [투자 ABC]",
+     "url": "https://n.news.naver.com/mnews/article/011/0004688627",
+     "office": "서울경제",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "code": "203650",
+   "name": "드림시큐리티",
+   "market": "KOSDAQ",
+   "price": 3545,
+   "cap_eok": 3605,
+   "vol_ratio": 20.1,
+   "last_day": "2026-12-04",
+   "prev_price": 2255,
+   "chg": 57.21,
+   "flags": [],
+   "sector": "상업서비스와공급품",
+   "theme": "상업서비스와공급품",
+   "news": [
+    {
+     "title": "상한가부터 하락 전환까지…폭락장 속 희비 엇갈린 테마는 [이런국장...",
+     "url": "https://n.news.naver.com/mnews/article/011/0004689666",
+     "office": "서울경제",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "code": "456010",
+   "name": "아이씨티케이",
+   "market": "KOSDAQ",
+   "price": 33700,
+   "cap_eok": 4940,
+   "vol_ratio": 11.7,
+   "last_day": "2026-12-04",
+   "prev_price": 17870,
+   "chg": 88.58,
+   "flags": [],
+   "sector": "통신장비",
+   "theme": "통신장비",
+   "news": [
+    {
+     "title": "[특징주] 보안株 '급등'⋯AI 해킹 '보안 투자' 기대감",
+     "url": "https://n.news.naver.com/mnews/article/031/0001081154",
+     "office": "아이뉴스24",
+     "date": "2026-12-04"
+    }
+   ]
+  }
+ ],
+ "accum": [
+  {
+   "code": "093320",
+   "name": "케이아이엔엑스",
+   "market": "KOSDAQ",
+   "price": 173900,
+   "cap_eok": 8486,
+   "vol_ratio": 0.5,
+   "last_day": "2026-12-04",
+   "open_price": 172200,
+   "open_chg": 0.99,
+   "max_up": 2.5,
+   "range": 2.9,
+   "flags": [],
+   "sector": "IT서비스",
+   "theme": "AI",
+   "surge_n": 1,
+   "surge_last": "2026-10-30",
+   "surge_max": 30.1,
+   "flat_n": 12,
+   "hist_weeks": 26,
+   "streak_n": 5,
+   "streak_max": 5
+  },
+  {
+   "code": "079940",
+   "name": "가비아",
+   "market": "KOSDAQ",
+   "price": 49150,
+   "cap_eok": 6596,
+   "vol_ratio": 1.2,
+   "last_day": "2026-12-04",
+   "open_price": 48250,
+   "open_chg": 1.87,
+   "max_up": 8.8,
+   "range": 9.5,
+   "flags": [],
+   "sector": "IT서비스",
+   "theme": "AI",
+   "surge_n": 1,
+   "surge_last": "2026-07-24",
+   "surge_max": 40.3,
+   "flat_n": 12,
+   "hist_weeks": 26,
+   "streak_n": 5,
+   "streak_max": 5
+  },
+  {
+   "code": "051600",
+   "name": "한전KPS",
+   "market": "KOSPI",
+   "price": 34950,
+   "cap_eok": 15728,
+   "vol_ratio": 0.8,
+   "last_day": "2026-12-04",
+   "open_price": 34900,
+   "open_chg": 0.14,
+   "max_up": 4.6,
+   "range": 5.9,
+   "flags": [],
+   "sector": "전기유틸리티",
+   "theme": "친환경에너지",
+   "surge_n": 1,
+   "surge_last": "2026-06-12",
+   "surge_max": 31.3,
+   "flat_n": 9,
+   "hist_weeks": 26,
+   "streak_n": 3,
+   "streak_max": 8
+  },
+  {
+   "code": "024060",
+   "name": "흥구석유",
+   "market": "KOSDAQ",
+   "price": 9830,
+   "cap_eok": 1475,
+   "vol_ratio": 0.8,
+   "last_day": "2026-12-04",
+   "open_price": 9940,
+   "open_chg": -1.11,
+   "max_up": 5.1,
+   "range": 6.5,
+   "flags": [],
+   "sector": "석유와가스",
+   "theme": "유류",
+   "surge_n": 1,
+   "surge_last": "2026-09-11",
+   "surge_max": 35.0,
+   "flat_n": 8,
+   "hist_weeks": 26,
+   "streak_n": 3,
+   "streak_max": 6
+  },
+  {
+   "code": "323350",
+   "name": "다원넥스뷰",
+   "market": "KOSDAQ",
+   "price": 15080,
+   "cap_eok": 1208,
+   "vol_ratio": 1.2,
+   "last_day": "2026-12-04",
+   "open_price": 15100,
+   "open_chg": -0.13,
+   "max_up": 8.5,
+   "range": 16.5,
+   "flags": [],
+   "sector": "반도체와반도체장비",
+   "theme": "반도체",
+   "surge_n": 1,
+   "surge_last": "2026-11-13",
+   "surge_max": 42.9,
+   "flat_n": 5,
+   "hist_weeks": 26,
+   "streak_n": 3,
+   "streak_max": 3
+  },
+  {
+   "code": "389260",
+   "name": "대명에너지",
+   "market": "KOSDAQ",
+   "price": 12300,
+   "cap_eok": 2204,
+   "vol_ratio": 0.2,
+   "last_day": "2026-12-04",
+   "open_price": 12200,
+   "open_chg": 0.82,
+   "max_up": 10.0,
+   "range": 12.4,
+   "flags": [],
+   "sector": "에너지장비및서비스",
+   "theme": "친환경에너지",
+   "surge_n": 1,
+   "surge_last": "2026-11-06",
+   "surge_max": 35.2,
+   "flat_n": 7,
+   "hist_weeks": 26,
+   "streak_n": 2,
+   "streak_max": 6
+  },
+  {
+   "code": "310210",
+   "name": "보로노이",
+   "market": "KOSDAQ",
+   "price": 151700,
+   "cap_eok": 28241,
+   "vol_ratio": 1.5,
+   "last_day": "2026-12-04",
+   "open_price": 154400,
+   "open_chg": -1.75,
+   "max_up": 7.1,
+   "range": 15.7,
+   "flags": [],
+   "sector": "제약",
+   "theme": "제약",
+   "surge_n": 2,
+   "surge_last": "2026-11-27",
+   "surge_max": 44.7,
+   "flat_n": 4,
+   "hist_weeks": 26,
+   "streak_n": 1,
+   "streak_max": 3
+  },
+  {
+   "code": "187660",
+   "name": "페니트리움바이오",
+   "market": "KOSDAQ",
+   "price": 7100,
+   "cap_eok": 4542,
+   "vol_ratio": 0.8,
+   "last_day": "2026-12-04",
+   "open_price": 7000,
+   "open_chg": 1.43,
+   "max_up": 4.3,
+   "range": 11.3,
+   "flags": [],
+   "sector": "제약",
+   "theme": "제약",
+   "surge_n": 2,
+   "surge_last": "2026-09-11",
+   "surge_max": 41.7,
+   "flat_n": 4,
+   "hist_weeks": 26,
+   "streak_n": 1,
+   "streak_max": 2
+  },
+  {
+   "code": "004310",
+   "name": "현대약품",
+   "market": "KOSPI",
+   "price": 6340,
+   "cap_eok": 2029,
+   "vol_ratio": 0.5,
+   "last_day": "2026-12-04",
+   "open_price": 6280,
+   "open_chg": 0.96,
+   "max_up": 7.3,
+   "range": 8.4,
+   "flags": [],
+   "sector": "제약",
+   "theme": "제약",
+   "surge_n": 2,
+   "surge_last": "2026-07-17",
+   "surge_max": 55.6,
+   "flat_n": 3,
+   "hist_weeks": 26,
+   "streak_n": 1,
+   "streak_max": 2
+  },
+  {
+   "code": "000250",
+   "name": "삼천당제약",
+   "market": "KOSDAQ",
+   "price": 190000,
+   "cap_eok": 44569,
+   "vol_ratio": 0.9,
+   "last_day": "2026-12-04",
+   "open_price": 195300,
+   "open_chg": -2.71,
+   "max_up": 5.2,
+   "range": 10.3,
+   "flags": [],
+   "sector": "제약",
+   "theme": "제약",
+   "surge_n": 1,
+   "surge_last": "2026-11-27",
+   "surge_max": 31.6,
+   "flat_n": 7,
+   "hist_weeks": 26,
+   "streak_n": 1,
+   "streak_max": 3
+  },
+  {
+   "code": "032820",
+   "name": "우리기술",
+   "market": "KOSDAQ",
+   "price": 9090,
+   "cap_eok": 15706,
+   "vol_ratio": 2.0,
+   "last_day": "2026-12-04",
+   "open_price": 9050,
+   "open_chg": 0.44,
+   "max_up": 9.8,
+   "range": 15.9,
+   "flags": [],
+   "sector": "우주항공과국방",
+   "theme": "방산",
+   "surge_n": 1,
+   "surge_last": "2026-09-11",
+   "surge_max": 32.2,
+   "flat_n": 4,
+   "hist_weeks": 26,
+   "streak_n": 1,
+   "streak_max": 2
+  },
+  {
+   "code": "053610",
+   "name": "프로텍",
+   "market": "KOSDAQ",
+   "price": 69900,
+   "cap_eok": 6291,
+   "vol_ratio": 0.8,
+   "last_day": "2026-12-04",
+   "open_price": 69800,
+   "open_chg": 0.14,
+   "max_up": 9.6,
+   "range": 12.5,
+   "flags": [],
+   "sector": "반도체와반도체장비",
+   "theme": "반도체",
+   "surge_n": 1,
+   "surge_last": "2026-11-13",
+   "surge_max": 40.8,
+   "flat_n": 6,
+   "hist_weeks": 26,
+   "streak_n": 1,
+   "streak_max": 3
+  },
+  {
+   "code": "100090",
+   "name": "SK오션플랜트",
+   "market": "KOSPI",
+   "price": 9880,
+   "cap_eok": 6173,
+   "vol_ratio": 0.7,
+   "last_day": "2026-12-04",
+   "open_price": 9800,
+   "open_chg": 0.82,
+   "max_up": 6.7,
+   "range": 8.3,
+   "flags": [],
+   "sector": "에너지장비및서비스",
+   "theme": "친환경에너지",
+   "surge_n": 1,
+   "surge_last": "2026-07-24",
+   "surge_max": 37.6,
+   "flat_n": 6,
+   "hist_weeks": 26,
+   "streak_n": 1,
+   "streak_max": 2
+  }
+ ]
+}
