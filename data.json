@@ -1,6 +1,10 @@
 {
- "updated_at": "2026-12-06 06:33 KST",
+ "updated_at": "2026-12-06 11:42 KST",
  "warnings": [
+  "MACRO HY Spread ← fred:BAMLH0A0HYM2 실패: FRED 실패 → BAMLH0A0HYM2: HTTPError 403 Client Error: Forbidden for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLH0A0HYM2 | BAMLH0A0HYM2: 연결 실패 ReadTimeout | BAMLH0A0H",
+  "MACRO HY Spread 전체 실패 → 캐시/static 사용",
+  "MACRO BBB Spread ← fred:BAMLC0A4CBBB 실패: FRED 실패 → BAMLC0A4CBBB: HTTPError 403 Client Error: Forbidden for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLC0A4CBBB | BAMLC0A4CBBB: 연결 실패 ReadTimeout | BAMLC0A4",
+  "MACRO BBB Spread 전체 실패 → 캐시/static 사용",
   "IPO 캘린더 1건 중 AI 관련 0건 (정상일 수 있음. 키워드는 IPO_AI_KEYWORDS)"
  ],
  "macro": {
@@ -124,7 +128,8 @@
     "prev_2year": 2.92,
     "prev_day": 3.48,
     "kind": "pp",
-    "suffix": "%"
+    "suffix": "%",
+    "stale": true
    },
    "BBB Spread": {
     "value": 1.17,
@@ -133,7 +138,8 @@
     "prev_2year": 1.02,
     "prev_day": 1.18,
     "kind": "pp",
-    "suffix": "%"
+    "suffix": "%",
+    "stale": true
    }
   }
  },
@@ -199,7 +205,7 @@
      "eps_est": 3.238,
      "eps_act": 3.32,
      "rev_est": null,
-     "rev_act": null
+     "rev_act": 29591000000
     }
    ]
   },
@@ -722,9 +728,9 @@
     "ticker": "BTC-USD",
     "theme": "Crypto",
     "currency": "USD",
-    "price": 43808.49,
+    "price": 43720.34,
     "prev_day": 45358.2891,
-    "turnover": 103514587136,
+    "turnover": 73394552832,
     "prev_month": 59535.6602,
     "prev_year": 87508.8281,
     "prev_2year": 93429.2031
@@ -1046,7 +1052,7 @@
     "currency": "KRW",
     "price": 1253000.0,
     "prev_day": 1337000.0,
-    "turnover": 7473974592000.0,
+    "turnover": 7166667571000.0,
     "prev_month": 1237000.0,
     "prev_year": 651000.0,
     "prev_2year": 173900.0
@@ -1057,7 +1063,7 @@
     "currency": "KRW",
     "price": 188800.0,
     "prev_day": 201000.0,
-    "turnover": 5255255929600.0,
+    "turnover": 4948559014400.0,
     "prev_month": 191700.0,
     "prev_year": 119900.0,
     "prev_2year": 53200.0
