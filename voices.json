@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-08",
  "window": "최근 3개월(기간 밖 항목은 표시)",
  "summary": [
-  "빅테크·AI 수장은 대체로 **수요 강세**(MS·Alphabet·Amazon·AMD·올트먼), 머스크는 내년 AI 자금 부족을, 아모데이는 속도 제한을 말함. Nvidia 황 CEO는 12/3 청문에서 칩 밀수는 있다고 보지만 알면서 판 적은 없다는 입장.",
-  "투자업계는 강세·낙관(핑크·윌슨·그레이)과 경계(달리오·그리핀·건들락·버리)로 갈림. 달리오는 AI 주식 차입 투자를 경고. 거스트너는 중립, 드러켄밀러는 신중.",
-  "정책: 트럼프는 12/3 Nvidia 조사에 대해 혐의가 없으면 끝내야 한다며 황을 옹호. 베센트는 정부의 Nvidia 지분 참여에 반대(2차 보도). 워시는 10/28 인플레가 여전히 높다고 발언."
+  "빅테크·AI 수장은 **속도·비용 신중론**이 늘어남: 올트먼은 자기개선 AI에 공통 제한, 아모데이는 국제 합의 없는 일방 중단 반대, 나델라는 결과 없는 AI 사용은 비용이라고 지적. 재시·저커버그·리사 수는 기존의 확대·강세 입장.",
+  "투자업계는 강세·낙관(윌슨·핑크·그레이)과 경계(달리오·그리핀·건들락·버리)로 갈림. 윌슨은 12/7 조정 저점 통과와 반도체 강세를 제시. 거스트너는 중립, 드러켄밀러는 신중.",
+  "정책: 트럼프는 12/6 '대폭 금리 인하'를 요구했고 시장은 12/9 25bp 인상을 반영. 베센트는 정부의 Nvidia 지분 참여에 반대(2차 보도)."
  ],
  "groups": [
   {
@@ -27,12 +27,12 @@
     {
      "who": "나델라",
      "org": "Microsoft",
-     "stance": "강세",
-     "quote": "\"They're playing a vertical stack game. I am playing a model system game.\"",
-     "date": "11/18 DealBook(제3자 녹취)",
-     "detail": "AI 모델 경쟁에서 시스템 전략을 강조(미검수 녹취). 앞서 10/28 실적(2차 보도): 매출 922.8억$(+19%), Azure +48%, 분기 capex 393.7억$(+103%).",
+     "stance": "신중",
+     "quote": "\"Any use of intelligence without a clear path to an outcome is a cost, not an asset.\"",
+     "date": "12/6 LinkedIn 에세이(Fortune 인용)",
+     "detail": "AI를 얼마나 투입할 수 있느냐가 아니라 그 업무가 얼마만큼의 지능을 쓸 가치가 있느냐가 문제라며, 결과 대비 비용을 강조. 앞서 10/28 실적(2차 보도): 매출 922.8억$(+19%), Azure +48%.",
      "src": [
-      66,
+      70,
       32
      ],
      "outside": false
@@ -107,13 +107,13 @@
     {
      "who": "올트먼",
      "org": "OpenAI",
-     "stance": "강세",
-     "quote": "AI의 도약은 \"astonishing\"",
-     "date": "12월 AWS re:Invent(2차 보도)",
-     "detail": "진전이 느려지지 않을 것이며 2027년은 더 거셀 수 있다는 취지(NewsBytes 요약, 직접 인용은 한 단어만 확인). 앞서 8월 TIME에서는 계획 중인 컴퓨트를 모두 수익성 있게 쓸 수 있을 것이라 발언.",
+     "stance": "신중",
+     "quote": "\"we are going to need common limits about how fast and how far that is allowed to go.\"",
+     "date": "12/6 a16z 인터뷰(2차 보도)",
+     "detail": "AI가 스스로를 개선하는 방식(RSI)의 속도와 범위에 공통 제한이 필요하며 영구적 제한일 필요는 없다는 취지. 앞서 AWS re:Invent에서는 AI 도약이 \"astonishing\"하다고 발언(2차 보도).",
      "src": [
-      62,
-      6
+      71,
+      62
      ],
      "outside": false
     },
@@ -121,10 +121,11 @@
      "who": "아모데이",
      "org": "Anthropic",
      "stance": "신중",
-     "quote": "\"no one should trust self-regulation by large tech companies as a complete solution\"",
-     "date": "11/30 에세이",
-     "detail": "11/30 에세이 'We Must Pace the Frontier, Part 2'에서 프런티어 AI 연방 입법 5원칙(위험평가·의무 테스트·내장 평가자·60~90일 '속도 제한'·차단 권한 가진 연방기관)을 제안. 차기 모델 사전학습을 11월→1월로 최소 6주 연기. ANT는 당일 약 +10%(2차 보도 기준).",
+     "quote": "\"Anthropic should not unilaterally pause, and the U.S. AI industry should not unilaterally pause\"",
+     "date": "12/6 X 글(2차 보도)",
+     "detail": "중국을 포함해 검증 가능한 국제 합의가 있을 때에만 일시 중단을 지지한다는 취지. 차기 모델 학습을 최소 6주 늦추고 기술 인력 100명 이상을 안전·보안에 재배치. 11/30 에세이에서는 '속도 제한' 등 연방 입법 5원칙을 제안.",
      "src": [
+      72,
       54
      ],
      "outside": false
@@ -151,13 +152,14 @@
      "who": "핑크",
      "org": "BlackRock",
      "stance": "강세",
-     "quote": "버블이 아니라 그 반대\" (5/5)",
-     "date": "5/5 Milken · 기간 밖",
-     "detail": "\"AI 버블이 아니라 그 반대, 충분히 빠르게 못 가고 있다\". 수요가 예상보다 훨씬 빠르게 증가, 건설은 부채·사모신용으로 조달 전망.",
+     "quote": "\"If we have a moratorium of some sort in this country, we will be in a recession.\"",
+     "date": "10/14 CNBC 인터뷰(2차 보도)",
+     "detail": "데이터센터 건설이 중단되면 미국이 침체에 빠질 것이며 데이터센터는 문제가 아니라 일자리를 만든다는 취지. 5월에는 'AI 버블은 없다'고 발언.",
      "src": [
+      73,
       8
      ],
-     "outside": true
+     "outside": false
     },
     {
      "who": "달리오",
@@ -189,10 +191,11 @@
      "who": "그레이",
      "org": "Blackstone",
      "stance": "낙관",
-     "quote": "AI 수요는 \"almost parabolic\"",
-     "date": "10/22 Bloomberg 인터뷰",
-     "detail": "Blackstone 3분기 실적일 인터뷰에서 \"컴퓨트 부족은 명백하다\"는 취지로 발언(자동 생성 자막 기준).",
+     "quote": "\"I think the negativity has gone too far in aggregate\"",
+     "date": "11월 중순 TomorrowX Summit(11/23 보도)",
+     "detail": "\"시장에 버블 경계가 분명히 높게 켜져 있다\"면서도 전체적으로는 비관이 지나치다고 평가. 10/22에는 AI 수요가 \"almost parabolic\"하다고 발언.",
      "src": [
+      74,
       61
      ],
      "outside": false
@@ -201,11 +204,11 @@
      "who": "마이클 윌슨",
      "org": "Morgan Stanley",
      "stance": "강세",
-     "quote": "\"Don't hesitate, it's go time.\"",
-     "date": "11/30 (Kiplinger 인용)",
-     "detail": "Morgan Stanley 전략팀은 Fed 긴축이 시장 우려보다 덜할 것이라 보며 매수 리스트(GEV·AVGO 등)를 제시. 언론 인용 기준.",
+     "quote": "\"Price action supports our view that stocks made an important low two weeks ago.\"",
+     "date": "12/7 노트(Bloomberg 보도)",
+     "detail": "12월 FOMC를 올해 마지막 정리 이벤트로 보고, 매파 반응에 따른 하락은 매수하겠다는 입장. 6월 이후 처음으로 반도체주에 강세 의견.",
      "src": [
-      55
+      75
      ],
      "outside": false
     },
@@ -281,13 +284,12 @@
      "who": "트럼프",
      "org": "대통령",
      "stance": "정책",
-     "quote": "\"if nothing is found, it should be ended\"",
-     "date": "12/3 소셜미디어 글(Bloomberg 보도)",
-     "detail": "의회는 철저히 하되 아무것도 없으면 조사를 끝내야 한다며 Huang을 옹호, \"I don't want to be presiding over a Financial Collapse\"라고 씀. 12/1 보도에서는 정부의 Nvidia 지분 참여를 생각해 봤다고 언급.",
+     "quote": "\"We don't need a little rate cut\" / \"We need a giant one\"",
+     "date": "12/6 소셜미디어 글",
+     "detail": "FOMC를 앞두고 대폭 인하를 요구하며 주택시장이 Fed 때문에 '죽었다'고 주장. 12/3에는 Nvidia 조사에서 아무것도 없으면 끝내야 한다며 Huang을 옹호.",
      "src": [
-      65,
-      59,
-      60
+      76,
+      65
      ],
      "outside": false
     },
@@ -656,6 +658,41 @@
    "n": 69,
    "title": "Michael Burry Is Almost All Long (24/7 Wall St., 2026-11-30)",
    "url": "https://247wallst.com/investing/2026/11/30/michael-burry-is-almost-all-long-but-he-wants-you-to-read-this-ai-debt-warning-first"
+  },
+  {
+   "n": 70,
+   "title": "Nadella 에세이 'The Two Frontiers of Intelligence' 보도 (Fortune, 2026-12-07)",
+   "url": "https://fortune.com/2026/12/07/microsoft-ceo-satya-nadella-ai-question-every-business-should-asking-how-much-intelligence-task-worth-cfo/"
+  },
+  {
+   "n": 71,
+   "title": "Altman, 자기개선 AI 제한 지지 (24/7 Wall St., 2026-12-07)",
+   "url": "https://247wallst.com/investing/2026/12/07/openais-sam-altman-an-accelerationist-now-backs-limits-on-ai-improving-itself/"
+  },
+  {
+   "n": 72,
+   "title": "Amodei, 일방적 개발 중단 반대 (TheDesk, 2026-12)",
+   "url": "https://thedesk.net/2026/12/anthropic-openai-cryptography-security-issues-ai-development/"
+  },
+  {
+   "n": 73,
+   "title": "BlackRock 핑크 CNBC 발언 (Moneywise/Yahoo, 2026-10-16)",
+   "url": "https://finance.yahoo.com/economy/articles/blackrocks-larry-fink-says-data-110000262.html"
+  },
+  {
+   "n": 74,
+   "title": "TomorrowX Summit 발언 (TheStreet Pro, 2026-11-23)",
+   "url": "https://pro.thestreet.com/market-commentary/4-wall-street-legends-offer-the-same-3-word-response-to-ai-uncertainty"
+  },
+  {
+   "n": 75,
+   "title": "Morgan Stanley Wilson 노트 (Bloomberg/Yahoo, 2026-12-07)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-wilson-sees-fed-093011606.html"
+  },
+  {
+   "n": 76,
+   "title": "Trump calls for 'giant' rate cut (Al Jazeera, 2026-12-06)",
+   "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting"
   }
  ]
 }

@@ -1,170 +1,204 @@
 {
  "version": 2,
- "data_as_of": "2026-12-04 미국 장 마감",
+ "data_as_of": "2026-12-07 미국 장 마감",
  "market_view": {
   "label": "Neutral",
-  "summary": "12/4 나스닥 -2.37%(24,186.78), S&P 500 -1.47%(7,297.07), 다우 -0.77%로 AI 투매가 재개됐다. OpenAI 매출 부진 보도와 Nvidia 10-Q 제출 지연이 겹쳤고, 고용 -6천 명에도 10년물은 5.02%로 높다. 12/9 FOMC 인상(94% 이상 반영)과 12/10 CPI가 다음 분기점이다.",
-  "ai_line": "Nvidia 약 -8%, Broadcom·AMD 약 -8%, Oracle -8.5%(3년 최저)로 AI 반도체·인프라가 동반 급락, 이번 주 반등은 하루 만에 상당 부분 반납.",
+  "summary": "12/7 나스닥 -1.49%(23,826), S&P 500 -1.02%(7,222), 다우 -0.67%(50,420)로 AI·반도체 매도가 2거래일째 이어졌다. Nvidia 공시 지연에 AI 설비투자 전망 하향이 겹쳤고 10년물은 5.02%에 머물렀다. 12/9 FOMC·Nvidia 10-Q 기한·Broadcom 실적과 12/10 CPI가 몰려 있어 방향 판단은 중립(하방 경계)이다.",
+  "ai_line": "반도체지수 장중 -4.0%, Micron·Nvidia 장중 -6~8%대: 메모리 하향과 네오클라우드 투자 전망 축소가 부담.",
   "src": [
    "s1",
-   "s5",
-   "s6"
+   "s2",
+   "s3"
   ]
  },
  "key_changes": [
   {
-   "title": "나스닥 -2.37%: OpenAI 매출 부진·Nvidia 공시 악재에 Nvidia -8%, Broadcom·AMD -8%",
-   "detail": "WSJ 보도로 OpenAI의 11월 말 연환산 매출이 약 500억$로 4분기 목표를 20% 가까이 밑돈다는 우려가 번졌다. Oracle -8.5%(3년 최저), CoreWeave -12%.",
+   "title": "나스닥 -1.49%·S&P -1.02%: Nvidia와 Tesla가 끌어내리며 2거래일 연속 급락",
+   "detail": "11개 업종 중 10개가 하락했다. Tesla는 SpaceX 합병 협상 결렬로 약 -10%, 반도체지수는 장중(13:21) -4.0%였다.",
    "importance": "HIGH",
    "src": [
     "s1",
-    "s5",
-    "s6"
+    "s2",
+    "s3"
    ]
   },
   {
-   "title": "Nvidia 10-Q 제출 지연 공시: 내부통제 중대 결함, 2006년 이후 첫 지연",
-   "detail": "장 마감 후 NT 10-Q를 제출, 5일 연장 시 12/9가 목표다. 경영진의 '톤 앳 더 탑' 실패로 통제가 효과적이라던 기존 결론을 신뢰할 수 없다고 밝혔고 기존 재무제표 오류는 없다고 했다. 시간외 약 -2.7%.",
+   "title": "네오클라우드 설비투자 전망 약 40% 하향(2027~30년 7,548억$): 자금비용·인허가·공사 지연",
+   "detail": "Bloomberg Intelligence 전망으로 CoreWeave·Nebius·IREN이 하락했다. 같은 날 Jane Street는 CoreWeave에 30억$ 추가 투자를 발표했다.",
    "importance": "HIGH",
    "src": [
-    "s7",
-    "s8"
+    "s4",
+    "s5"
    ]
   },
   {
-   "title": "11월 고용 -6천 명(예상 +8.5만), 실업률 4.0%: 10년물은 5.02%로 -6bp에 그침",
-   "detail": "9~10월 합산 7.8만 명 하향 수정. 시간당임금 +0.2%(전년비 +3.0%)로 약세 신호에도 주식은 반등하지 못했다.",
+   "title": "Micron 장중 -7.6%: Bernstein 투자의견 하향, 목표가 1,300→760$",
+   "detail": "Outperform에서 Market Perform으로 낮췄고, 일부 메모리 수요·가격 약화 우려가 근거다.",
    "importance": "MEDIUM",
    "src": [
+    "s1",
     "s2",
-    "s11"
+    "s5",
+    "s3"
    ]
   },
   {
-   "title": "Huang 상원 청문 후속: 이사회·Lutnick 소환 추진, Warner '모든 게 당신에게 달렸다'",
-   "detail": "Lutnick은 12/17 증언 예정이며 불응 시 소환장이 승인돼 있다. 후계자 부재가 S&P CreditWatch 부정적 사유로 거론됐다.",
+   "title": "Morgan Stanley 윌슨 '2주 전이 중요한 저점': 6월 이후 처음 반도체 강세 의견",
+   "detail": "12월 FOMC가 올해 마지막 정리 이벤트이며 시장 우려보다 절제된 메시지가 나올 것으로 봤다(Bloomberg 보도).",
    "importance": "MEDIUM",
    "src": [
-    "s9",
-    "s10"
+    "s6"
    ]
   }
  ],
  "issues": [
   {
-   "title": "OpenAI 성장 둔화 우려: 최대 고객 매출 목표 미달이 Nvidia·Oracle·CoreWeave로 전이",
-   "detail": "WSJ는 OpenAI 연환산 매출 약 500억$가 2개월간 정체해 내부 목표를 약 20% 밑돈다고 보도했고, OpenAI는 추세가 여전히 강하다고 반박했다.",
-   "tag": "신규",
-   "trend": "up",
-   "importance": "HIGH",
-   "src": [
-    "s5",
-    "s6",
-    "s3"
-   ]
-  },
-  {
-   "title": "Nvidia 지배구조·회계 불확실성: 10-Q 지연, 내부통제 결함, 이사회 조사",
-   "detail": "Huang 관련 이사회 조사가 진행 중이며 12/9가 연장 기한이다. 청문에서 밀수를 인정하면서도 인지한 판매는 없다고 했다.",
-   "tag": "지속",
-   "trend": "up",
+   "title": "Nvidia 지배구조·회계 불확실성: 10-Q 기한 12/9, Citi 목표가 240→190$",
+   "detail": "내부통제 중대 결함으로 분기보고서가 지연됐고(과거 실적 정정은 없다는 입장) 12/10에는 Huang의 하원 정보위 비공개 청문이 예정돼 있다. 법무장관은 범죄 증거가 없다고 했지만 조사는 계속된다.",
    "importance": "HIGH",
    "src": [
     "s7",
-    "s8",
-    "s9"
-   ]
+    "s5",
+    "s3",
+    "s1",
+    "s8"
+   ],
+   "tag": "지속",
+   "trend": "up"
   },
   {
-   "title": "긴축 경계: 12/9 FOMC 25bp 인상 94% 이상 반영, 이후 추가 인상 베팅",
-   "detail": "Reuters 조사 이코노미스트 93명 전원이 25bp를 예상하고 Waller가 50bp를 거론했다. 시장은 2027년 말까지 약 3회 추가 인상을 반영한다(Open Outcry).",
-   "tag": "지속",
-   "trend": "steady",
+   "title": "AI 투자 회수 의구심: OpenAI 매출 목표 미달 보도에서 설비투자 전망 하향으로 확산",
+   "detail": "OpenAI 연환산 매출이 내부 목표를 약 20% 밑돈다는 보도(12/4)에 이어 네오클라우드 투자 전망이 낮아졌다.",
    "importance": "HIGH",
    "src": [
-    "s3",
+    "s9",
     "s4"
-   ]
+   ],
+   "tag": "지속",
+   "trend": "up"
   },
   {
-   "title": "가상자산 약세: 비트코인 4만 달러대 후반으로 하락, 최저 2024년 8월 이후",
-   "detail": "시점별 수치가 엇갈리나(약 51,156달러~48,260달러, -8%) 모두 하락 방향이다.",
-   "tag": "지속",
-   "trend": "down",
-   "importance": "LOW",
+   "title": "FOMC(12/8~9) 25bp 인상 94.3% 반영, 트럼프는 '대폭 인하' 압박",
+   "detail": "CME FedWatch 기준 50bp 확률은 5.7%다. 10년물은 5.02% 부근으로 거의 움직이지 않았다.",
+   "importance": "HIGH",
    "src": [
-    "s2",
-    "s11"
-   ]
+    "s10",
+    "s11",
+    "s1"
+   ],
+   "tag": "지속",
+   "trend": "steady"
+  },
+  {
+   "title": "AI가 암호체계 약점 발견: OpenAI·Anthropic 공동성명, 비트코인 4만 달러대",
+   "detail": "양사는 미공개 모델이 약점을 찾아 정부에 알렸고 2027년 중반까지 자체 시스템을 양자내성암호로 옮길 계획이라고 밝혔다. 즉각적 비상 상황은 아니라는 평가도 있다.",
+   "importance": "MEDIUM",
+   "src": [
+    "s12",
+    "s2"
+   ],
+   "tag": "신규",
+   "trend": "steady"
   }
  ],
  "risks": [
   {
-   "title": "AI 투자 수익성 의구심의 신용 전이(OpenAI·Oracle·네오클라우드)",
-   "detail": "OpenAI가 벤처 라운드 목표를 300억→200억$로 낮췄다는 FT 인용 보도(SiliconANGLE)와 CoreWeave -12%, Nebius·IREN -11%가 자금조달 부담을 시사한다.",
-   "watch": "12/9 Nvidia 10-Q, Oracle·CoreWeave 채권·CDS, OpenAI 매출 후속 보도",
-   "importance": "HIGH",
-   "src": [
-    "s5"
-   ]
-  },
-  {
-   "title": "연준 과잉 긴축과 높은 장기금리",
-   "detail": "10년물 5.02%, 근원 물가 부담 속에 노동시장이 꺾이는 스태그플레이션 우려가 커졌다.",
-   "watch": "12/9 FOMC 및 Warsh 첫 기자회견, 12/10 11월 CPI",
+   "title": "AI 자금조달의 신용 전이(네오클라우드·OpenAI 거래 상대방)",
+   "detail": "BI는 높은 국채금리와 하이일드·CDS 약세를 지적했다. Broadcom은 10월 한 고객의 AI 랙 리스료를 최대 약 430억$ 보증하기로 했다.",
    "importance": "HIGH",
    "src": [
     "s4",
-    "s2"
-   ]
+    "s13"
+   ],
+   "watch": "12/9 장 마감 후 Broadcom 실적(매출 가이던스 약 348억$), CoreWeave·Oracle 신용 스프레드"
   },
   {
-   "title": "Nvidia 신용·규제 리스크: S&P 신용등급 하향과 의회 소환",
-   "detail": "S&P가 11/25 AA를 CreditWatch 부정적에 올렸고 90일 내 한 단계 하향 가능하다(VKTR). 수출통제 법안이 NDAA에 담길 수 있다.",
-   "watch": "12/9 10-Q 제출, 12/17 Lutnick 증언, 이사회 소환 결정",
+   "title": "연준 매파 서프라이즈와 장기금리 추가 상승",
+   "detail": "30년물은 5.39% 수준이며, 50bp 인상이나 추가 인상 신호가 나오면 주식 밸류에이션 부담이 커진다.",
+   "importance": "HIGH",
+   "src": [
+    "s10"
+   ],
+   "watch": "12/9 FOMC·워시 기자회견, 12/10 11월 CPI, 10년·30년물 입찰"
+  },
+  {
+   "title": "Nvidia 신용등급 하향·의회 추가 조치",
+   "detail": "S&P가 AA 등급을 부정적 관찰대상에 올려 90일 내 한 단계 하향이 가능하다.",
    "importance": "MEDIUM",
    "src": [
-    "s10",
-    "s7"
-   ]
+    "s14"
+   ],
+   "watch": "12/9 10-Q 제출 여부, 12/17 Lutnick 증언, 이사회 소환 결정"
   }
  ],
- "flow": "Neutral 유지: OpenAI 매출 부진·Nvidia 10-Q 지연으로 나스닥 -2.37%·AI 반도체 -8%대 급락, 고용 부진에도 10년물 5% 위라 12/9 인상과 12/10 CPI 부담이 커졌다.",
+ "flow": "Neutral 유지: Nvidia 공시 지연과 네오클라우드 투자 전망 하향·Micron 의견 하향으로 나스닥 -1.49%, FOMC·CPI 앞두고 10년물 5%대가 부담이다.",
  "sources": [
   {
    "id": "s1",
-   "title": "How major US stock indexes fared Friday 12/4/2026",
-   "publisher": "Yahoo Finance(AP)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html",
-   "date": "2026-12-04",
-   "tier": "언론"
-  },
-  {
-   "id": "s2",
-   "title": "Financial Frontier: Jobs Report, Nvidia Filing Delay & Stocks Fall",
-   "publisher": "Kelly Abbott Substack",
-   "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-04",
-   "date": "2026-12-04",
+   "title": "Market Review: December 07, 2026",
+   "publisher": "Investrade",
+   "url": "https://investrade.com/market-review-december-07-2026/",
+   "date": "2026-12-07",
    "tier": "집계"
   },
   {
+   "id": "s2",
+   "title": "Nvidia and other tech stocks drag Wall Street lower as Tesla tumbles",
+   "publisher": "AP(WPTF)",
+   "url": "https://www.wptf.com/2026/12/07/19770/",
+   "date": "2026-12-07",
+   "tier": "언론"
+  },
+  {
    "id": "s3",
-   "title": "Nasdaq falls 2.37% on Dec 4",
-   "publisher": "The Daily Scout",
-   "url": "https://thedailyscout.com/s/J1hQQstanZk",
-   "date": "2026-12-05",
+   "title": "Nasdaq 100 falls 1.7% as Tesla sinks and Nvidia extends slide",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/",
+   "date": "2026-12-07",
    "tier": "집계"
   },
   {
    "id": "s4",
-   "title": "Weekly Market Wrap Up and Look Ahead",
-   "publisher": "Open Outcry Trade",
-   "url": "https://openoutcrytrade.substack.com/p/weekly-market-wrap-up-and-look-ahead-948",
-   "date": "2026-12-05",
-   "tier": "집계"
+   "title": "CoreWeave, Nebius, Iren sink as analyst cuts neocloud spending forecast",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/coreweave-nebius-and-iren-stocks-sink-as-analyst-cuts-neocloud-spending-forecast-155017936.html",
+   "date": "2026-12-07",
+   "tier": "언론"
   },
   {
    "id": "s5",
+   "title": "Stock market today: chip stocks fall, bitcoin stabilizes",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html",
+   "date": "2026-12-07",
+   "tier": "언론"
+  },
+  {
+   "id": "s6",
+   "title": "Morgan Stanley's Wilson Sees Fed Adding Fuel to Stocks Rebound",
+   "publisher": "Bloomberg(Yahoo)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-wilson-sees-fed-093011606.html",
+   "date": "2026-12-07",
+   "tier": "언론"
+  },
+  {
+   "id": "s7",
+   "title": "Nvidia Sinks 7% on Delayed 10-Q",
+   "publisher": "TIKR(Yahoo)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html",
+   "date": "2026-12-07",
+   "tier": "언론"
+  },
+  {
+   "id": "s8",
+   "title": "No evidence Huang, Nvidia committed crime but probe continues: Blanche",
+   "publisher": "The Bold News",
+   "url": "https://theboldnews.com/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche/",
+   "date": "2026-12-06",
+   "tier": "언론"
+  },
+  {
+   "id": "s9",
    "title": "Nvidia, OpenAI earnings revelations send tech stocks lower",
    "publisher": "SiliconANGLE",
    "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/",
@@ -172,54 +206,46 @@
    "tier": "언론"
   },
   {
-   "id": "s6",
-   "title": "US STOCKS-Wall St slides as Nvidia, OpenAI fuel fresh AI jitters",
-   "publisher": "Reuters(Devdiscourse)",
-   "url": "https://www.devdiscourse.com/article/international/4016793-us-stocks-wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters",
-   "date": "2026-12-04",
-   "tier": "언론"
-  },
-  {
-   "id": "s7",
-   "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
-   "publisher": "AP(AJC)",
-   "url": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/",
-   "date": "2026-12-05",
-   "tier": "언론"
-  },
-  {
-   "id": "s8",
-   "title": "Nvidia delays its 10-Q and reports material weaknesses",
-   "publisher": "StockAnalysis",
-   "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses",
-   "date": "2026-12-04",
-   "tier": "집계"
-  },
-  {
-   "id": "s9",
-   "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-   "publisher": "NPR(OPB)",
-   "url": "https://www.opb.org/article/2026/12/03/four-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony/",
-   "date": "2026-12-03",
-   "tier": "언론"
-  },
-  {
    "id": "s10",
+   "title": "Treasury yields little changed ahead of Fed decision, key auctions",
+   "publisher": "CNBC 인용(WOL)",
+   "url": "https://www.wol.com/2026/12/07/treasury-yields-little-changed-ahead-of-fed-decision-key-auctions/",
+   "date": "2026-12-07",
+   "tier": "언론"
+  },
+  {
+   "id": "s11",
+   "title": "Trump calls for 'giant' rate cut ahead of Federal Reserve meeting",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting",
+   "date": "2026-12-06",
+   "tier": "언론"
+  },
+  {
+   "id": "s12",
+   "title": "OpenAI and Anthropic confirm their AI found the flaws behind NSA warning",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement",
+   "date": "2026-12-06",
+   "tier": "언론"
+  },
+  {
+   "id": "s13",
+   "title": "Broadcom Stock At $317 Before Its Wednesday Report",
+   "publisher": "Trefis",
+   "url": "https://www.trefis.com/stock/avgo/articles/631626/broadcom-stock-at-317-before-its-wednesday-report/2026-12-07",
+   "date": "2026-12-07",
+   "tier": "리서치"
+  },
+  {
+   "id": "s14",
    "title": "Senators Confront Jensen Huang Over Smuggling and Key Man Risk",
    "publisher": "VKTR",
    "url": "https://www.vktr.com/ai-market/senators-confront-jensen-huang-over-smuggling-and-key-man-risk/",
    "date": "2026-12-03",
    "tier": "언론"
-  },
-  {
-   "id": "s11",
-   "title": "Stock Market Today, December 4, 2026: OpenAI Slowdown Hits Tech as Jobs Report Lowers Yields",
-   "publisher": "Eurasia Business News",
-   "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/",
-   "date": "2026-12-04",
-   "tier": "언론"
   }
  ],
- "date": "2026-12-07",
- "generated_at": "2026-12-07T06:26:44+09:00"
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T06:29:57+09:00"
 }
