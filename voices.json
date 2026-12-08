@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "window": "최근 3개월(기간 밖 항목은 표시)",
  "summary": [
-  "빅테크·AI 수장은 **속도·비용 신중론**이 늘어남: 올트먼은 자기개선 AI에 공통 제한, 아모데이는 국제 합의 없는 일방 중단 반대, 나델라는 결과 없는 AI 사용은 비용이라고 지적. 재시·저커버그·리사 수는 기존의 확대·강세 입장.",
-  "투자업계는 강세·낙관(윌슨·핑크·그레이)과 경계(달리오·그리핀·건들락·버리)로 갈림. 윌슨은 12/7 조정 저점 통과와 반도체 강세를 제시. 거스트너는 중립, 드러켄밀러는 신중.",
+  "빅테크·AI 수장은 **속도·비용 신중론**(올트먼·아모데이·나델라)과 확대 기조(재시·저커버그·리사 수)가 공존. 저커버그는 12/8 AI 모델 가격 인하를 발표.",
+  "투자업계는 강세·낙관(윌슨·핑크·그레이)과 경계(달리오·그리핀·건들락·버리)로 갈림. 버리는 12/7 하이퍼스케일러가 3년 뒤 하드웨어 지출을 줄일 것으로 전망. 거스트너는 중립, 드러켄밀러는 신중.",
   "정책: 트럼프는 12/6 '대폭 금리 인하'를 요구했고 시장은 12/9 25bp 인상을 반영. 베센트는 정부의 Nvidia 지분 참여에 반대(2차 보도)."
  ],
  "groups": [
@@ -79,10 +79,11 @@
      "who": "저커버그",
      "org": "Meta",
      "stance": "확대",
-     "quote": "모두에게 유능한 개인 에이전트, 투자는 공격적으로",
-     "date": "10/21 3분기 실적콜",
-     "detail": "\"모두가 매우 유능한 개인 에이전트를 갖도록 돕겠다\", Muse를 그 비전의 제품으로 소개하고 북미 1,000만 명 이상이 약 6주 만에 설정했다고 밝힘. CFO 리는 2026 capex를 1,350~1,450억$로 좁히고 내년도 \"공격적으로 투자\"하겠다면서 구체 계획은 4분기 콜로 미뤘고, 자금조달 계획은 없다고 함. 3분기 FCF −21.2억$. (실적콜 트랜스크립트 기준)",
+     "quote": "\"Muse Ember 1.1 is now available and is pushing the Pareto frontier.\"",
+     "date": "12/8 X 글(TNW 인용)",
+     "detail": "Muse Ember 1.1 출시와 약 30% 가격 인하(100만 토큰당 입력 0.07$·출력 0.35$). 성능 우위는 Meta 자체 평가(2차 보도). 앞서 10/21 실적콜: 2026 capex 1,350~1,450억$, 내년도 \"공격적으로 투자\".",
      "src": [
+      77,
       25
      ],
      "outside": false
@@ -229,12 +230,12 @@
      "who": "버리",
      "org": "Scion",
      "stance": "경계",
-     "quote": "\"So, I am loaded for bear.\"",
-     "date": "11/30 Substack(2차 보도)",
-     "detail": "11/30 글에서 공매도 목록을 공개(24/7 Wall St. 인용, 원문 미확인). 다만 11/25 점검에서는 \"temporarily almost entirely long\", 현금 약 25%이며 공매도 기회를 계속 검토한다고 밝힘.",
+     "quote": "\"I am giving the hyperscalers 3 years of crazy before they realize what they have done and start ramping down the hardware spend.\"",
+     "date": "12/7 Substack 노트",
+     "detail": "데이터센터 지출이 끝없이 이어지면 하이퍼스케일러의 내재가치가 터무니없이 낮아진다는 주장. 앞서 11/30에는 \"So, I am loaded for bear.\"(2차 보도).",
      "src": [
-      68,
-      69
+      78,
+      68
      ],
      "outside": false
     },
@@ -693,6 +694,16 @@
    "n": 76,
    "title": "Trump calls for 'giant' rate cut (Al Jazeera, 2026-12-06)",
    "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting"
+  },
+  {
+   "n": 77,
+   "title": "Meta says Muse Ember 1.1 is cheaper and better (The Next Web, 2026-12-08)",
+   "url": "https://thenextweb.com/news/meta-muse-ember-1-1-price-cut-business-tasks"
+  },
+  {
+   "n": 78,
+   "title": "Michael Burry Substack note (2026-12-07)",
+   "url": "https://substack.com/@michaeljburry/note/c-406886075"
   }
  ]
 }

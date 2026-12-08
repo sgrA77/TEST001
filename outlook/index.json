@@ -250,5 +250,11 @@
   "label": "Neutral",
   "headline": "나스닥 -1.49%·S&P -1.02%: Nvidia와 Tesla가 끌어내리며 2거래일 연속 급락",
   "flow": "Neutral 유지: Nvidia 공시 지연과 네오클라우드 투자 전망 하향·Micron 의견 하향으로 나스닥 -1.49%, FOMC·CPI 앞두고 10년물 5%대가 부담이다."
+ },
+ {
+  "date": "2026-12-09",
+  "label": "Neutral",
+  "headline": "다우 +0.63%·나스닥 +0.84% 반등: 소프트웨어·보안주 주도로 하락 흐름 중단",
+  "flow": "Neutral 유지: 소프트웨어 주도로 반등(나스닥 +0.84%)했지만 Nvidia 공시·AI 수익성·메모리 고점 우려가 남았고 FOMC 인상과 CPI를 앞두고 있다."
  }
 ]
