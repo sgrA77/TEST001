@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "window": "최근 3개월(기간 밖 항목은 표시)",
  "summary": [
   "빅테크·AI 수장은 **속도·비용 신중론**(올트먼·아모데이·나델라)과 확대 기조(재시·저커버그·리사 수)가 공존. 저커버그는 12/8 AI 모델 가격 인하를 발표.",
   "투자업계는 강세·낙관(윌슨·핑크·그레이)과 경계(달리오·그리핀·건들락·버리)로 갈림. 버리는 12/7 하이퍼스케일러가 3년 뒤 하드웨어 지출을 줄일 것으로 전망. 거스트너는 중립, 드러켄밀러는 신중.",
-  "정책: 트럼프는 12/6 '대폭 금리 인하'를 요구했고 시장은 12/9 25bp 인상을 반영. 베센트는 정부의 Nvidia 지분 참여에 반대(2차 보도)."
+  "정책: 워시는 12/9 25bp 인상 후 \"추가 조치가 필요했다\"며 정책 독립을 강조, 점도표는 2027년 2회 추가 인상. 트럼프는 12/6 '대폭 인하'를 요구했고 베센트는 정부의 Nvidia 지분 참여에 반대(2차 보도)."
  ],
  "groups": [
   {
@@ -272,12 +272,12 @@
      "who": "워시",
      "org": "Fed 의장",
      "stance": "정책",
-     "quote": "\"인플레이션은 여전히 높지만 정책이 효과를 내기 시작했다\"",
-     "date": "10/28 FOMC",
-     "detail": "10/28 FOMC에서 금리 동결. \"인플레이션은 여전히 높지만 위원회는 정책이 효과를 내기 시작했다고 본다\"고 발언(2차 보도). 10/16에는 AI 투자 붐이 수요를 키워 물가를 올린다고 인정, AI를 \"내 평생 가장 중요한 변화\"라 평가.",
+     "quote": "\"The trends going into today's meeting showed that further action was needed\"",
+     "date": "12/9 FOMC 기자회견",
+     "detail": "12-0으로 25bp 인상(4.00~4.25%), 점도표는 2027년 추가 2회 인상. \"The conduct of monetary policy is independent\"라며 트럼프 측 인하 압박에 선을 그었고, 물가를 2%로 \"clearly and at sufficient speed\" 되돌려야 한다고 언급. 본인은 점도표를 제출하지 않았다고 밝힘.",
      "src": [
-      30,
-      11
+      79,
+      80
      ],
      "outside": false
     },
@@ -704,6 +704,16 @@
    "n": 78,
    "title": "Michael Burry Substack note (2026-12-07)",
    "url": "https://substack.com/@michaeljburry/note/c-406886075"
+  },
+  {
+   "n": 79,
+   "title": "Warsh says price rises are still too broad (The Company Chronicle, 2026-12-09)",
+   "url": "https://thecompanychronicle.com/story/warsh-inflation-breadth-52-percent-dot-plot-change-fed-press-conference-december-9-2026"
+  },
+  {
+   "n": 80,
+   "title": "Fed unanimously raises rates; Treasury yields pull back (Reuters via Yahoo, 2026-12-09)",
+   "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html"
   }
  ]
 }
