@@ -1,223 +1,218 @@
 {
  "version": 2,
- "data_as_of": "2026-12-09 미국 장중(FOMC 직후, 종가 미확인)·Broadcom 장 마감 후 실적",
+ "data_as_of": "2026-12-10 미국 장 마감",
  "market_view": {
-  "label": "Neutral",
-  "summary": "Fed가 12-0으로 25bp 인상(4.00~4.25%)하고 점도표에 2027년 추가 2회 인상을 담자 주요 지수가 장중 약 1% 밀렸다. 반면 Broadcom이 AI 반도체 매출 223억$·다음 분기 260억$ 가이던스로 AI 수요를 확인해 중립을 유지한다. 12/10 CPI와 Nvidia 10-Q가 남은 변수다.",
-  "ai_line": "Broadcom AI 매출 +245%·Micron +8%로 반도체는 강했지만 Nvidia 공시 지연은 계속된다.",
+  "label": "Bearish",
+  "summary": "11월 CPI가 전년비 3.7%로 높게 나오고 Fed가 2027년 추가 인상을 시사한 가운데, Nscale의 데이터센터 건설 중단과 Nvidia의 파트너 자금난 경고가 AI 자금 우려를 키워 S&P 500이 2.9% 급락했다. S&P는 사상 최고치 대비 9.9% 아래로 내려왔고 S&P 종목의 약 95%가 하락했다. Broadcom의 AI 가이던스만 예외여서 Bearish로 낮춘다.",
+  "ai_line": "Broadcom +2%(AI 매출 가이던스 260억$)만 버티고 Nvidia -5.5%·AMD 약 -6%·Nebius -9%, 반도체 지수는 장중 약 -4%.",
   "src": [
    "s1",
    "s2",
-   "s4",
    "s5"
   ]
  },
  "key_changes": [
   {
-   "title": "Fed 12-0 만장일치 25bp 인상(4.00~4.25%), 2027년 추가 2회 인상 시사",
-   "detail": "점도표 중간값이 2027년 두 차례 인상을 담았고 18명 중 8명은 세 번째 인상을 예상했다. 발표 후 S&P 500·나스닥은 장중 약 -1.1%까지 밀렸다.",
+   "title": "S&P -2.9%(7,046.57)·다우 -1,586p(-3.1%)·나스닥 -3.0%: 물가와 AI 자금 우려",
+   "detail": "S&P 500 종목의 약 95%가 내렸고 VIX는 26.20(+26%)로 뛰었다. S&P 시가총액이 1조$ 넘게 줄었다.",
    "importance": "HIGH",
    "src": [
     "s1",
-    "s2",
-    "s3"
+    "s5",
+    "s6"
    ]
   },
   {
-   "title": "Broadcom 4분기 매출 354억$(+97%), AI 반도체 223억$(+245%)",
-   "detail": "1분기 매출 약 387억$, AI 반도체 260억$ 가이던스. Hock Tan은 \"AI 사업의 펀더멘털은 여전히 강하다\"고 밝혔다.",
+   "title": "11월 CPI 전년비 3.7%, 근원 2.9%(9월 2.6%)",
+   "detail": "전월비는 휘발유 -8.6% 덕에 -0.1%로 예상과 같았지만 근원은 +0.2%로 오름세가 이어졌다. 10년물은 장중 4.99%까지 올랐다가 4.92%로 마감했다.",
    "importance": "HIGH",
    "src": [
-    "s4"
-   ]
-  },
-  {
-   "title": "Micron 장중 약 +8~9%: CHIPS법 관련 자사주 매입 제한 만료",
-   "detail": "AMD·Marvell도 약 2% 올랐지만 Adobe -4.9%·Salesforce -3.4% 등 소프트웨어는 약세였다(장중 기준).",
-   "importance": "MEDIUM",
-   "src": [
-    "s5",
+    "s3",
+    "s4",
     "s1"
    ]
   },
   {
-   "title": "10년물 약 4.95%로 하락, 2년물과의 격차는 2년 만에 최소",
-   "detail": "인상 후 장기금리는 내려가고 단기금리는 올라 수익률곡선이 평탄해졌다.",
+   "title": "Nscale, 웨스트버지니아 데이터센터 건설 중단 → CoreWeave 약 -5%·Nebius -9%",
+   "detail": "Anthropic용(6년 약 450억$ 계약) 시설로, 추가 자금 조달 때까지 공사를 멈췄다. Caterpillar도 7% 넘게 떨어졌다.",
+   "importance": "HIGH",
+   "src": [
+    "s2",
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "title": "Nvidia -5.5%: 지연된 10-Q에서 벌금 가능성·파트너 자금난 경고",
+   "detail": "내부통제의 중대한 취약점과 수출통제 위반 관련 벌금·제재 가능성을 공시했고, 데이터센터 파트너들이 자금·부지·전력 확보에 어려움을 겪는다고 처음 경고했다.",
+   "importance": "HIGH",
+   "src": [
+    "s1",
+    "s2",
+    "s8"
+   ]
+  },
+  {
+   "title": "Broadcom +2% 역행 vs Ciena -11.6%·Adobe 약 -4%",
+   "detail": "Broadcom은 AI 반도체 매출 223억$(+245%)와 이번 분기 260억$ 전망으로 올랐다. Ciena는 이익 미달, Adobe는 약한 2027회계연도 목표로 내렸다.",
    "importance": "MEDIUM",
    "src": [
-    "s3"
+    "s1",
+    "s2",
+    "s4"
    ]
   }
  ],
  "issues": [
   {
-   "title": "연준 긴축 장기화: 2027년 추가 인상 시사, 1월 인상 확률 약 3분의 2",
-   "detail": "워시 의장은 \"추가 조치가 필요했다\"고 했고 PCE 품목의 52%가 3% 넘게 오르는 등 물가 확산을 지적했다. 트럼프의 인하 압박에도 정책 독립을 강조했다.",
+   "title": "AI 인프라 자금 경색: Nscale 공사 중단과 Nvidia의 파트너 자금난 경고",
+   "detail": "AI 증설 자금이 막히는 첫 신호로 받아들여지며 네오클라우드·장비·전력 관련주가 함께 급락했다. Oracle 실적(12/14)에서 AI 부채 부담이 다시 시험대에 오른다.",
+   "tag": "신규",
+   "trend": "up",
+   "importance": "HIGH",
+   "src": [
+    "s2",
+    "s5",
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "title": "연준 긴축 장기화: CPI 3.7%, Morgan Stanley·Barclays는 2027년 인상 최소 2회로 상향",
+   "detail": "Fed가 4.00~4.25%로 올린 다음 날 물가가 여전히 높게 확인됐다. 2027년 3회 이상 인상 확률은 31.6%(CME)다.",
    "tag": "지속",
    "trend": "up",
    "importance": "HIGH",
    "src": [
     "s2",
     "s3",
-    "s7"
+    "s1"
    ]
   },
   {
-   "title": "Nvidia 10-Q 지연과 내부통제 취약",
-   "detail": "12/5 지연 통지 후 유예 기한이 12/9였지만 제출 확인 보도는 아직 없다. 경영진의 미공개 고객 관계와 관련한 중대한 취약점을 공시했다.",
+   "title": "Nvidia 공시·규제 리스크: 10-Q 제출 후에도 벌금 가능성과 하원 정보위 출석",
+   "detail": "황 CEO가 일주일 새 세 번째로 의회(하원 정보위 비공개)에 나섰고, 연봉을 1$로 줄였다. Nvidia는 7거래일 중 6일 하락했다.",
    "tag": "지속",
-   "trend": "steady",
+   "trend": "up",
    "importance": "HIGH",
    "src": [
-    "s8",
-    "s9"
+    "s1",
+    "s2",
+    "s6"
    ]
   },
   {
-   "title": "AI 수요 확인 vs 투자 회수 의구심",
-   "detail": "Broadcom은 AI 매출 가이던스를 높였지만 주가는 6개월간 약 21% 하락했고, OpenAI 매출 정체 보도에 Oracle 5년 CDS는 사상 최고(384.87bp)다.",
+   "title": "AI 수요 확인 vs 수익성 의구심",
+   "detail": "Broadcom 가이던스로 칩 수요는 확인됐지만 시장은 자금 조달과 투자 회수 쪽에 더 무게를 뒀다.",
    "tag": "지속",
    "trend": "steady",
-   "importance": "HIGH",
-   "src": [
-    "s4",
-    "s5",
-    "s10"
-   ]
-  },
-  {
-   "title": "메모리 반등: Micron 급등으로 고점 논쟁 일단 진정",
-   "detail": "하향 의견이 이어지던 Micron이 자사주 매입 제한 만료로 장중 8~9% 올랐다.",
-   "tag": "지속",
-   "trend": "down",
    "importance": "MEDIUM",
    "src": [
-    "s5",
-    "s1"
+    "s1",
+    "s2"
    ]
   }
  ],
  "risks": [
   {
    "title": "물가 재가속에 따른 추가 긴축",
-   "detail": "헤드라인 PCE 3.8%로 물가가 넓게 퍼져 있어 CPI가 높게 나오면 1월 인상 가능성이 커진다.",
-   "watch": "12/10 11월 CPI, 1/27 FOMC",
+   "detail": "근원 물가가 9월 2.6%에서 2.9%로 올라 추가 긴축 압력을 키운다.",
+   "watch": "12월 CPI(1월 중순)·1월 FOMC",
    "importance": "HIGH",
    "src": [
+    "s3",
+    "s2"
+   ]
+  },
+  {
+   "title": "AI 부채의 신용 전이(Oracle·네오클라우드)",
+   "detail": "데이터센터 사업자의 자금 조달이 막히면 칩 주문과 신용시장으로 번질 수 있다.",
+   "watch": "12/14 장 마감 후 Oracle 2분기 실적·자금 조달 언급",
+   "importance": "HIGH",
+   "src": [
+    "s7",
     "s2",
-    "s11"
+    "s5"
    ]
   },
   {
-   "title": "AI 부채의 신용 전이(Oracle)",
-   "detail": "Oracle 2036년물 금리가 8.91%로 최고를 기록했고 신용등급은 BBB-다.",
-   "watch": "12/14 Oracle 실적·CDS",
-   "importance": "HIGH",
-   "src": [
-    "s10"
-   ]
-  },
-  {
-   "title": "지역은행 약세 지속",
-   "detail": "KBE·KRE가 1% 넘게 내리며 8거래일 연속 하락 흐름이다(장중 기준).",
-   "watch": "KRE 추이와 은행 신용 이슈",
+   "title": "장기금리 5% 재돌파와 금리 민감 업종 타격",
+   "detail": "10년물이 장중 4.99%를 찍었고 Builders FirstSource -6.7%·Lennar -4.3% 등 주택 관련주가 약했다.",
+   "watch": "10년물 5% 선, 2년물 4.8%대",
    "importance": "MEDIUM",
    "src": [
-    "s1"
+    "s1",
+    "s8"
    ]
   }
  ],
- "flow": "Neutral 유지: Fed 인상과 2027년 추가 인상 시사로 지수가 장중 약 1% 밀렸지만 Broadcom AI 매출 가이던스와 Micron 급등이 AI 수요를 받쳤고, CPI와 Nvidia 10-Q가 남았다.",
+ "flow": "Bearish 전환: CPI 3.7%와 Fed 추가 인상 전망에 Nscale 공사 중단·Nvidia 파트너 자금난 경고가 겹쳐 S&P -2.9%·나스닥 -3.0%, AI 자금 경색 우려가 수요 확인(Broadcom)을 눌렀다.",
  "sources": [
   {
    "id": "s1",
-   "title": "Dow Down About 460 Points After Fed's 12-0 Rate Hike and Signal of Two More in 2027",
-   "publisher": "Unbiased Headlines",
-   "url": "https://unbiasedheadlines.com/article/dow-down-about-460-points-after-feds-12-0-rate-hike-and-signal-of-two-more",
-   "date": "2026-12-09",
+   "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high (AP)",
+   "publisher": "AP via Marshall Independent",
+   "url": "https://www.marshallindependent.com/news/national-news-apwire/2026/12/the-sp-500-sinks-2-9-and-the-dow-drops-1500-in-a-wipeout-on-wall-street-as-inflation-stays-high",
+   "date": "2026-12-10",
    "tier": "언론"
   },
   {
-   "title": "Warsh says price rises are still too broad: 52% of items are up more than 3%",
    "id": "s2",
-   "publisher": "The Company Chronicle",
-   "url": "https://thecompanychronicle.com/story/warsh-inflation-breadth-52-percent-dot-plot-change-fed-press-conference-december-9-2026",
-   "date": "2026-12-09",
+   "title": "Wall Street Tumbles Almost 3% as AI Fears Jolt Tech, More Rate Hikes Seen (Reuters)",
+   "publisher": "Reuters via GV Wire",
+   "url": "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/",
+   "date": "2026-12-10",
    "tier": "언론"
   },
   {
    "id": "s3",
-   "title": "Fed unanimously raises rates; Treasury yields pull back",
-   "publisher": "Reuters(Yahoo Finance)",
-   "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html",
-   "date": "2026-12-09",
+   "title": "November CPI report: Gas got cheaper, but inflation trend still looks worrying",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-inflation-trend-still-looks-worrying-141115511.html",
+   "date": "2026-12-10",
    "tier": "언론"
   },
   {
    "id": "s4",
-   "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results",
-   "publisher": "Broadcom(StockTitan)",
-   "url": "https://www.stocktitan.net/news/AVGO/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-lwpc49w5bb65.html",
-   "date": "2026-12-09",
-   "tier": "공식"
+   "title": "Stock Market Today Live, December 10, 2026",
+   "publisher": "Stock Titan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
+   "date": "2026-12-10",
+   "tier": "집계"
   },
   {
    "id": "s5",
-   "title": "Stock market today: Dow, S&P 500, Nasdaq amid Fed rate hike (live)",
-   "publisher": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
-   "date": "2026-12-09",
+   "title": "Dow plunges as AI sell-off intensifies, inflation concerns persist (UPI)",
+   "publisher": "UPI via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-ai-sell-off-211538706.html",
+   "date": "2026-12-10",
    "tier": "언론"
   },
   {
    "id": "s6",
-   "title": "Stocks dip modestly after the US Federal Reserve hikes interest rates",
-   "publisher": "AP(BNN Bloomberg)",
-   "url": "https://www.bnnbloomberg.ca/markets/2026/12/09/stocks-dip-modestly-after-the-us-federal-reserve-hikes-interest-rates-and-indicates-more-to-come/",
-   "date": "2026-12-09",
-   "tier": "언론"
+   "title": "Dow Jones plunges 1,595 points as AI financing fears and inflation weigh on stocks",
+   "publisher": "Invezz",
+   "url": "https://invezz.com/news/2026/12/10/dow-jones-plunges-1595-points-as-ai-financing-fears-and-inflation-weigh-on-stocks/",
+   "date": "2026-12-10",
+   "tier": "집계"
   },
   {
    "id": "s7",
-   "title": "Stock Market Today, December 9, 2026: Fed Raises Rates to 4.00%–4.25%",
-   "publisher": "Eurasia Business News",
-   "url": "https://eurasiabusinessnews.com/2026/12/09/stock-market-today-december-9-2026-fed-raises-rates-to-4-00-4-25-and-stocks-slip-as-warsh-speaks/",
-   "date": "2026-12-09",
-   "tier": "언론"
+   "title": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement",
+   "publisher": "Oracle (Stock Titan)",
+   "url": "https://www.stocktitan.net/news/ORCL/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-l6uhr7b1tkes.html",
+   "date": "2026-12-07",
+   "tier": "공식"
   },
   {
    "id": "s8",
-   "title": "Nvidia Stocks Rise 1.25% as Delayed 10-Q Deadline Arrives",
-   "publisher": "GuruFocus(Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-rise-1-25-174722982.html",
-   "date": "2026-12-09",
-   "tier": "언론"
-  },
-  {
-   "id": "s9",
-   "title": "Nvidia's Delayed 10-Q Is Due Wednesday With the Fed",
-   "publisher": "TIKR(Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delayed-10-q-due-113652241.html",
-   "date": "2026-12-08",
-   "tier": "언론"
-  },
-  {
-   "id": "s10",
-   "title": "Oracle Stocks Fall 3.69% as Record CDS Spreads Shadow December 14 Results",
-   "publisher": "GuruFocus(Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-fall-3-69-173920565.html",
-   "date": "2026-12-07",
-   "tier": "언론"
-  },
-  {
-   "id": "s11",
-   "title": "The Capital Breakdown: Wednesday, December 9, 2026",
-   "publisher": "moomoo",
-   "url": "https://www.moomoo.com/community/feed/the-capital-breakdown-wednesday-december-9-2026-117755971633157",
-   "date": "2026-12-09",
-   "tier": "집계"
+   "title": "The front of the curve waits for CPI - Options Brief",
+   "publisher": "Saxo",
+   "url": "https://www.home.saxo/en-mena/content/articles/options/the-front-of-the-curve-waits-for-cpi---options-brief---10-december-2026-10122026",
+   "date": "2026-12-10",
+   "tier": "리서치"
   }
  ],
- "date": "2026-12-10",
- "generated_at": "2026-12-10T06:27:46+09:00"
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T06:32:39+09:00"
 }
