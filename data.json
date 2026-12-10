@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 03:54 KST",
+ "updated_at": "2026-12-10 17:02 KST",
  "warnings": [
   "IPO 캘린더 2건 중 AI 관련 0건 (정상일 수 있음. 키워드는 IPO_AI_KEYWORDS)"
  ],
@@ -16,19 +16,19 @@
     "suffix": "T"
    },
    "USD/KRW": {
-    "value": 1320.34,
+    "value": 1320.39,
     "prev_month": 1331.47,
     "prev_year": 1437.91,
     "prev_2year": 1467.39,
-    "prev_day": 1311.71,
+    "prev_day": 1317.26,
     "kind": "pct"
    },
    "USD/JPY": {
-    "value": 161.327,
+    "value": 161.034,
     "prev_month": 159.561,
     "prev_year": 156.413,
     "prev_2year": 156.995,
-    "prev_day": 160.332,
+    "prev_day": 160.734,
     "kind": "pct"
    }
   },
@@ -63,7 +63,7 @@
   },
   "시장금리": {
    "US 3M": {
-    "value": 4.247,
+    "value": 4.243,
     "prev_month": 4.147,
     "prev_year": 3.547,
     "prev_2year": 4.208,
@@ -72,16 +72,16 @@
     "suffix": "%"
    },
    "US 2Y": {
-    "value": 4.83,
+    "value": 4.78,
     "prev_month": 4.74,
     "prev_year": 3.47,
     "prev_2year": 4.25,
-    "prev_day": 4.79,
+    "prev_day": 4.83,
     "kind": "pp",
     "suffix": "%"
    },
    "US 10Y": {
-    "value": 4.977,
+    "value": 4.937,
     "prev_month": 4.923,
     "prev_year": 4.163,
     "prev_2year": 4.573,
@@ -90,7 +90,7 @@
     "suffix": "%"
    },
    "US 30Y": {
-    "value": 5.34,
+    "value": 5.312,
     "prev_month": 5.301,
     "prev_year": 4.84,
     "prev_2year": 4.786,
@@ -110,7 +110,7 @@
     "suffix": "%"
    },
    "VIX": {
-    "value": 21.39,
+    "value": 20.73,
     "prev_month": 21.96,
     "prev_year": 14.95,
     "prev_2year": 17.35,
@@ -139,22 +139,22 @@
  },
  "events": [
   {
-   "name": "FOMC",
-   "date": "2026-12-09",
-   "ts": 1796842800,
-   "d_day": -1
-  },
-  {
-   "name": "Fed Press",
-   "date": "2026-12-09",
-   "ts": 1796844600,
-   "d_day": -1
-  },
-  {
    "name": "CPI",
    "date": "2026-12-10",
    "ts": 1796909400,
    "d_day": 0
+  },
+  {
+   "name": "FOMC",
+   "date": "2027-01-26",
+   "ts": 1800990000,
+   "d_day": 47
+  },
+  {
+   "name": "Fed Press",
+   "date": "2027-01-26",
+   "ts": 1800991800,
+   "d_day": 47
   },
   {
    "name": "미국 대선",
@@ -466,7 +466,7 @@
    "ts": 1801170000,
    "d_day": 49,
    "eps_est": 0.2489,
-   "rev_est": 15618519180,
+   "rev_est": 15617554360,
    "quarters": [
     {
      "label": "1Q2026",
@@ -625,8 +625,8 @@
    "date": "2027-02-11",
    "ts": 1802379600,
    "d_day": 63,
-   "eps_est": 4.3704,
-   "rev_est": 11125347500,
+   "eps_est": 4.3682,
+   "rev_est": 11121643790,
    "quarters": [
     {
      "label": "1Q2026",
@@ -657,8 +657,8 @@
    "date": "2027-02-24",
    "ts": 1803502800,
    "d_day": 76,
-   "eps_est": 2.8698,
-   "rev_est": 130267793180,
+   "eps_est": 2.8696,
+   "rev_est": 130266440960,
    "quarters": [
     {
      "label": "1Q2026",
@@ -689,16 +689,9 @@
    "date": null,
    "ts": null,
    "d_day": null,
-   "eps_est": 3.8282,
-   "rev_est": 34893761030,
+   "eps_est": 4.2542,
+   "rev_est": 38799264880,
    "quarters": [
-    {
-     "label": "4Q2025",
-     "eps_est": 2.0233,
-     "eps_act": 2.05,
-     "rev_est": null,
-     "rev_act": 19311000000
-    },
     {
      "label": "1Q2026",
      "eps_est": 2.3984,
@@ -711,7 +704,14 @@
      "eps_est": 3.238,
      "eps_act": 3.32,
      "rev_est": null,
-     "rev_act": null
+     "rev_act": 29591000000
+    },
+    {
+     "label": "3Q2026",
+     "eps_est": 3.8282,
+     "eps_act": 3.91,
+     "rev_est": 34893761030,
+     "rev_act": 35442000000
     }
    ]
   }
@@ -722,9 +722,9 @@
     "ticker": "BTC-USD",
     "theme": "Crypto",
     "currency": "USD",
-    "price": 50882.44,
-    "prev_day": 47297.5195,
-    "turnover": 32030402560,
+    "price": 48457.65,
+    "prev_day": 50420.1289,
+    "turnover": 40764870656,
     "prev_month": 59535.6602,
     "prev_year": 87508.8281,
     "prev_2year": 93429.2031
@@ -733,8 +733,8 @@
     "ticker": "GC=F",
     "theme": "귀금속",
     "currency": "USD",
-    "price": 3802.4,
-    "prev_day": 3797.1001,
+    "price": 3793.0,
+    "prev_day": 3801.8,
     "turnover": null,
     "prev_month": 3665.8,
     "prev_year": 4341.1001,
@@ -744,8 +744,8 @@
     "ticker": "SI=F",
     "theme": "귀금속",
     "currency": "USD",
-    "price": 45.945,
-    "prev_day": 44.924,
+    "price": 45.395,
+    "prev_day": 45.467,
     "turnover": null,
     "prev_month": 42.918,
     "prev_year": 70.134,
@@ -755,8 +755,8 @@
     "ticker": "HG=F",
     "theme": "산업금속",
     "currency": "USD",
-    "price": 5.6485,
-    "prev_day": 5.5025,
+    "price": 5.6185,
+    "prev_day": 5.5785,
     "turnover": null,
     "prev_month": 5.462,
     "prev_year": 5.63,
@@ -766,8 +766,8 @@
     "ticker": "CL=F",
     "theme": "원유",
     "currency": "USD",
-    "price": 82.18,
-    "prev_day": 82.29,
+    "price": 82.11,
+    "prev_day": 82.01,
     "turnover": null,
     "prev_month": 82.4,
     "prev_year": 57.42,
@@ -777,8 +777,8 @@
     "ticker": "NG=F",
     "theme": "천연가스",
     "currency": "USD",
-    "price": 3.669,
-    "prev_day": 3.607,
+    "price": 3.6,
+    "prev_day": 3.648,
     "turnover": null,
     "prev_month": 3.383,
     "prev_year": 3.686,
@@ -790,9 +790,9 @@
     "ticker": "SPY",
     "theme": "S&P 500",
     "currency": "USD",
-    "price": 723.43,
+    "price": 724.75,
     "prev_day": 724.36,
-    "turnover": 12042289570.0,
+    "turnover": 33289439498.0,
     "prev_month": 732.92,
     "prev_year": 681.92,
     "prev_2year": 586.08
@@ -801,9 +801,9 @@
     "ticker": "QQQ",
     "theme": "Nasdaq 100",
     "currency": "USD",
-    "price": 651.77,
+    "price": 653.69,
     "prev_day": 649.73,
-    "turnover": 12224032384.0,
+    "turnover": 28600884189.0,
     "prev_month": 658.15,
     "prev_year": 614.31,
     "prev_2year": 511.23
@@ -814,9 +814,9 @@
     "ticker": "SPXL",
     "theme": "S&P 500 3x",
     "currency": "USD",
-    "price": 228.62,
+    "price": 229.69,
     "prev_day": 229.52,
-    "turnover": 250725954.0,
+    "turnover": 748548685.0,
     "prev_month": 237.56,
     "prev_year": 220.61,
     "prev_2year": 168.7
@@ -825,9 +825,9 @@
     "ticker": "QLD",
     "theme": "Nasdaq 100 2x",
     "currency": "USD",
-    "price": 71.727,
+    "price": 72.19,
     "prev_day": 71.29,
-    "turnover": 220834737.0,
+    "turnover": 492335944.0,
     "prev_month": 73.35,
     "prev_year": 70.41,
     "prev_2year": 54.12
@@ -836,9 +836,9 @@
     "ticker": "TQQQ",
     "theme": "Nasdaq 100 3x",
     "currency": "USD",
-    "price": 48.665,
+    "price": 49.12,
     "prev_day": 48.19,
-    "turnover": 2486834496.0,
+    "turnover": 5153878423.0,
     "prev_month": 50.37,
     "prev_year": 52.72,
     "prev_2year": 39.565
@@ -849,9 +849,9 @@
     "ticker": "SMH",
     "theme": "반도체 지수 (시총가중)",
     "currency": "USD",
-    "price": 431.24,
+    "price": 435.76,
     "prev_day": 422.91,
-    "turnover": 1703904707.0,
+    "turnover": 3352082057.0,
     "prev_month": 449.22,
     "prev_year": 360.13,
     "prev_2year": 242.17
@@ -860,9 +860,9 @@
     "ticker": "SOXX",
     "theme": "필라델피아 반도체",
     "currency": "USD",
-    "price": 134.15,
+    "price": 135.55,
     "prev_day": 130.95,
-    "turnover": 2000417031.0,
+    "turnover": 3931222727.0,
     "prev_month": 137.91,
     "prev_year": 100.3833,
     "prev_2year": 71.83
@@ -871,9 +871,9 @@
     "ticker": "SOXL",
     "theme": "반도체 3x",
     "currency": "USD",
-    "price": 35.03,
+    "price": 36.05,
     "prev_day": 32.65,
-    "turnover": 6324647934.0,
+    "turnover": 11049572123.0,
     "prev_month": 39.6,
     "prev_year": 42.03,
     "prev_2year": 27.31
@@ -882,9 +882,9 @@
     "ticker": "NVDL",
     "theme": "NVDA 2x",
     "currency": "USD",
-    "price": 10.482,
+    "price": 10.59,
     "prev_day": 10.09,
-    "turnover": 385635285.0,
+    "turnover": 638894509.0,
     "prev_month": 14.07,
     "prev_year": 29.3367,
     "prev_2year": 22.13
@@ -895,9 +895,9 @@
     "ticker": "AIQ",
     "theme": "AI · 빅데이터",
     "currency": "USD",
-    "price": 56.375,
+    "price": 56.53,
     "prev_day": 56.13,
-    "turnover": 22887517.0,
+    "turnover": 45914401.0,
     "prev_month": 56.27,
     "prev_year": 50.86,
     "prev_2year": 38.64
@@ -906,9 +906,9 @@
     "ticker": "BOTZ",
     "theme": "AI · 로보틱스",
     "currency": "USD",
-    "price": 30.265,
+    "price": 30.33,
     "prev_day": 30.18,
-    "turnover": 21417996.0,
+    "turnover": 38519343.0,
     "prev_month": 31.2,
     "prev_year": 36.23,
     "prev_2year": 31.95
@@ -917,9 +917,9 @@
     "ticker": "IGV",
     "theme": "소프트웨어",
     "currency": "USD",
-    "price": 101.6,
+    "price": 101.23,
     "prev_day": 102.65,
-    "turnover": 379374806.0,
+    "turnover": 791541058.0,
     "prev_month": 98.75,
     "prev_year": 105.69,
     "prev_2year": 100.12
@@ -930,9 +930,9 @@
     "ticker": "NVDA",
     "theme": "AI · GPU",
     "currency": "USD",
-    "price": 132.305,
+    "price": 132.82,
     "prev_day": 129.86,
-    "turnover": 18996282175.0,
+    "turnover": 34349388277.0,
     "prev_month": 152.55,
     "prev_year": 186.5,
     "prev_2year": 134.29
@@ -941,9 +941,9 @@
     "ticker": "MSFT",
     "theme": "Cloud · AI",
     "currency": "USD",
-    "price": 459.08,
+    "price": 457.89,
     "prev_day": 476.88,
-    "turnover": 5811330288.0,
+    "turnover": 11898206172.0,
     "prev_month": 487.2,
     "prev_year": 483.62,
     "prev_2year": 421.5
@@ -952,9 +952,9 @@
     "ticker": "AAPL",
     "theme": "Device",
     "currency": "USD",
-    "price": 351.36,
+    "price": 352.27,
     "prev_day": 354.05,
-    "turnover": 3759278642.0,
+    "turnover": 10771261859.0,
     "prev_month": 354.0,
     "prev_year": 271.86,
     "prev_2year": 250.42
@@ -963,9 +963,9 @@
     "ticker": "AMZN",
     "theme": "Cloud · 커머스",
     "currency": "USD",
-    "price": 257.72,
+    "price": 257.55,
     "prev_day": 259.43,
-    "turnover": 2998914194.0,
+    "turnover": 7207683811.0,
     "prev_month": 258.74,
     "prev_year": 230.82,
     "prev_2year": 219.39
@@ -974,9 +974,9 @@
     "ticker": "GOOGL",
     "theme": "검색 · AI",
     "currency": "USD",
-    "price": 282.28,
+    "price": 282.54,
     "prev_day": 284.55,
-    "turnover": 4786497757.0,
+    "turnover": 8459306368.0,
     "prev_month": 295.16,
     "prev_year": 313.0,
     "prev_2year": 189.3
@@ -985,9 +985,9 @@
     "ticker": "META",
     "theme": "SNS · AI",
     "currency": "USD",
-    "price": 648.43,
+    "price": 651.17,
     "prev_day": 660.62,
-    "turnover": 3477207172.0,
+    "turnover": 7958516390.0,
     "prev_month": 633.47,
     "prev_year": 660.09,
     "prev_2year": 585.51
@@ -996,9 +996,9 @@
     "ticker": "TSLA",
     "theme": "EV · 로보틱스",
     "currency": "USD",
-    "price": 355.28,
+    "price": 349.02,
     "prev_day": 364.7,
-    "turnover": 6693829769.0,
+    "turnover": 13305359636.0,
     "prev_month": 413.73,
     "prev_year": 449.72,
     "prev_2year": 403.84
@@ -1009,9 +1009,9 @@
     "ticker": "ORCL",
     "theme": "Cloud · DB",
     "currency": "USD",
-    "price": 99.54,
+    "price": 99.35,
     "prev_day": 97.18,
-    "turnover": 1662043568.0,
+    "turnover": 2643733007.0,
     "prev_month": 110.44,
     "prev_year": 194.91,
     "prev_2year": 166.64
@@ -1020,9 +1020,9 @@
     "ticker": "PLTR",
     "theme": "AI 데이터 분석",
     "currency": "USD",
-    "price": 188.05,
+    "price": 188.41,
     "prev_day": 184.42,
-    "turnover": 1620798061.0,
+    "turnover": 3203814642.0,
     "prev_month": 168.39,
     "prev_year": 177.75,
     "prev_2year": 75.63
@@ -1033,9 +1033,9 @@
     "ticker": "MU",
     "theme": "DRAM · HBM",
     "currency": "USD",
-    "price": 735.365,
+    "price": 739.08,
     "prev_day": 665.15,
-    "turnover": 22782621768.0,
+    "turnover": 36341021091.0,
     "prev_month": 690.46,
     "prev_year": 285.41,
     "prev_2year": 84.16
@@ -1044,9 +1044,9 @@
     "ticker": "000660.KS",
     "theme": "DRAM · HBM",
     "currency": "KRW",
-    "price": 1229000.0,
-    "prev_day": 1234000.0,
-    "turnover": 3950141190000.0,
+    "price": 1268000.0,
+    "prev_day": 1229000.0,
+    "turnover": 5006926240000.0,
     "prev_month": 1237000.0,
     "prev_year": 651000.0,
     "prev_2year": 173900.0
@@ -1055,9 +1055,9 @@
     "ticker": "005930.KS",
     "theme": "메모리 · 파운드리",
     "currency": "KRW",
-    "price": 182400.0,
-    "prev_day": 185500.0,
-    "turnover": 2267025340800.0,
+    "price": 186900.0,
+    "prev_day": 182400.0,
+    "turnover": 6696618963300.0,
     "prev_month": 191700.0,
     "prev_year": 119900.0,
     "prev_2year": 53200.0
@@ -1068,9 +1068,9 @@
     "ticker": "AMD",
     "theme": "GPU",
     "currency": "USD",
-    "price": 433.935,
+    "price": 437.85,
     "prev_day": 418.96,
-    "turnover": 5593584008.0,
+    "turnover": 10452409056.0,
     "prev_month": 427.78,
     "prev_year": 214.16,
     "prev_2year": 120.79
@@ -1079,9 +1079,9 @@
     "ticker": "AVGO",
     "theme": "커스텀 AI칩",
     "currency": "USD",
-    "price": 314.27,
+    "price": 316.37,
     "prev_day": 312.04,
-    "turnover": 3376932031.0,
+    "turnover": 10790007654.0,
     "prev_month": 324.3,
     "prev_year": 346.1,
     "prev_2year": 231.84
@@ -1090,9 +1090,9 @@
     "ticker": "CBRS",
     "theme": "웨이퍼 AI칩",
     "currency": "USD",
-    "price": 103.63,
+    "price": 106.02,
     "prev_day": 96.19,
-    "turnover": 422405725.0,
+    "turnover": 897552280.0,
     "prev_month": 99.56,
     "prev_year": null,
     "prev_2year": null
@@ -1103,9 +1103,9 @@
     "ticker": "AMD",
     "theme": "CPU",
     "currency": "USD",
-    "price": 433.935,
+    "price": 437.85,
     "prev_day": 418.96,
-    "turnover": 5593584008.0,
+    "turnover": 10452409056.0,
     "prev_month": 427.78,
     "prev_year": 214.16,
     "prev_2year": 120.79
@@ -1114,9 +1114,9 @@
     "ticker": "INTC",
     "theme": "CPU · 파운드리",
     "currency": "USD",
-    "price": 56.441,
+    "price": 57.55,
     "prev_day": 55.35,
-    "turnover": 2162454455.0,
+    "turnover": 4653482929.0,
     "prev_month": 59.2,
     "prev_year": 36.9,
     "prev_2year": 20.05
@@ -1127,9 +1127,9 @@
     "ticker": "SNDK",
     "theme": "NAND",
     "currency": "USD",
-    "price": 92.541,
+    "price": 93.42,
     "prev_day": 89.6,
-    "turnover": 6429778201.0,
+    "turnover": 10808736786.0,
     "prev_month": 89.83,
     "prev_year": 29.6725,
     "prev_2year": null
@@ -1140,9 +1140,9 @@
     "ticker": "TSM",
     "theme": "파운드리",
     "currency": "USD",
-    "price": 338.13,
+    "price": 341.43,
     "prev_day": 337.64,
-    "turnover": 2559278243.0,
+    "turnover": 5281298307.0,
     "prev_month": 365.37,
     "prev_year": 303.89,
     "prev_2year": 197.49
@@ -1153,9 +1153,9 @@
     "ticker": "ASML",
     "theme": "EUV 노광",
     "currency": "USD",
-    "price": 1305.045,
+    "price": 1309.24,
     "prev_day": 1329.5699,
-    "turnover": 1465180547.0,
+    "turnover": 2730175192.0,
     "prev_month": 1316.13,
     "prev_year": 1069.86,
     "prev_2year": 693.08
@@ -1164,9 +1164,9 @@
     "ticker": "AMAT",
     "theme": "증착 · 식각",
     "currency": "USD",
-    "price": 318.6,
+    "price": 325.98,
     "prev_day": 316.38,
-    "turnover": 765245340.0,
+    "turnover": 1817194743.0,
     "prev_month": 331.63,
     "prev_year": 256.99,
     "prev_2year": 162.63
@@ -1175,9 +1175,9 @@
     "ticker": "LRCX",
     "theme": "식각",
     "currency": "USD",
-    "price": 188.92,
+    "price": 191.72,
     "prev_day": 188.97,
-    "turnover": 920593936.0,
+    "turnover": 2374358257.0,
     "prev_month": 198.08,
     "prev_year": 171.18,
     "prev_2year": 72.23
@@ -1186,9 +1186,9 @@
     "ticker": "KLAC",
     "theme": "검사 · 계측",
     "currency": "USD",
-    "price": 140.675,
+    "price": 143.6,
     "prev_day": 139.71,
-    "turnover": 353106348.0,
+    "turnover": 1142421575.0,
     "prev_month": 145.97,
     "prev_year": 121.508,
     "prev_2year": 63.012
@@ -1199,9 +1199,9 @@
     "ticker": "ANET",
     "theme": "AI 데이터센터 스위치",
     "currency": "USD",
-    "price": 194.71,
+    "price": 195.0,
     "prev_day": 193.62,
-    "turnover": 431208855.0,
+    "turnover": 974695020.0,
     "prev_month": 182.13,
     "prev_year": 131.03,
     "prev_2year": 110.53
@@ -1210,9 +1210,9 @@
     "ticker": "MRVL",
     "theme": "커스텀칩 · 광 DSP",
     "currency": "USD",
-    "price": 151.41,
+    "price": 153.88,
     "prev_day": 146.79,
-    "turnover": 1361668891.0,
+    "turnover": 2772838352.0,
     "prev_month": 144.93,
     "prev_year": 84.98,
     "prev_2year": 110.45
@@ -1221,9 +1221,9 @@
     "ticker": "CIEN",
     "theme": "광전송",
     "currency": "USD",
-    "price": 266.45,
+    "price": 264.25,
     "prev_day": 263.74,
-    "turnover": 319132760.0,
+    "turnover": 739780823.0,
     "prev_month": 276.41,
     "prev_year": 233.87,
     "prev_2year": 84.81
@@ -1232,9 +1232,9 @@
     "ticker": "COHR",
     "theme": "광모듈 · 레이저",
     "currency": "USD",
-    "price": 239.918,
+    "price": 240.76,
     "prev_day": 230.5,
-    "turnover": 744901485.0,
+    "turnover": 1284390076.0,
     "prev_month": 242.64,
     "prev_year": 184.57,
     "prev_2year": 94.73
@@ -1245,9 +1245,9 @@
     "ticker": "VRT",
     "theme": "전력 · 냉각 설비",
     "currency": "USD",
-    "price": 184.072,
+    "price": 185.03,
     "prev_day": 178.85,
-    "turnover": 366397525.0,
+    "turnover": 754294038.0,
     "prev_month": 187.74,
     "prev_year": 162.01,
     "prev_2year": 113.61
@@ -1256,9 +1256,9 @@
     "ticker": "GEV",
     "theme": "가스터빈 · 전력망",
     "currency": "USD",
-    "price": 746.47,
+    "price": 741.49,
     "prev_day": 739.55,
-    "turnover": 963805487.0,
+    "turnover": 2260054105.0,
     "prev_month": 776.26,
     "prev_year": 653.57,
     "prev_2year": 328.93
@@ -1267,9 +1267,9 @@
     "ticker": "ETN",
     "theme": "전기설비",
     "currency": "USD",
-    "price": 333.16,
+    "price": 336.56,
     "prev_day": 329.02,
-    "turnover": 381377247.0,
+    "turnover": 806263809.0,
     "prev_month": 330.46,
     "prev_year": 318.51,
     "prev_2year": 331.87
@@ -1278,9 +1278,9 @@
     "ticker": "CEG",
     "theme": "원전 전력",
     "currency": "USD",
-    "price": 241.38,
+    "price": 242.32,
     "prev_day": 240.12,
-    "turnover": 232159767.0,
+    "turnover": 643614036.0,
     "prev_month": 239.7,
     "prev_year": 353.27,
     "prev_2year": 223.71
@@ -1289,9 +1289,9 @@
     "ticker": "VST",
     "theme": "발전 · PPA",
     "currency": "USD",
-    "price": 132.815,
+    "price": 137.04,
     "prev_day": 131.05,
-    "turnover": 184191959.0,
+    "turnover": 679091716.0,
     "prev_month": 126.87,
     "prev_year": 161.33,
     "prev_2year": 137.87
@@ -1302,9 +1302,9 @@
     "ticker": "CRWV",
     "theme": "GPU 클라우드",
     "currency": "USD",
-    "price": 47.085,
+    "price": 46.94,
     "prev_day": 44.87,
-    "turnover": 1095704723.0,
+    "turnover": 2137198150.0,
     "prev_month": 47.96,
     "prev_year": 71.61,
     "prev_2year": null
@@ -1313,9 +1313,9 @@
     "ticker": "EQIX",
     "theme": "데이터센터 리츠",
     "currency": "USD",
-    "price": 1010.47,
+    "price": 1015.58,
     "prev_day": 993.56,
-    "turnover": 186675238.0,
+    "turnover": 475575802.0,
     "prev_month": 983.3,
     "prev_year": 766.16,
     "prev_2year": 942.89
@@ -1324,9 +1324,9 @@
     "ticker": "DLR",
     "theme": "데이터센터 리츠",
     "currency": "USD",
-    "price": 168.645,
+    "price": 170.56,
     "prev_day": 166.61,
-    "turnover": 89245248.0,
+    "turnover": 312133499.0,
     "prev_month": 164.08,
     "prev_year": 154.71,
     "prev_2year": 177.33
@@ -1337,9 +1337,9 @@
     "ticker": "DELL",
     "theme": "AI 서버",
     "currency": "USD",
-    "price": 351.895,
+    "price": 354.01,
     "prev_day": 341.99,
-    "turnover": 984688424.0,
+    "turnover": 2000831951.0,
     "prev_month": 328.4,
     "prev_year": 125.88,
     "prev_2year": 115.24
@@ -1348,9 +1348,9 @@
     "ticker": "SMCI",
     "theme": "AI 서버 · 액침냉각",
     "currency": "USD",
-    "price": 23.56,
+    "price": 23.87,
     "prev_day": 22.34,
-    "turnover": 466501853.0,
+    "turnover": 812759035.0,
     "prev_month": 23.78,
     "prev_year": 29.27,
     "prev_2year": 30.48
@@ -1360,83 +1360,83 @@
  "growth": {
   "S&P 500": {
    "ticker": "^GSPC",
-   "price": 7245.86,
-   "3Y": 16.32,
-   "5Y": 8.99,
-   "10Y": 12.36,
-   "15Y": 12.4,
-   "20Y": 8.53
+   "price": 7258.07,
+   "3Y": 16.38,
+   "5Y": 9.02,
+   "10Y": 12.38,
+   "15Y": 12.41,
+   "20Y": 8.54
   },
   "QQQ (Nasdaq 100)": {
    "ticker": "^NDX",
-   "price": 26770.867,
-   "3Y": 18.51,
-   "5Y": 10.39,
-   "10Y": 18.52,
-   "15Y": 17.71,
-   "20Y": 14.49
+   "price": 26852.44,
+   "3Y": 18.63,
+   "5Y": 10.46,
+   "10Y": 18.55,
+   "15Y": 17.74,
+   "20Y": 14.51
   },
   "KOSPI": {
    "ticker": "^KS11",
-   "price": 5260.88,
-   "3Y": 27.08,
-   "5Y": 11.81,
-   "10Y": 10.02,
-   "15Y": 7.12,
-   "20Y": 6.76
+   "price": 5351.09,
+   "3Y": 27.8,
+   "5Y": 12.19,
+   "10Y": 10.21,
+   "15Y": 7.24,
+   "20Y": 6.85
   },
   "KOSDAQ": {
    "ticker": "^KQ11",
-   "price": 724.63,
-   "3Y": -4.74,
-   "5Y": -6.45,
-   "10Y": 2.0,
-   "15Y": 2.4,
-   "20Y": 0.85
+   "price": 733.78,
+   "3Y": -4.34,
+   "5Y": -6.22,
+   "10Y": 2.13,
+   "15Y": 2.49,
+   "20Y": 0.91
   }
  },
  "gpu_rental": {
   "H100 SXM": {
    "spec": "Hopper · 80GB HBM3",
-   "price": 2.98,
-   "date": "2026-12-08",
-   "prev_day": 2.96,
-   "w1": 2.87,
-   "m1": 3.37,
-   "m3": 2.91,
+   "price": 2.9,
+   "date": "2026-12-09",
+   "prev_day": 2.98,
+   "w1": 2.98,
+   "m1": 3.3,
+   "m3": 2.84,
    "m6": null,
    "y1": null
   },
   "H200": {
    "spec": "Hopper · 141GB HBM3e",
-   "price": 6.14,
-   "date": "2026-12-08",
-   "prev_day": 5.81,
-   "w1": 6.76,
-   "m1": 6.82,
-   "m3": 4.81,
+   "price": 6.54,
+   "date": "2026-12-09",
+   "prev_day": 6.14,
+   "w1": 6.69,
+   "m1": 7.17,
+   "m3": 5.13,
    "m6": null,
    "y1": null
   },
   "B200": {
    "spec": "Blackwell · 180GB HBM3e",
-   "price": 8.69,
-   "date": "2026-12-08",
-   "prev_day": 8.67,
-   "w1": 8.95,
-   "m1": 9.94,
-   "m3": 6.86,
+   "price": 8.62,
+   "date": "2026-12-09",
+   "prev_day": 8.69,
+   "w1": 8.92,
+   "m1": 9.9,
+   "m3": 6.89,
    "m6": null,
    "y1": null
   },
   "A100 SXM4": {
    "spec": "Ampere · 80GB HBM2e",
    "price": 0.93,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "prev_day": 0.93,
    "w1": 1.01,
-   "m1": 1.03,
-   "m3": 0.97,
+   "m1": 1.04,
+   "m3": 0.98,
    "m6": null,
    "y1": null
   }
@@ -1449,8 +1449,8 @@
      "rev_est": 108710527430
     },
     "4Q2026": {
-     "eps_est": 2.86984,
-     "rev_est": 130267793180
+     "eps_est": 2.86961,
+     "rev_est": 130266440960
     }
    },
    "MSFT": {
@@ -1527,6 +1527,10 @@
     "3Q2026": {
      "eps_est": 3.82818,
      "rev_est": 34893761030
+    },
+    "4Q2026": {
+     "eps_est": 4.25419,
+     "rev_est": 38799264880
     }
    },
    "MU": {
@@ -1565,8 +1569,8 @@
      "rev_est": 10297511440
     },
     "4Q2026": {
-     "eps_est": 4.37039,
-     "rev_est": 11125347500
+     "eps_est": 4.36824,
+     "rev_est": 11121643790
     }
    },
    "LRCX": {
@@ -1606,7 +1610,7 @@
     },
     "4Q2026": {
      "eps_est": 0.24892,
-     "rev_est": 15618519180
+     "rev_est": 15617554360
     }
    }
   },
@@ -1848,7 +1852,8 @@
    "2026-12-05": 2.84,
    "2026-12-06": 2.85,
    "2026-12-07": 2.96,
-   "2026-12-08": 2.98
+   "2026-12-08": 2.98,
+   "2026-12-09": 2.9
   },
   "GPU H200": {
    "2026-07-02": 4.02,
@@ -2010,7 +2015,8 @@
    "2026-12-05": 5.97,
    "2026-12-06": 5.92,
    "2026-12-07": 5.81,
-   "2026-12-08": 6.14
+   "2026-12-08": 6.14,
+   "2026-12-09": 6.54
   },
   "GPU B200": {
    "2026-07-02": 5.13,
@@ -2172,7 +2178,8 @@
    "2026-12-05": 8.63,
    "2026-12-06": 8.6,
    "2026-12-07": 8.67,
-   "2026-12-08": 8.69
+   "2026-12-08": 8.69,
+   "2026-12-09": 8.62
   },
   "GPU A100 SXM4": {
    "2026-07-02": 1.01,
@@ -2334,7 +2341,8 @@
    "2026-12-05": 0.97,
    "2026-12-06": 0.94,
    "2026-12-07": 0.93,
-   "2026-12-08": 0.93
+   "2026-12-08": 0.93,
+   "2026-12-09": 0.93
   }
  }
 }
