@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2000년 기준 수익률선 위치</title>
+<style>
+/* Market Dashboard(index.html)와 같은 라이트 테마·변수 사용 */
+:root{
+  --bg:#f3f5f8; --panel:#fff; --card:#f8f9fb; --line:#e2e6ec; --text:#1a1f29; --sub:#657080; --dim:#9aa3b0;
+  --yellow:#f0b90b; --amber:#a86e00;
+  --up-t:#cf2525; --down-t:#1d56c9;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Pretendard,"Malgun Gothic","Apple SD Gothic Neo","Segoe UI",system-ui,sans-serif;font-size:14px;line-height:1.5;font-variant-numeric:tabular-nums}
+a{color:inherit}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 20px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.topbar a.back{font-size:12.5px;font-weight:700;color:var(--sub);text-decoration:none;white-space:nowrap}
+.topbar .ttl{font-size:15px;font-weight:800;text-align:center}
+.topbar .upd{font-size:10px;color:var(--dim);text-align:right;line-height:1.25}
+.wrap{max-width:1100px;margin:0 auto;padding:16px 20px 48px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px 16px;box-shadow:0 1px 2px rgba(16,24,40,.05);margin-bottom:14px;min-width:0}
+.panel h2{font-size:14px;margin:0 0 10px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.panel h2 small{font-size:11px;font-weight:500;color:var(--dim)}
+.mv{border-left:4px solid var(--yellow)}
+.mv p{margin:0 0 6px}
+.note{font-size:11.5px;color:var(--dim)}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{font-size:11px;color:var(--dim);font-weight:700}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--panel)}
+td.tk b{font-size:13.5px}
+td.tk span{display:block;font-size:10.5px;color:var(--dim)}
+.g{font-size:11.5px;font-weight:700;display:block}
+.hi{color:var(--up-t)}.lo{color:var(--down-t)}
+.near{background:#fff8e1}
+.ticks{display:grid;gap:10px}
+.trow{display:grid;grid-template-columns:52px minmax(0,1fr) 64px;gap:8px;align-items:center}
+.trow b{font-size:13px}
+.bar{position:relative;height:22px;background:var(--card);border:1px solid var(--line);border-radius:6px}
+.bar .m{position:absolute;top:0;bottom:0;width:1px;background:var(--line)}
+.bar .ml{position:absolute;top:100%;font-size:9.5px;color:var(--dim);transform:translateX(-50%);margin-top:1px}
+.bar .dot{position:absolute;top:3px;width:14px;height:14px;border-radius:50%;background:var(--amber);transform:translateX(-50%);border:2px solid #fff;box-shadow:0 0 0 1px var(--amber)}
+.trow .v{font-size:12.5px;font-weight:800;text-align:right}
+ul.b{margin:0;padding-left:18px;font-size:13px;color:var(--sub)}
+ul.b li{margin:3px 0}
+ul.b b{color:var(--text)}
+@media(max-width:560px){
+  .wrap{padding:10px 10px 40px}
+  .topbar{padding:7px 12px}
+  .panel{padding:11px 11px 13px}
+  th,td{padding:6px 6px}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <a class="back" href="index.html">← Dashboard</a>
+  <div class="ttl">2000년 기준 수익률선 위치</div>
+  <div class="upd" id="upd">–</div>
+</div>
+<div class="wrap">
+  <section class="panel mv">
+    <h2>요약 <small>2000-01-03 종가에서 연 5·7·10·12·15%씩 올랐다면 지금 얼마여야 하나</small></h2>
+    <div id="summary"></div>
+  </section>
+
+  <section class="panel">
+    <h2>실제 연평균 위치 <small>2000년 이후 가격 기준 연평균(배당 제외)이 5~15% 중 어디에 있나</small></h2>
+    <div class="ticks" id="ticks"></div>
+  </section>
+
+  <section class="panel">
+    <h2>적정가 vs 현재가 <small>괄호 = 현재가가 적정가보다 높으면 <b class="hi">+</b>(선 위), 낮으면 <b class="lo">−</b>(선 아래)</small></h2>
+    <div class="scroll"><table id="tbl"></table></div>
+    <div class="note" style="margin-top:6px">노란 칸 = 현재가와 가장 가까운 수익률선. 현재가는 대시보드 data.json(10분마다 갱신)에서 읽고, 적정가는 오늘 날짜 기준으로 경과 연수를 다시 계산합니다.</div>
+  </section>
+
+  <section class="panel">
+    <h2>계산 방법 · 주의</h2>
+    <ul class="b">
+      <li><b>적정가 = 2000-01-03 종가 × (1 + 수익률)<sup>경과연수</sup></b>. 가격(분할 조정) 기준이라 배당은 빠져 있습니다. 배당을 포함한 총수익률은 SPY·VOO 약 +1.5~2%p, QQQ·반도체 약 +0.5~1%p 더 높습니다.</li>
+      <li><b>SMH·SOXX는 2000년 1월에 상장 전</b>이라 필라델피아 반도체지수(SOX)로 거꾸로 환산했습니다. SMH는 첫 거래일(2000-06-05), SOXX는 첫 거래일(2001-07-13)부터 SOX와 같은 비율로 움직였다고 가정한 값입니다(SMH 환산 $30.52, SOXX $9.69).</li>
+      <li><b>VOO는 2010년 상장</b>이라 SPY와 같은 지수를 따르는 점을 이용해 SPY × 0.9192(2026-10-23 VOO/SPY 비율)로 환산했습니다. 그래서 위치(괄호 %)는 SPY와 같습니다.</li>
+      <li><b>2000년 1월은 닷컴 버블 고점 직전</b>입니다(나스닥100·SOX는 2000년 3월 고점). 기준일이 고점 근처라 실제 연평균이 낮게 나옵니다. 기준일을 바꾸면 결론이 크게 달라집니다.</li>
+      <li>과거 수익률선에 대한 상대 위치일 뿐, 기업 이익을 반영한 밸류에이션(PER 등)이 아닙니다. 투자 조언이 아닙니다.</li>
+    </ul>
+    <div class="note" style="margin-top:8px">데이터: 저장소 sox-data(SOX·SMH·SOXX 일봉), ushist-data(SPY·QQQ 일봉), etfcmp-data(VOO/SPY 비율) — Yahoo Finance 일봉 종가. 작성 2026-12-11.</div>
+  </section>
+</div>
+
+<script>
+var BASE_DATE = new Date(Date.UTC(2000,0,3));
+var RATES = [0.05,0.07,0.10,0.12,0.15];
+var VOO_SPY = 0.9192205534693915;
+/* base = 2000-01-03 종가(분할 조정). fb = data.json을 못 읽을 때 쓰는 현재가(2026-12-10 종가) */
+var T = [
+  {t:'SOXX', n:'iShares 반도체', base:9.693244533698033, fb:135.55, proxy:'SOX 환산'},
+  {t:'SMH',  n:'VanEck 반도체',  base:30.52314416341505, fb:435.76, proxy:'SOX 환산'},
+  {t:'QQQ',  n:'나스닥100',      base:94.75,              fb:653.69},
+  {t:'SPY',  n:'S&P 500',        base:145.4375,           fb:724.75},
+  {t:'VOO',  n:'S&P 500 (뱅가드)',base:145.4375*VOO_SPY,  fb:724.75*VOO_SPY, proxy:'SPY×0.919'}
+];
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function f$(v){return '$'+(v>=1000?Math.round(v).toLocaleString('en-US'):v>=100?v.toFixed(0):v.toFixed(2))}
+function pct(v){return (v>=0?'+':'−')+Math.abs(v*100).toFixed(0)+'%'}
+
+function findPrices(d){
+  var out={};
+  var m=(d&&d.market)||{};
+  Object.keys(m).forEach(function(sec){var g=m[sec]||{};Object.keys(g).forEach(function(k){var x=g[k];if(x&&x.ticker&&typeof x.price==='number'&&out[x.ticker]==null)out[x.ticker]=x.price})});
+  return out;
+}
+
+function render(px, asof, live){
+  var now=new Date();
+  var yrs=(now-BASE_DATE)/(365.2425*864e5);
+  T.forEach(function(x){
+    var p = x.t==='VOO' ? (px.SPY!=null?px.SPY*VOO_SPY:null) : px[x.t];
+    x.cur = p!=null ? p : x.fb;
+    x.cagr = Math.pow(x.cur/x.base,1/yrs)-1;
+    x.fair = RATES.map(function(r){return x.base*Math.pow(1+r,yrs)});
+    x.gap  = x.fair.map(function(f){return x.cur/f-1});
+    var bi=0; x.gap.forEach(function(g,i){if(Math.abs(g)<Math.abs(x.gap[bi]))bi=i}); x.near=bi;
+  });
+  document.getElementById('upd').innerHTML=(live?'현재가 '+esc(asof):'현재가 2026-12-10 종가(대체값)')+'<br>경과 '+yrs.toFixed(2)+'년';
+
+  /* 요약 */
+  function find(t){return T.filter(function(x){return x.t===t})[0]}
+  var smh=find('SMH'),soxx=find('SOXX'),qqq=find('QQQ'),spy=find('SPY');
+  document.getElementById('summary').innerHTML='<ul class="b">'
+    +'<li><b>반도체(SMH '+(smh.cagr*100).toFixed(1)+'%·SOXX '+(soxx.cagr*100).toFixed(1)+'%)는 2000년 이후 연 10%선 근처</b>에 있습니다. 10%선 대비 SMH '+pct(smh.gap[2])+', SOXX '+pct(soxx.gap[2])+'.</li>'
+    +'<li><b>QQQ('+(qqq.cagr*100).toFixed(1)+'%)는 7%선 근처</b>(7%선 대비 '+pct(qqq.gap[1])+'), <b>SPY·VOO('+(spy.cagr*100).toFixed(1)+'%)는 5~7% 사이</b>(5%선 대비 '+pct(spy.gap[0])+', 7%선 대비 '+pct(spy.gap[1])+').</li>'
+    +'<li>모두 <b>12%·15%선에는 크게 못 미칩니다</b>. 즉 지금 가격은 "2000년 이후 연 12% 이상"을 전제로 하면 싸 보이고, "연 7~10%"를 전제로 하면 추세선 근처입니다.</li>'
+    +'<li>배당 제외 가격 기준이라 총수익률로 보면 각각 약 0.5~2%p 더 높습니다.</li></ul>';
+
+  /* 위치 막대: 0%~17% 축 */
+  var lo=0,hi=0.17; function pos(v){return Math.max(0,Math.min(100,(v-lo)/(hi-lo)*100))}
+  document.getElementById('ticks').innerHTML=T.map(function(x){
+    return '<div class="trow"><b>'+x.t+'</b><div class="bar">'
+      +RATES.map(function(r){return '<span class="m" style="left:'+pos(r)+'%"></span><span class="ml" style="left:'+pos(r)+'%">'+Math.round(r*100)+'%</span>'}).join('')
+      +'<span class="dot" style="left:'+pos(x.cagr)+'%" title="'+(x.cagr*100).toFixed(2)+'%"></span></div>'
+      +'<span class="v">'+(x.cagr*100).toFixed(1)+'%/년</span></div>';
+  }).join('')+'<div style="height:6px"></div>';
+
+  /* 표 */
+  var h='<thead><tr><th>ETF</th><th>2000-01-03</th><th>현재가</th><th>실제 연평균</th>'
+    +RATES.map(function(r){return '<th>'+Math.round(r*100)+'% 선</th>'}).join('')+'</tr></thead><tbody>';
+  T.forEach(function(x){
+    h+='<tr><td class="tk"><b>'+x.t+'</b><span>'+esc(x.n)+(x.proxy?' · '+esc(x.proxy):'')+'</span></td>'
+      +'<td>'+f$(x.base)+'</td><td><b>'+f$(x.cur)+'</b></td><td><b>'+(x.cagr*100).toFixed(1)+'%</b></td>'
+      +x.fair.map(function(f,i){var g=x.gap[i];return '<td class="'+(i===x.near?'near':'')+'">'+f$(f)+'<span class="g '+(g>=0?'hi':'lo')+'">('+pct(g)+')</span></td>'}).join('')
+      +'</tr>';
+  });
+  document.getElementById('tbl').innerHTML=h+'</tbody>';
+}
+
+fetch('data.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+  render(findPrices(d), d.updated_at||'', true);
+}).catch(function(){render({}, '', false)});
+</script>
+</body>
+</html>
