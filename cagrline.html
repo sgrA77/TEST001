@@ -102,9 +102,9 @@ td.yr{font-weight:800}
   </section>
 
   <section class="panel">
-    <h2>2030년까지 연 7~10% 성장 시 연말 목표가 <small>현재가에서 매년 7·8·9·10%씩 오른다면 각 연말 종가</small></h2>
+    <h2>2000년 이후 연평균 7~10%를 맞추려면 — 2026~2030 연말 가격 <small>2000-01-03부터 연평균 7·8·9·10%가 되려면 각 연말에 있어야 할 종가</small></h2>
     <div id="fwd"></div>
-    <div class="note" style="margin-top:6px">기준 = 현재가(대시보드 data.json, 10분마다 갱신). 2026년 말은 남은 기간만큼만 반영돼 현재가와 거의 같습니다. 괄호 = 현재가 대비 누적 상승률. 맨 오른쪽 "2000년 기준 10%선" = 2000-01-03부터 연 10%를 유지했을 때 그 연말 가격(참고). 가격 기준(배당 제외), 투자 조언 아님.</div>
+    <div class="note" style="margin-top:6px">연말 가격 = 2000-01-03 종가 × (1 + 연평균)<sup>경과연수</sup>. 괄호 = 그 가격이 되려면 현재가(대시보드 data.json, 10분마다 갱신)에서 얼마나 오르내려야 하는지. 노란 칸 = 현재가와 가장 가까운 선. SOXX·SMH의 2000~2001년 구간은 SOX 환산값. 가격 기준(배당 제외), 투자 조언 아님.</div>
   </section>
 
   <section class="panel">
@@ -175,17 +175,17 @@ function renderSens(yrs){
 }
 
 function renderFwd(){
-  var now=new Date(), rates=[0.07,0.08,0.09,0.10], years=[2026,2027,2028,2029,2030];
+  var rates=[0.07,0.08,0.09,0.10], years=[2026,2027,2028,2029,2030];
   var h='';
   ['SOXX','SMH'].forEach(function(k){
     var x=T.filter(function(t){return t.t===k})[0];
-    h+='<div style="font-weight:800;margin:8px 0 4px">'+k+' <span class="note">현재 '+f$(x.cur)+'</span></div><div class="scroll"><table><thead><tr><th>연말</th>'
-      +rates.map(function(r){return '<th>연 '+Math.round(r*100)+'%</th>'}).join('')+'<th>2000년 기준 10%선</th></tr></thead><tbody>';
+    h+='<div style="font-weight:800;margin:8px 0 4px">'+k+' <span class="note">현재 '+f$(x.cur)+' · 2000년 이후 연평균 '+p1(x.cagr)+'</span></div><div class="scroll"><table><thead><tr><th>연말</th>'
+      +rates.map(function(r){return '<th>연평균 '+Math.round(r*100)+'%</th>'}).join('')+'</tr></thead><tbody>';
     years.forEach(function(y){
-      var end=new Date(Date.UTC(y,11,31)), t=Math.max(0,(end-now)/(365.2425*864e5)), t0=(end-BASE_DATE)/(365.2425*864e5);
-      var line=x.base*Math.pow(1.10,t0);
-      h+='<tr><td class="yr">'+y+'</td>'+rates.map(function(r){var v=x.cur*Math.pow(1+r,t);return '<td><b>'+f$(v)+'</b><span class="g hi">('+pct(v/x.cur-1)+')</span></td>'}).join('')
-        +'<td>'+f$(line)+'<span class="g '+(x.cur>=line?'hi':'lo')+'">(현재가 대비 '+pct(line/x.cur-1)+')</span></td></tr>';
+      var t0=(Date.UTC(y,11,31)-BASE_DATE)/(365.2425*864e5);
+      var vals=rates.map(function(r){return x.base*Math.pow(1+r,t0)});
+      var bi=0; vals.forEach(function(v,i){if(Math.abs(Math.log(v/x.cur))<Math.abs(Math.log(vals[bi]/x.cur)))bi=i});
+      h+='<tr><td class="yr">'+y+'</td>'+vals.map(function(v,i){var g=v/x.cur-1;return '<td class="'+(y===2026&&i===bi?'near':'')+'"><b>'+f$(v)+'</b><span class="g '+(g>=0?'hi':'lo')+'">(현재가 대비 '+pct(g)+')</span></td>'}).join('')+'</tr>';
     });
     h+='</tbody></table></div>';
   });
