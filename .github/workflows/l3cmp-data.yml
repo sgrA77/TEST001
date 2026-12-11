@@ -1,0 +1,31 @@
+name: 3x Lev Compare Data (manual)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - name: Fetch
+        run: python L3CMP_FETCH.py
+      - name: Publish to l3cmp-data branch
+        run: |
+          cp l3cmp.json "$RUNNER_TEMP/l3.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan l3cmp-data
+          git rm -rfq . 2>/dev/null || true
+          cp "$RUNNER_TEMP/l3.json" l3cmp.json
+          git add l3cmp.json
+          git commit -qm "l3cmp $(date -u +%FT%TZ)"
+          git push -f origin l3cmp-data
