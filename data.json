@@ -1,6 +1,10 @@
 {
- "updated_at": "2026-12-12 17:40 KST",
+ "updated_at": "2026-12-13 09:36 KST",
  "warnings": [
+  "MACRO HY Spread ← fred:BAMLH0A0HYM2 실패: FRED 실패 → BAMLH0A0HYM2: HTTPError 403 Client Error: Forbidden for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLH0A0HYM2 | BAMLH0A0HYM2: 연결 실패 ReadTimeout | BAMLH0A0H",
+  "MACRO HY Spread 전체 실패 → 캐시/static 사용",
+  "MACRO BBB Spread ← fred:BAMLC0A4CBBB 실패: FRED 실패 → BAMLC0A4CBBB: HTTPError 403 Client Error: Forbidden for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLC0A4CBBB | BAMLC0A4CBBB: 연결 실패 ReadTimeout | BAMLC0A4",
+  "MACRO BBB Spread 전체 실패 → 캐시/static 사용",
   "IPO 캘린더 2건 중 AI 관련 0건 (정상일 수 있음. 키워드는 IPO_AI_KEYWORDS)"
  ],
  "macro": {
@@ -124,7 +128,8 @@
     "prev_2year": 2.92,
     "prev_day": 3.65,
     "kind": "pp",
-    "suffix": "%"
+    "suffix": "%",
+    "stale": true
    },
    "BBB Spread": {
     "value": 1.21,
@@ -133,7 +138,8 @@
     "prev_2year": 1.02,
     "prev_day": 1.2,
     "kind": "pp",
-    "suffix": "%"
+    "suffix": "%",
+    "stale": true
    }
   }
  },
@@ -142,19 +148,19 @@
    "name": "FOMC",
    "date": "2027-01-26",
    "ts": 1800990000,
-   "d_day": 45
+   "d_day": 44
   },
   {
    "name": "Fed Press",
    "date": "2027-01-26",
    "ts": 1800991800,
-   "d_day": 45
+   "d_day": 44
   },
   {
    "name": "미국 대선",
    "date": "2028-11-07",
    "ts": null,
-   "d_day": 696
+   "d_day": 695
   },
   {
    "name": "IPO · Anthropic",
@@ -170,9 +176,9 @@
    "name": "Micron",
    "date": "2026-12-17",
    "ts": 1797541200,
-   "d_day": 5,
-   "eps_est": 38.2881,
-   "rev_est": 61941998650,
+   "d_day": 4,
+   "eps_est": 38.3243,
+   "rev_est": 61987453200,
    "quarters": [
     {
      "label": "1Q2026",
@@ -202,7 +208,7 @@
    "name": "TSMC",
    "date": "2027-01-14",
    "ts": 1799933400,
-   "d_day": 33,
+   "d_day": 32,
    "eps_est": 5.1641,
    "rev_est": 1710372945580,
    "quarters": [
@@ -234,7 +240,7 @@
    "name": "Microsoft",
    "date": "2027-01-27",
    "ts": 1801083600,
-   "d_day": 46,
+   "d_day": 45,
    "eps_est": 4.8528,
    "rev_est": 96690198770,
    "quarters": [
@@ -266,7 +272,7 @@
    "name": "Meta",
    "date": "2027-01-27",
    "ts": 1801083600,
-   "d_day": 46,
+   "d_day": 45,
    "eps_est": 8.7188,
    "rev_est": 75177889320,
    "quarters": [
@@ -298,9 +304,9 @@
    "name": "Tesla",
    "date": "2027-01-27",
    "ts": 1801083600,
-   "d_day": 46,
+   "d_day": 45,
    "eps_est": 0.5033,
-   "rev_est": 29096601230,
+   "rev_est": 29080147860,
    "quarters": [
     {
      "label": "1Q2026",
@@ -330,7 +336,7 @@
    "name": "ASML",
    "date": "2027-01-27",
    "ts": 1801056600,
-   "d_day": 46,
+   "d_day": 45,
    "eps_est": 15.3884,
    "rev_est": 14815250410,
    "quarters": [
@@ -362,7 +368,7 @@
    "name": "Lam Research",
    "date": "2027-01-27",
    "ts": 1801083600,
-   "d_day": 46,
+   "d_day": 45,
    "eps_est": 2.3494,
    "rev_est": 8643520980,
    "quarters": [
@@ -394,7 +400,7 @@
    "name": "Apple",
    "date": "2027-01-28",
    "ts": 1801170000,
-   "d_day": 47,
+   "d_day": 46,
    "eps_est": 2.9164,
    "rev_est": 156576228620,
    "quarters": [
@@ -426,7 +432,7 @@
    "name": "KLA",
    "date": "2027-01-28",
    "ts": 1801170000,
-   "d_day": 47,
+   "d_day": 46,
    "eps_est": 1.4492,
    "rev_est": 4720182520,
    "quarters": [
@@ -458,7 +464,7 @@
    "name": "Intel",
    "date": "2027-01-28",
    "ts": 1801170000,
-   "d_day": 47,
+   "d_day": 46,
    "eps_est": 0.2489,
    "rev_est": 15617554360,
    "quarters": [
@@ -490,7 +496,7 @@
    "name": "AMD",
    "date": "2027-02-02",
    "ts": 1801602000,
-   "d_day": 52,
+   "d_day": 51,
    "eps_est": 2.9308,
    "rev_est": 17056738549,
    "quarters": [
@@ -522,7 +528,7 @@
    "name": "Alphabet",
    "date": "2027-02-03",
    "ts": 1801688400,
-   "d_day": 53,
+   "d_day": 52,
    "eps_est": 3.2531,
    "rev_est": 142300270830,
    "quarters": [
@@ -554,7 +560,7 @@
    "name": "Amazon",
    "date": "2027-02-04",
    "ts": 1801774800,
-   "d_day": 54,
+   "d_day": 53,
    "eps_est": 2.4911,
    "rev_est": 244976337530,
    "quarters": [
@@ -586,7 +592,7 @@
    "name": "SanDisk",
    "date": "2027-02-10",
    "ts": 1802293200,
-   "d_day": 60,
+   "d_day": 59,
    "eps_est": 7.1437,
    "rev_est": 12486089980,
    "quarters": [
@@ -618,7 +624,7 @@
    "name": "Applied Materials",
    "date": "2027-02-11",
    "ts": 1802379600,
-   "d_day": 61,
+   "d_day": 60,
    "eps_est": 4.3682,
    "rev_est": 11121643790,
    "quarters": [
@@ -650,7 +656,7 @@
    "name": "NVIDIA",
    "date": "2027-02-24",
    "ts": 1803502800,
-   "d_day": 74,
+   "d_day": 73,
    "eps_est": 2.8696,
    "rev_est": 130265250480,
    "quarters": [
@@ -682,7 +688,7 @@
    "name": "Broadcom",
    "date": "2027-03-03",
    "ts": 1804107600,
-   "d_day": 81,
+   "d_day": 80,
    "eps_est": 3.8282,
    "rev_est": 38797154780,
    "quarters": [
@@ -716,9 +722,9 @@
     "ticker": "BTC-USD",
     "theme": "Crypto",
     "currency": "USD",
-    "price": 47434.88,
+    "price": 47689.17,
     "prev_day": 46930.4453,
-    "turnover": 23229501440,
+    "turnover": 15787678720,
     "prev_month": 59535.6602,
     "prev_year": 87508.8281,
     "prev_2year": 93429.2031
@@ -1040,7 +1046,7 @@
     "currency": "KRW",
     "price": 1165000.0,
     "prev_day": 1268000.0,
-    "turnover": 3524987100000.0,
+    "turnover": 3914639990000.0,
     "prev_month": 1237000.0,
     "prev_year": 651000.0,
     "prev_2year": 173900.0
@@ -1051,7 +1057,7 @@
     "currency": "KRW",
     "price": 175900.0,
     "prev_day": 186900.0,
-    "turnover": 2786382472100.0,
+    "turnover": 3096740432100.0,
     "prev_month": 191700.0,
     "prev_year": 119900.0,
     "prev_2year": 53200.0
@@ -1356,7 +1362,7 @@
    "ticker": "^GSPC",
    "price": 7066.17,
    "3Y": 14.4,
-   "5Y": 8.44,
+   "5Y": 8.87,
    "10Y": 12.08,
    "15Y": 12.43,
    "20Y": 8.33
@@ -1365,7 +1371,7 @@
    "ticker": "^NDX",
    "price": 26312.846,
    "3Y": 16.54,
-   "5Y": 10.01,
+   "5Y": 10.74,
    "10Y": 18.27,
    "15Y": 17.86,
    "20Y": 14.33
@@ -1504,7 +1510,7 @@
     },
     "4Q2026": {
      "eps_est": 0.5033,
-     "rev_est": 29096601230
+     "rev_est": 29080147860
     }
    },
    "AMD": {
@@ -1533,8 +1539,8 @@
      "rev_est": 61670130780
     },
     "4Q2026": {
-     "eps_est": 38.2881,
-     "rev_est": 61941998650
+     "eps_est": 38.3243,
+     "rev_est": 61987453200
     }
    },
    "TSM": {
@@ -1686,7 +1692,8 @@
    "2026-12-09": 4.97,
    "2026-12-10": 4.97,
    "2026-12-11": 4.97,
-   "2026-12-12": 4.97
+   "2026-12-12": 4.97,
+   "2026-12-13": 4.97
   },
   "GPU H100 SXM": {
    "2026-07-02": 2.57,
