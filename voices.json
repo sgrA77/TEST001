@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-14",
  "window": "최근 3개월(기간 밖 항목은 표시)",
  "summary": [
-  "빅테크·AI 수장은 **속도·비용 신중론**(올트먼·아모데이·나델라)과 확대 기조(재시·저커버그·리사 수)가 공존. 저커버그는 12/8 AI 모델 가격 인하를 발표.",
-  "투자업계는 강세·낙관(윌슨·핑크·그레이)과 경계(달리오·그리핀·건들락·버리)로 갈림. 버리는 12/7 하이퍼스케일러가 3년 뒤 하드웨어 지출을 줄일 것으로 전망. 거스트너는 중립, 드러켄밀러는 신중.",
-  "정책: 워시는 12/9 25bp 인상 후 \"추가 조치가 필요했다\"며 정책 독립을 강조, 점도표는 2027년 2회 추가 인상. 트럼프는 12/6 '대폭 인하'를 요구했고 베센트는 정부의 Nvidia 지분 참여에 반대(2차 보도)."
+  "빅테크·AI 수장은 **안전·속도 논쟁**이 격화(아모데이 vs 술레이만). 황은 12/10 중국 전용을 인정·사과했고, 올트먼·나델라의 신중론과 재시·저커버그·리사 수의 확대 기조가 공존.",
+  "투자업계는 강세·낙관(윌슨·핑크·그레이·거스트너)과 경계(달리오·그리핀·막스·건들락·버리)로 갈림. 거스트너는 12/11 Nvidia 저평가를 지적(2차 보도).",
+  "정책: 워시의 25bp 인상 뒤 트럼프는 \"Fed가 시장을 죽이고 있다\"고 비판, 굴스비는 물가가 나빠지면 인상 경로가 가팔라진다고 언급(2차 보도)."
  ],
  "groups": [
   {
@@ -15,12 +15,12 @@
      "who": "젠슨 황",
      "org": "Nvidia",
      "stance": "중립",
-     "quote": "\"Regretfully, I do believe that computers are being smuggled with our chips in it.\"",
-     "date": "12/3 상원 은행위 공개 청문",
-     "detail": "Nvidia가 전용을 한다고 믿는 고객에게 제한 칩을 판 적은 없다고 믿으며, 방문·조사에서 우려를 뒷받침할 증거를 찾지 못했다고 증언(자동 생성 녹취 기준). 의원들은 신뢰성을 강하게 비판.",
+     "quote": "\"Recent reporting appears to confirm that, regrettably, Nvidia chips have been diverted to China.\"",
+     "date": "12/10 하원 정보위 비공개 브리핑 모두발언(보도 인용)",
+     "detail": "개인적 처신과 기기 보안 소홀을 사과하고, 지역 클라우드에는 시스템 소유권을 Nvidia가 계속 갖는 준수 모델을 제시. 의원들의 반발은 이어짐(AP).",
      "src": [
-      63,
-      64
+      81,
+      82
      ],
      "outside": false
     },
@@ -122,10 +122,11 @@
      "who": "아모데이",
      "org": "Anthropic",
      "stance": "신중",
-     "quote": "\"Anthropic should not unilaterally pause, and the U.S. AI industry should not unilaterally pause\"",
-     "date": "12/6 X 글(2차 보도)",
-     "detail": "중국을 포함해 검증 가능한 국제 합의가 있을 때에만 일시 중단을 지지한다는 취지. 차기 모델 학습을 최소 6주 늦추고 기술 인력 100명 이상을 안전·보안에 재배치. 11/30 에세이에서는 '속도 제한' 등 연방 입법 5원칙을 제안.",
+     "quote": "\"If we don't believe that we can build the next generation of AI models ... without it running rogue and going out of control, we shouldn't build it\"",
+     "date": "12/12 공개 CBS 60 Minutes 예고 클립(2차 보도)",
+     "detail": "모델 통제 문제를 다른 수장들이 이해하지 못한다는 취지로도 발언. Microsoft AI의 술레이만은 겸손이 필요하다며 반박. 앞서 12/6에는 일방적 개발 중단에는 반대.",
      "src": [
+      83,
       72,
       54
      ],
@@ -189,6 +190,18 @@
      "outside": false
     },
     {
+     "who": "하워드 막스",
+     "org": "Oaktree",
+     "stance": "경계",
+     "quote": "\"the factors our economy and markets depend on today are relatively undiversified.\"",
+     "date": "11/11 메모(2차 보도)",
+     "detail": "AI 노출이 포트폴리오의 단층선이 될 수 있다며 2026년 AI 관련 부채 발행 약 6,000억$(Goldman 인용)를 지적. 다만 \"기술이 환상은 아니다\"라고 덧붙임. 메모 원문 미확인.",
+     "src": [
+      85
+     ],
+     "outside": false
+    },
+    {
      "who": "그레이",
      "org": "Blackstone",
      "stance": "낙관",
@@ -216,11 +229,12 @@
     {
      "who": "거스트너",
      "org": "Altimeter",
-     "stance": "중립",
-     "quote": "Nvidia 이사회는 황 복귀 포함 모든 옵션을 열어두라(공개서한, 11/15경)",
-     "date": "11/15경 공개서한(2차 보도) · 9/17 All-In",
-     "detail": "주요 AI 랩 합산 연 매출 약 1,000억$, 인프라 정당화엔 연말 1,800억$ 필요. 나스닥 상승의 약 70%가 AI 반도체. 2023~25는 서사만으로 벌었고 2026은 실제 매출·인프라 인도가 관건. 금리 인상 확률·전력 병목도 위험으로 지목. 11/15경 Gavin Baker와 함께 Nvidia 이사회에 황 복귀를 포함한 모든 옵션을 열어두라는 공개서한을 냄(BigGo 2차 보도, 원문 미확인).",
+     "stance": "낙관",
+     "quote": "Nvidia가 이익의 10배 미만에 거래된다(요약 표기)",
+     "date": "12/11 CNBC(2차 보도)",
+     "detail": "Nvidia 급락 국면에서 밸류에이션이 낮다고 지적. 직접 인용은 확인 못 함. 11/15경에는 Nvidia 이사회에 모든 옵션을 열어두라는 공개서한(2차 보도).",
      "src": [
+      84,
       4,
       41
      ],
@@ -285,10 +299,11 @@
      "who": "트럼프",
      "org": "대통령",
      "stance": "정책",
-     "quote": "\"We don't need a little rate cut\" / \"We need a giant one\"",
-     "date": "12/6 소셜미디어 글",
-     "detail": "FOMC를 앞두고 대폭 인하를 요구하며 주택시장이 Fed 때문에 '죽었다'고 주장. 12/3에는 Nvidia 조사에서 아무것도 없으면 끝내야 한다며 Huang을 옹호.",
+     "quote": "\"the Fed is absolutely killing the market\"",
+     "date": "12월 둘째 주 백악관 발언(12/13 보도)",
+     "detail": "12/9 금리 인상 이후 Fed를 비판(2차 보도). 앞서 12/6에는 대폭 인하를 요구.",
      "src": [
+      86,
       76,
       65
      ],
@@ -306,13 +321,25 @@
       52
      ],
      "outside": false
+    },
+    {
+     "who": "굴스비",
+     "org": "시카고 연은 총재",
+     "stance": "정책",
+     "quote": "\"The path gets steeper if inflation gets worse\"",
+     "date": "12/11 Marketplace 인터뷰(2차 보도)",
+     "detail": "12/9 인상을 지지. 데이터센터발 물가가 번지기 시작했고 서비스 물가는 개선되지 않는다고 평가.",
+     "src": [
+      87
+     ],
+     "outside": false
     }
    ]
   }
  ],
  "missing": [
   "애플 AI 발언",
-  "하워드 막스 등 투자자, a16z·세쿼이아·코슬라 등 VC의 최근 3개월 직접 발언"
+  "a16z·세쿼이아·코슬라 등 VC의 최근 3개월 직접 발언"
  ],
  "sources": [
   {
@@ -714,6 +741,41 @@
    "n": 80,
    "title": "Fed unanimously raises rates; Treasury yields pull back (Reuters via Yahoo, 2026-12-09)",
    "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html"
+  },
+  {
+   "n": 81,
+   "title": "Huang 사과·중국 전용 인정 성명 (Fox Business, 2026-12-10)",
+   "url": "https://www.foxbusiness.com/politics/nvidia-ceo-jensen-huang-apologizes-affair-says-chips-diverted-china-house-intel-briefing"
+  },
+  {
+   "n": 82,
+   "title": "Huang 하원 정보위 사과 (AP/Korea Times, 2026-12-11)",
+   "url": "https://www.koreatimes.co.kr/world/20261211/nvidia-ceo-jensen-huangs-apology-does-little-to-calm-roiling-anger-on-capitol-hill"
+  },
+  {
+   "n": 83,
+   "title": "Amodei 60 Minutes·Suleyman 반박 (The Next Web, 2026-12-13)",
+   "url": "https://thenextweb.com/news/suleyman-amodei-humility-huang-zuckerberg-60-minutes"
+  },
+  {
+   "n": 84,
+   "title": "Gerstner CNBC 발언 보도 (24/7 Wall St./Pluang, 2026-12-12)",
+   "url": "https://pluang.com/en/news-feed/saham-nvidia-di-bawah-10-kali-laba-usai-aksi-jual"
+  },
+  {
+   "n": 85,
+   "title": "Howard Marks 11/11 메모 보도 (Stocktwits/Yahoo)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/howard-marks-calls-ai-exposure-170335336.html"
+  },
+  {
+   "n": 86,
+   "title": "Trump 'Fed is killing the market' (NationPress, 2026-12-13)",
+   "url": "https://www.nationpress.com/international/trump-slams-fed-for-killing-the-market"
+  },
+  {
+   "n": 87,
+   "title": "Goolsbee 데이터센터 물가 발언 (Stocktwits, 2026-12-11)",
+   "url": "https://stocktwits.com/news-articles/markets/equity/fed-s-goolsbee-says-data-center-inflation-is-starting-to-spread-out-warns-rate-hike-path-could-get-steeper/cN58hCTR9yr"
   }
  ]
 }
