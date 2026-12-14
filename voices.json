@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "window": "최근 3개월(기간 밖 항목은 표시)",
  "summary": [
-  "빅테크·AI 수장은 **안전·속도 논쟁**이 격화(아모데이 vs 술레이만). 황은 12/10 중국 전용을 인정·사과했고, 올트먼·나델라의 신중론과 재시·저커버그·리사 수의 확대 기조가 공존.",
-  "투자업계는 강세·낙관(윌슨·핑크·그레이·거스트너)과 경계(달리오·그리핀·막스·건들락·버리)로 갈림. 거스트너는 12/11 Nvidia 저평가를 지적(2차 보도).",
-  "정책: 워시의 25bp 인상 뒤 트럼프는 \"Fed가 시장을 죽이고 있다\"고 비판, 굴스비는 물가가 나빠지면 인상 경로가 가팔라진다고 언급(2차 보도)."
+  "빅테크·AI 수장은 **자금·속도 논쟁**이 이어짐. 머스크는 신용이 약한 AI 데이터센터 업체의 자금난을 경고(12/10), 올트먼·나델라는 신중, 재시·저커버그·리사 수는 확대 기조.",
+  "투자업계는 강세·낙관(윌슨·핑크·그레이·거스트너)과 경계(달리오·그리핀·막스·버리)로 갈림. 건들락은 2027년이 훨씬 어려울 것이라면서도 주식 비중은 일부 늘림(2차 보도).",
+  "정책: 트럼프는 12/14 G20에서 Fed가 성장을 억누른다고 재차 비판하고 시진핑과 AI 가드레일 논의를 예고. Fed는 12/9 25bp 인상 뒤 긴축 기조."
  ],
  "groups": [
   {
@@ -92,16 +92,13 @@
      "who": "머스크",
      "org": "xAI·SpaceX",
      "stance": "경계",
-     "quote": "\"The cash shortage is also going to be nuts next year\"(11/21 X)",
-     "date": "11/21 X 글(2차 보도)",
-     "detail": "11/21 X에서 내년 AI 자금(현금) 부족이 극심할 것이라 경고(TheStreet 인용). 10/26 머스크가 200여 네오클라우드 중 다수가 망할 수 있고 부채시장이 독립 수익 없는 AI 데이터센터 운영사에 자금 공급을 사실상 중단했다고 경고, Nebius·CoreWeave·Iren 하락(2차 보도, 원문 미확인). 앞서 10/20 SpaceX 콜에서는 컴퓨팅 투자 회수 6개월 가능·수요 문제 없다고 발언, 10/21 Tesla 연간 capex 가이던스 250억→200억$. 11/15경 Gerstner·Baker의 'Nvidia 이사회는 황 복귀 포함 모든 옵션을 열어두라' 공개서한을 머스크 등이 지지(BigGo 2차 보도, 원문 미확인).",
+     "quote": "\"there is little hope for those companies who are neither investment grade nor have other major sources of income.\"",
+     "date": "12/10 X 글(TIKR/Yahoo 인용)",
+     "detail": "Meta의 채권 발행 난항 소식에 반응해 신용이 약한 AI 데이터센터 업체의 자금난을 경고(2차 보도). 앞서 11/21 \"The cash shortage is also going to be nuts next year\", 10/20 SpaceX 콜에서는 컴퓨팅 투자 6개월 회수 가능·수요 문제 없다고 발언.",
      "src": [
+      88,
       51,
-      28,
-      29,
-      26,
-      27,
-      41
+      27
      ],
      "outside": false
     },
@@ -268,12 +265,12 @@
     {
      "who": "건들락",
      "org": "DoubleLine",
-     "stance": "경계",
-     "quote": "\"YTD the NASDAQ has underperformed T-Bills.\"",
-     "date": "11/21 X 글(24/7 Wall St. 인용)",
-     "detail": "이후 다우·S&P 500도 올해 T-bill 대비 부진이라고 X에 게시. 24/7 Wall St.가 ETF(SGOV·BIL)로 확인했다.",
+     "stance": "신중",
+     "quote": "2027년 시장은 \"much more difficult year\" 전망(요약 표기)",
+     "date": "12/10 ThinkAdvisor 보도",
+     "detail": "2026년이 예상보다 까다로웠고 2027년은 훨씬 어려울 것으로 보면서도, 남겨둔 현금 일부로 권장 배분의 주식 비중은 늘림(기사 도입부만 확인, 2차 보도).",
      "src": [
-      47
+      91
      ],
      "outside": false
     }
@@ -299,13 +296,12 @@
      "who": "트럼프",
      "org": "대통령",
      "stance": "정책",
-     "quote": "\"the Fed is absolutely killing the market\"",
-     "date": "12월 둘째 주 백악관 발언(12/13 보도)",
-     "detail": "12/9 금리 인상 이후 Fed를 비판(2차 보도). 앞서 12/6에는 대폭 인하를 요구.",
+     "quote": "\"They are not doing the proper job. They stifle growth.\"",
+     "date": "12/14 G20 개막 발언(보도 인용)",
+     "detail": "Fed가 금리를 내리면 전례 없는 수치가 나올 것이라 주장. 시진핑과 AI 가드레일을 둘지 논의하고, 미국 원유를 중국에서 정제하는 거래를 기대한다고 언급.",
      "src": [
-      86,
-      76,
-      65
+      89,
+      90
      ],
      "outside": false
     },
@@ -776,6 +772,26 @@
    "n": 87,
    "title": "Goolsbee 데이터센터 물가 발언 (Stocktwits, 2026-12-11)",
    "url": "https://stocktwits.com/news-articles/markets/equity/fed-s-goolsbee-says-data-center-inflation-is-starting-to-spread-out-warns-rate-hike-path-could-get-steeper/cN58hCTR9yr"
+  },
+  {
+   "n": 88,
+   "title": "Musk 'little hope' for junk-rated AI builders (TIKR/Yahoo, 2026-12-10)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/musk-sees-little-hope-junk-163549223.html"
+  },
+  {
+   "n": 89,
+   "title": "Trump G20 AI guardrails·Fed 발언 (Stocktwits/Yahoo, 2026-12-14)",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-says-discuss-whether-ai-175937044.html"
+  },
+  {
+   "n": 90,
+   "title": "Trump G20 개막 발언 (GSM Global, 2026-12-14)",
+   "url": "https://gsmglobalnews.com/article/d20261214-trumpwatch-g20remarks1.html"
+  },
+  {
+   "n": 91,
+   "title": "Gundlach 8 predictions for 2027 and beyond (ThinkAdvisor, 2026-12-10)",
+   "url": "https://thinkadvisor.com/2026/12/10/jeffrey-gundlach-8-market-predictions-for-2027-and-beyond"
   }
  ]
 }

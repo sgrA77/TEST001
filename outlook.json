@@ -1,38 +1,30 @@
 {
  "version": 2,
- "data_as_of": "2026-12-11 미국 장 마감(주말 뉴스 12/13까지)",
+ "data_as_of": "2026-12-14 미국 장 마감(Oracle 시간외 반응 포함, 컨퍼런스콜 내용 미반영)",
  "market_view": {
   "label": "Bearish",
-  "summary": "12/11 반도체 반등과 유가 급락에도 S&P 500은 주간 3.16% 내려 고점 대비 9.6% 아래다. AI 데이터센터 자금·전력 병목과 Fed 긴축 부담이 남아 Bearish를 유지한다.",
-  "ai_line": "Broadcom +8.7%·Micron +6.6%로 반도체 지수 +4.24% 반등했지만 CoreWeave -7.2%, Dell은 Nvidia 판매방식 변경에 8%대 하락.",
+  "summary": "12/14 S&P 500은 장 초반 1% 가까이 올랐다가 1.2% 하락한 6,984.58로 마감했다. 은행주는 고금리 부담, AI 관련주는 고평가·자금 우려에 밀렸고 장 마감 뒤 Oracle 호실적만으로는 현금 소진 우려가 다 풀리지 않아 Bearish를 유지한다.",
+  "ai_line": "Oracle 클라우드 인프라 매출 +146%로 수요는 확인됐지만 분기 잉여현금흐름은 -244억$.",
   "src": [
    "s1",
-   "s2"
+   "s2",
+   "s4"
   ]
  },
  "key_changes": [
   {
-   "title": "반도체 반등에 나스닥 +1.09%·S&P +0.28%(다우 -0.31%), 주간은 S&P -3.16%",
-   "detail": "Broadcom AI 칩 전망이 신뢰를 되살려 SOX가 4.24% 올랐고 VIX는 23.25(-11%)로 내렸다. 다만 SOX는 6월 고점 대비 37% 아래다.",
+   "title": "장 초반 상승 반납: S&P -1.2%(6,984.58)·다우 -1.0%·나스닥 -1.2%, 은행·기술주 동반 하락",
+   "detail": "은행은 고금리가 경기·대출을 누를 것이란 우려와 JPMorgan CFO의 사이버보안 경고 속에 JPM이 2.9% 내렸고, Nvidia -3.1%·Microsoft -2.7%였다.",
    "importance": "HIGH",
    "src": [
     "s1",
-    "s3"
-   ]
-  },
-  {
-   "title": "중동 긴장 완화 기대에 브렌트유 약 6% 급락(4개월 저점), 에너지↓·항공↑",
-   "detail": "Chevron -5.5%·Exxon -5.3%인 반면 United Airlines는 약 11% 올랐다. 10년물은 4.9% 안팎으로 소폭 내렸다.",
-   "importance": "MEDIUM",
-   "src": [
     "s2",
-    "s1",
     "s3"
    ]
   },
   {
-   "title": "Nvidia, 지역 클라우드엔 AI 시스템을 팔지 않고 소유·공급 → Dell 8%대 하락",
-   "detail": "젠슨 황은 12/10 하원 정보위에서 칩의 중국 전용을 인정하고 사과하며 수명 전 기간 소유권을 유지하는 방식을 내놨다. 미국 대형 하이퍼스케일러는 대상이 아니다.",
+   "title": "Oracle 매출 221억$(+38%)·조정 EPS 2.04$로 예상 상회 → 시간외 약 4% 상승",
+   "detail": "다만 분기 설비투자 308억$에 잉여현금흐름 -244억$이고, 수주잔고는 6,380억$로 전 분기(6,640억$)보다 줄었다. 회사는 2030회계연도까지 투자 자금을 모두 확보했다고 밝혔다.",
    "importance": "HIGH",
    "src": [
     "s4",
@@ -41,261 +33,232 @@
    ]
   },
   {
-   "title": "트럼프 'Fed가 시장을 죽이고 있다' 비판, 굴스비는 '물가 악화 시 경로 가팔라져'",
-   "detail": "12/9 인상 이후 정치 압박이 커졌지만 시카고 연은 총재는 인상을 지지하며 데이터센터발 물가가 번지고 있다고 봤다.",
+   "title": "트럼프, G20서 Fed 재비판 '성장을 억누른다'·시진핑과 AI 가드레일 논의 예고",
+   "detail": "AI 가드레일을 공동으로 둘지, 아예 둘지부터 논의하겠다고 했고 중국에 원유를 보내 정제하는 거래도 기대한다고 말했다.",
    "importance": "MEDIUM",
    "src": [
     "s7",
     "s8"
    ]
-  },
-  {
-   "title": "아모데이 60 Minutes: '통제 못 할 모델이면 만들지 말아야' → AI 안전 논쟁 확산",
-   "detail": "아모데이가 경쟁사 수장들의 이해 부족을 시사했고, Microsoft AI의 술레이만은 Anthropic의 접근이 안전 과제를 더 어렵게 만든다고 반박했다.",
-   "importance": "MEDIUM",
-   "src": [
-    "s9"
-   ]
   }
  ],
  "issues": [
   {
-   "title": "AI 데이터센터 자금·전력 병목",
-   "detail": "Nscale(웨스트버지니아)·Rowan Digital(텍사스)이 공사를 멈췄고 ERCOT는 18개 데이터센터 사업을 계통 연결 절차에서 제외했다. 하워드 막스는 11월 메모에서 2026년 AI 관련 채권 발행이 약 6,000억$라고 짚었다.",
+   "title": "고금리 부담과 추가 인상 경계",
+   "detail": "12/9 인상 뒤에도 세인트루이스 연은 무살렘 총재는 추가 인상이 필요하다는 입장이다. 10년물은 4.86%로 소폭 내렸지만 은행주에는 경기 둔화·부실 우려가 번졌다.",
    "tag": "지속",
    "trend": "up",
    "importance": "HIGH",
    "src": [
-    "s10",
-    "s11"
+    "s2",
+    "s9"
    ]
   },
   {
-   "title": "Fed 긴축 장기화와 백악관의 압박",
-   "detail": "11월 CPI는 3.7%(근원 2.9%)이고 Fed는 2027년 추가 2회 인상을 시사했다. 12/15 PPI(헤드라인 전월비 -0.2% 예상)와 12/16 소매판매(0.0% 예상)가 다음 확인 지점이다.",
+   "title": "AI 데이터센터 자금 병목",
+   "detail": "Nscale이 Anthropic용 웨스트버지니아 공사를 멈췄고, 머스크는 투자등급도 다른 수입원도 없는 업체는 가망이 거의 없다고 했다. Oracle·CoreWeave의 부도위험 보험료는 사상 최고로 보도됐다.",
    "tag": "지속",
    "trend": "steady",
    "importance": "HIGH",
    "src": [
-    "s8",
-    "s7",
+    "s10",
+    "s11",
     "s12"
    ]
   },
   {
-   "title": "Nvidia 전용 의혹·규제 리스크",
-   "detail": "SEC·법무부·상무부 조사가 공시됐고 사과에도 의회 반발이 이어졌다. 거스트너는 주가가 이익의 10배 미만이라고 지적했다(2차 보도).",
-   "tag": "지속",
-   "trend": "up",
-   "importance": "HIGH",
-   "src": [
-    "s5",
-    "s13",
-    "s14"
-   ]
-  },
-  {
-   "title": "AI 수요는 확인, 수익성·지불능력은 의문",
-   "detail": "Broadcom 가이던스로 칩 수요는 받쳤지만, OpenAI의 연환산 매출이 약 500억$로 4분기 내부 목표를 20% 가까이 밑돈다는 WSJ 보도(12/3) 부담이 남았다.",
+   "title": "Nvidia 수출통제·규제 리스크",
+   "detail": "중국 전용 의혹에 대한 조사와 의회 압박이 이어지고 있으며, 러트닉 상무장관의 수출통제 증언이 12/17 예정돼 있다.",
    "tag": "지속",
    "trend": "steady",
    "importance": "MEDIUM",
    "src": [
-    "s15",
-    "s3"
+    "s9"
    ]
   },
   {
-   "title": "AI 안전·데이터센터 모라토리엄 논쟁",
-   "detail": "업계 수장 간 안전 공방이 공개화됐고, 데이터센터 건설 중단론을 두고 데이비드 색스와 머스크가 비판에 나섰다.",
-   "tag": "신규",
-   "trend": "up",
+   "title": "AI 투자 대비 수익성 의문",
+   "detail": "OpenAI는 자금 모집 목표를 300억$에서 최대 200억$로, 기업가치를 1.4조$에서 1.25조$로 낮췄다(12/1 FT 인용 보도). 나델라는 업무가 그만한 지능 비용의 가치가 있는지 따져야 한다고 했다.",
+   "tag": "지속",
+   "trend": "steady",
    "importance": "MEDIUM",
    "src": [
-    "s9",
-    "s10"
+    "s13",
+    "s14"
    ]
   }
  ],
  "risks": [
   {
-   "title": "Oracle 실적이 AI 신용 우려를 키울 가능성",
-   "detail": "Oracle 5년 CDS가 400bp를 넘어 사상 최고(12/7, 2차 인용)이고 수주잔고의 약 절반이 OpenAI(7월 S&P 추정)다. 옵션시장은 실적에 약 ±14% 변동을 반영한다.",
-   "watch": "12/14 장 마감 후 Oracle 실적(EPS 1.89$·매출 213억$ 예상), 자금 조달·OpenAI 언급",
+   "title": "Micron 가이던스 실망 시 반도체 재급락",
+   "detail": "AI 메모리 수요를 가늠할 다음 시험대이며, 주가는 6월 고점보다 크게 낮은 상태다.",
+   "watch": "12/17 장 마감 후 Micron 실적과 다음 분기 가이던스",
    "importance": "HIGH",
+   "src": [
+    "s9",
+    "s2"
+   ]
+  },
+  {
+   "title": "주요 중앙은행의 동시 긴축",
+   "detail": "이번 주 최소 3개 중앙은행의 금리 인상이 예상된다(Reuters 인용).",
+   "watch": "12/17 ECB·영란은행 결정과 이번 주 일본은행",
+   "importance": "MEDIUM",
    "src": [
     "s15",
     "s16"
    ]
   },
   {
-   "title": "Micron 가이던스 실망 시 반도체 재급락",
-   "detail": "컨센서스 눈높이가 높고 다음 분기 매출총이익률 전망이 핵심 시험대다.",
-   "watch": "12/17 장 마감 후 Micron(매출 약 618억$ 예상, 회사 가이던스 615억$±15억$)",
-   "importance": "HIGH",
-   "src": [
-    "s12",
-    "s17"
-   ]
-  },
-  {
-   "title": "일본 등 주요 중앙은행의 동시 긴축",
-   "detail": "일본은행은 1.25%→1.50% 인상이 예상되고 ECB·BOE 결정도 같은 주에 몰려 있다.",
-   "watch": "12/17 ECB·BOE, 12/18 일본은행",
+   "title": "물가·소비 지표가 금리와 경기 우려를 함께 키울 가능성",
+   "detail": "11월 기존주택 판매가 6.2% 줄어 2010년 7월 이후 최저인 가운데, 물가가 높게 나오면 추가 인상 부담이 커진다.",
+   "watch": "12/15 생산자물가(PPI), 12/16 소매판매",
    "importance": "MEDIUM",
    "src": [
     "s17",
-    "s18"
+    "s16"
    ]
   }
  ],
- "flow": "Bearish 유지: 12/11 반도체 반등(SOX +4.24%)과 유가 급락에도 S&P는 주간 -3.16%, AI 자금·전력 병목과 Fed 긴축 부담이 남아 Oracle·Micron 실적 확인이 필요하다.",
+ "flow": "Bearish 유지: 장 초반 반등이 무너져 S&P -1.2%(6,984.58), 고금리 우려에 은행주가, AI 고평가·자금 우려에 기술주가 밀렸고 Oracle 호실적(시간외 약 4%↑)에도 현금 소진 부담이 남았다.",
  "sources": [
   {
    "id": "s1",
-   "title": "S&P 500 rises 0.28% to 7,066.17 Friday but posts 3.16% weekly loss",
-   "publisher": "CEO Economy",
-   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11",
-   "date": "2026-12-11",
-   "tier": "집계"
+   "title": "How major US stock indexes fared Monday 12/14/2026",
+   "publisher": "AP via KRMG",
+   "url": "https://krmg.com/2026/12/14/how-major-us-stock-indexes-fared-monday-12-14-2026/",
+   "date": "2026-12-14",
+   "tier": "언론"
   },
   {
    "id": "s2",
-   "title": "How major US stock indexes fared Friday 12/11/2026",
-   "publisher": "AP via myMotherLode",
-   "url": "https://mymotherlode.com/news/national/11383945/how-major-us-stock-indexes-fared-friday-12-11-2026.html",
-   "date": "2026-12-11",
+   "title": "Wall Street wobbles as bank stocks fall and tech stocks swing",
+   "publisher": "AP via NV Daily",
+   "url": "https://www.nvdaily.com/associated_press_national/wall-street-wobbles-as-bank-stocks-fall-and-tech-stocks-swing/article_51aa37ff-0780-59e6-9795-0da07f05d899.html",
+   "date": "2026-12-14",
    "tier": "언론"
   },
   {
    "id": "s3",
-   "title": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces",
-   "publisher": "Motley Fool via Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-222517190.html",
-   "date": "2026-12-11",
+   "title": "Dow's Rebound Fails as JPMorgan, Goldman Sachs Slump",
+   "publisher": "Kiplinger",
+   "url": "https://kiplinger.com/investing/stocks/dows-rebound-fails-as-jpmorgan-goldman-sachs-slump-stock-market-today",
+   "date": "2026-12-14",
    "tier": "언론"
   },
   {
    "id": "s4",
-   "title": "Dell shares fall as Nvidia plans to keep ownership of some AI systems",
-   "publisher": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/dell-shares-fall-nvidia-ai-system-ownership/",
-   "date": "2026-12-11",
-   "tier": "집계"
+   "title": "Oracle announces Strong Q2 Results",
+   "publisher": "Oracle (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html",
+   "date": "2026-12-14",
+   "tier": "공식"
   },
   {
    "id": "s5",
-   "title": "Nvidia CEO Jensen Huang's apology does little to calm roiling anger on Capitol Hill",
-   "publisher": "AP via Korea Times",
-   "url": "https://www.koreatimes.co.kr/world/20261211/nvidia-ceo-jensen-huangs-apology-does-little-to-calm-roiling-anger-on-capitol-hill",
-   "date": "2026-12-11",
+   "title": "Oracle beats on earnings and revenue",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/article/oracle-beats-on-earnings-and-revenue-210729373.html",
+   "date": "2026-12-14",
    "tier": "언론"
   },
   {
    "id": "s6",
-   "title": "Nvidia CEO Jensen Huang apologizes, says chips diverted to China",
-   "publisher": "Fox Business",
-   "url": "https://www.foxbusiness.com/politics/nvidia-ceo-jensen-huang-apologizes-affair-says-chips-diverted-china-house-intel-briefing",
-   "date": "2026-12-10",
-   "tier": "언론"
-  },
-  {
-   "id": "s7",
-   "title": "Trump says Fed is 'killing the market' after Warsh rate hike",
-   "publisher": "NationPress",
-   "url": "https://www.nationpress.com/international/trump-slams-fed-for-killing-the-market",
-   "date": "2026-12-13",
+   "title": "Oracle revenue rises 38% to $22.1 billion as cloud infrastructure jumps 146%",
+   "publisher": "MLQ",
+   "url": "https://mlq.ai/news/oracle-revenue-rises-38-to-221-billion-as-cloud-infrastructure-jumps-146/",
+   "date": "2026-12-14",
    "tier": "집계"
   },
   {
-   "id": "s8",
-   "title": "Fed's Goolsbee says data center inflation is starting to spread out",
-   "publisher": "Stocktwits",
-   "url": "https://stocktwits.com/news-articles/markets/equity/fed-s-goolsbee-says-data-center-inflation-is-starting-to-spread-out-warns-rate-hike-path-could-get-steeper/cN58hCTR9yr",
-   "date": "2026-12-11",
+   "id": "s7",
+   "title": "Trump says he will discuss AI guardrails with Xi at G20",
+   "publisher": "Stocktwits via Yahoo",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-says-discuss-whether-ai-175937044.html",
+   "date": "2026-12-14",
    "tier": "언론"
   },
   {
+   "id": "s8",
+   "title": "In G20 Opening Remarks, Trump Blasts the Fed for Stifling Growth",
+   "publisher": "GSM Global",
+   "url": "https://gsmglobalnews.com/article/d20261214-trumpwatch-g20remarks1.html",
+   "date": "2026-12-14",
+   "tier": "집계"
+  },
+  {
    "id": "s9",
-   "title": "Microsoft's Suleyman answers Amodei's Huang jab with a call for humility",
-   "publisher": "The Next Web",
-   "url": "https://thenextweb.com/news/suleyman-amodei-humility-huang-zuckerberg-60-minutes",
-   "date": "2026-12-13",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq retreat as tech slides",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+   "date": "2026-12-14",
    "tier": "언론"
   },
   {
    "id": "s10",
-   "title": "AI stocks are getting hammered. Data center delays and power grid fears are why",
-   "publisher": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html",
-   "date": "2026-12-11",
+   "title": "Nscale's Anthropic data center stall exposes the weakest link in Nvidia's AI financing",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2026/12/12/nscale-data-center-stall-nvidia-financing-ai-boom-outlook/",
+   "date": "2026-12-12",
    "tier": "언론"
   },
   {
    "id": "s11",
-   "title": "Howard Marks calls AI exposure a 'fault line'",
-   "publisher": "Stocktwits via Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/ai/articles/howard-marks-calls-ai-exposure-170335336.html",
-   "date": "2026-11-11",
-   "tier": "언론"
-  },
-  {
-   "id": "s12",
-   "title": "The Week Ahead: Oracle, Micron Earnings and Retail Sales Test Stocks",
-   "publisher": "FXEmpire",
-   "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899",
-   "date": "2026-12-13",
-   "tier": "언론"
-  },
-  {
-   "id": "s13",
-   "title": "The Week That Was, The Week Ahead: Macro and Markets, December 13",
-   "publisher": "TipRanks",
-   "url": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-december-13",
-   "date": "2026-12-13",
-   "tier": "집계"
-  },
-  {
-   "id": "s14",
-   "title": "Nvidia fell 16.7% for the week as Altimeter CEO Brad Gerstner said it traded under 10x earnings",
-   "publisher": "24/7 Wall St. via Pluang",
-   "url": "https://pluang.com/en/news-feed/saham-nvidia-di-bawah-10-kali-laba-usai-aksi-jual",
-   "date": "2026-12-12",
-   "tier": "집계"
-  },
-  {
-   "id": "s15",
-   "title": "Every OpenAI wobble 'ultimately does hit shares of Oracle', per David Faber",
+   "title": "Musk sees 'little hope' for junk-rated AI builders",
    "publisher": "TIKR via Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/every-openai-wobble-ultimately-does-064456228.html",
+   "url": "https://finance.yahoo.com/technology/ai/articles/musk-sees-little-hope-junk-163549223.html",
    "date": "2026-12-10",
    "tier": "집계"
   },
   {
+   "id": "s12",
+   "title": "Oracle's Backlog Is Old News — Capex Is the Headline Tonight",
+   "publisher": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/previews/26/12/64128600/oracle-backlog-is-old-news",
+   "date": "2026-12-14",
+   "tier": "언론"
+  },
+  {
+   "id": "s13",
+   "title": "OpenAI reportedly reduces funding target to $20 billion",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-reduces-funding-target-110658413.html",
+   "date": "2026-12-01",
+   "tier": "언론"
+  },
+  {
+   "id": "s14",
+   "title": "Microsoft CEO Satya Nadella pushes for affordable AI",
+   "publisher": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/msft-suffers-worst-week-in-over-6-years-ceo-satya-nadella-pushes-for-affordable-ai/cN5W44gR9tm",
+   "date": "2026-12-07",
+   "tier": "언론"
+  },
+  {
+   "id": "s15",
+   "title": "S&P 500 Today, Dec 14, 2026",
+   "publisher": "Eastern Herald",
+   "url": "https://easternherald.com/market/sp-500-today-december-14-2026/",
+   "date": "2026-12-14",
+   "tier": "집계"
+  },
+  {
    "id": "s16",
-   "title": "The Week Ahead: Central banks, US retail sales, Oracle earnings",
-   "publisher": "CMC Markets",
-   "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-central-banks-us-retail-sales-oracle-earnings",
-   "date": "2026-12-04",
-   "tier": "리서치"
+   "title": "Stock Market Outlook Dec. 14, 2026: Oracle Earnings, AI Debt, Oil",
+   "publisher": "Vanderbilt Report",
+   "url": "https://vanderbiltreport.com/stock-market-outlook-oracle-earnings-ai-debt-december-14-2026/",
+   "date": "2026-12-14",
+   "tier": "집계"
   },
   {
    "id": "s17",
-   "title": "Oracle and Micron earnings to serve as litmus test",
-   "publisher": "BigGo Finance",
-   "url": "https://finance.biggo.com/news/ee41e660-8300-4db0-a046-b2de7326a919",
-   "date": "2026-12-12",
-   "tier": "집계"
-  },
-  {
-   "id": "s18",
-   "title": "The Week Ahead: Dec. 14–20, 2026",
-   "publisher": "Vanderbilt Report",
-   "url": "https://vanderbiltreport.com/week-ahead-december-14-20-2026/",
-   "date": "2026-12-13",
+   "title": "Trump calls for giant Fed rate cut (existing home sales, NAR via AP)",
+   "publisher": "NewsLantern",
+   "url": "https://newslantern.com/news/28080/2026-12-14/trump-calls-for-giant-fed-rate-cut-days-before-central-bank-expected",
+   "date": "2026-12-14",
    "tier": "집계"
   }
  ],
- "date": "2026-12-14",
- "generated_at": "2026-12-14T06:33:35+09:00"
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T06:32:44+09:00"
 }
