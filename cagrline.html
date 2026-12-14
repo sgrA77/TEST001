@@ -108,6 +108,13 @@ td.yr{font-weight:800}
   </section>
 
   <section class="panel">
+    <h2>연평균 6.0~15.0%(0.5%p 단위) 전체 가격표 <small>2000-01-03부터 연평균이 이 값이 되려면 2026~2030 각 연말에 있어야 할 가격</small></h2>
+    <div class="tabs" id="gtabs"></div>
+    <div class="scroll"><table id="grid"></table></div>
+    <div class="note" style="margin-top:6px">괄호 = 현재가 대비 그 가격까지의 등락. 노란 줄 = 2026년 말 기준 현재가와 가장 가까운 연평균 선. 가격 = 2000-01-03 종가 × (1 + 연평균)<sup>경과연수</sup>. SOX는 지수 포인트, SOXX·SMH 2000~2001년 구간은 SOX 환산값. SPY·VOO는 같은 선이라 SPY로 표시(VOO는 ×0.919). 배당 제외, 투자 조언 아님.</div>
+  </section>
+
+  <section class="panel">
     <h2>계산 방법 · 주의</h2>
     <ul class="b">
       <li><b>적정가 = 2000-01-03 종가 × (1 + 수익률)<sup>경과연수</sup></b>. 가격(분할 조정) 기준이라 배당은 빠져 있습니다. 배당을 포함한 총수익률은 SPY·VOO 약 +1.5~2%p, QQQ·반도체 약 +0.5~1%p 더 높습니다.</li>
@@ -192,6 +199,26 @@ function renderFwd(){
   document.getElementById('fwd').innerHTML=h;
 }
 
+var GSEL='SOX';
+function renderGrid(){
+  var keys=['SOX','SOXX','SMH','QQQ','SPY'], years=[2026,2027,2028,2029,2030];
+  document.getElementById('gtabs').innerHTML=keys.map(function(k){return '<button class="'+(k===GSEL?'on':'')+'" data-k="'+k+'">'+k+'</button>'}).join('');
+  [].forEach.call(document.querySelectorAll('#gtabs button'),function(b){b.onclick=function(){GSEL=b.getAttribute('data-k');renderGrid()}});
+  var x=T.filter(function(t){return t.t===GSEL})[0];
+  var rates=[];for(var r=60;r<=150;r+=5)rates.push(r/1000*10/10);
+  rates=[];for(var i=0;i<=18;i++)rates.push((60+i*5)/1000);
+  var t26=(Date.UTC(2026,11,31)-BASE_DATE)/(365.2425*864e5);
+  var bi=0;rates.forEach(function(r,i){if(Math.abs(Math.log(x.base*Math.pow(1+r,t26)/x.cur))<Math.abs(Math.log(x.base*Math.pow(1+rates[bi],t26)/x.cur)))bi=i});
+  var h='<thead><tr><th>연평균</th>'+years.map(function(y){return '<th>'+y+' 연말</th>'}).join('')+'</tr></thead><tbody>';
+  rates.forEach(function(r,i){
+    h+='<tr class="'+(i===bi?'near':'')+'"><td class="yr">'+(r*100).toFixed(1)+'%</td>'+years.map(function(y){
+      var t0=(Date.UTC(y,11,31)-BASE_DATE)/(365.2425*864e5), v=x.base*Math.pow(1+r,t0), g=v/x.cur-1;
+      return '<td class="'+(i===bi?'near':'')+'"><b>'+f$(v)+'</b><span class="g '+(g>=0?'hi':'lo')+'">('+pct(g)+')</span></td>'}).join('')+'</tr>';
+  });
+  document.getElementById('grid').innerHTML=h+'</tbody>';
+  document.getElementById('gtabs').insertAdjacentHTML('beforeend','<span class="note" style="align-self:center;margin-left:6px">현재 '+f$(x.cur)+' · 2000년 이후 연평균 '+p1(x.cagr)+'</span>');
+}
+
 function findPrices(d){
   var out={};
   var m=(d&&d.market)||{};
@@ -240,7 +267,7 @@ function render(px, asof, live){
       +'</tr>';
   });
   document.getElementById('tbl').innerHTML=h+'</tbody>';
-  renderYears(); renderSens(yrs); renderFwd();
+  renderYears(); renderSens(yrs); renderFwd(); renderGrid();
 }
 
 fetch('data.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
