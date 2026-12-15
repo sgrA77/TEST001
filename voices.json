@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "window": "최근 3개월(기간 밖 항목은 표시)",
  "summary": [
-  "빅테크·AI 수장은 **자금·속도 논쟁**이 이어짐. 머스크는 신용이 약한 AI 데이터센터 업체의 자금난을 경고(12/10), 올트먼·나델라는 신중, 재시·저커버그·리사 수는 확대 기조.",
-  "투자업계는 강세·낙관(윌슨·핑크·그레이·거스트너)과 경계(달리오·그리핀·막스·버리)로 갈림. 건들락은 2027년이 훨씬 어려울 것이라면서도 주식 비중은 일부 늘림(2차 보도).",
+  "빅테크·AI 수장은 **안전·자금 논쟁**이 이어짐. 아모데이는 황·저커버그의 위험 인식을 비판(12/13), 머스크는 AI 데이터센터 자금난을 경고, 재시·저커버그·리사 수는 확대 기조.",
+  "투자업계는 강세·낙관(윌슨·핑크·그레이·거스트너)과 경계(달리오·그리핀·막스·버리)로 갈리며, Goldman 하치우스는 통화정책을 최대 위험으로 지목(12/15).",
   "정책: 트럼프는 12/14 G20에서 Fed가 성장을 억누른다고 재차 비판하고 시진핑과 AI 가드레일 논의를 예고. Fed는 12/9 25bp 인상 뒤 긴축 기조."
  ],
  "groups": [
@@ -119,13 +119,12 @@
      "who": "아모데이",
      "org": "Anthropic",
      "stance": "신중",
-     "quote": "\"If we don't believe that we can build the next generation of AI models ... without it running rogue and going out of control, we shouldn't build it\"",
-     "date": "12/12 공개 CBS 60 Minutes 예고 클립(2차 보도)",
-     "detail": "모델 통제 문제를 다른 수장들이 이해하지 못한다는 취지로도 발언. Microsoft AI의 술레이만은 겸손이 필요하다며 반박. 앞서 12/6에는 일방적 개발 중단에는 반대.",
+     "quote": "\"I don't think they understand the nature of these systems, that there's no one specific bug\"",
+     "date": "12/13 CBS 60 Minutes(2차 보도)",
+     "detail": "젠슨 황·저커버그 등이 AI 위험의 성격을 이해하지 못한다고 보며 안전 중시 문화를 요구(Inc.·ETV Bharat 인용).",
      "src": [
-      83,
-      72,
-      54
+      92,
+      93
      ],
      "outside": false
     },
@@ -215,11 +214,23 @@
      "who": "마이클 윌슨",
      "org": "Morgan Stanley",
      "stance": "강세",
-     "quote": "\"Price action supports our view that stocks made an important low two weeks ago.\"",
-     "date": "12/7 노트(Bloomberg 보도)",
-     "detail": "12월 FOMC를 올해 마지막 정리 이벤트로 보고, 매파 반응에 따른 하락은 매수하겠다는 입장. 6월 이후 처음으로 반도체주에 강세 의견.",
+     "quote": "시장은 2027년 S&P EPS 7% 감소를 반영 중이나 전망은 14% 증가(요약 표기)",
+     "date": "12/15 (Yahoo 2차 보도)",
+     "detail": "컨센서스는 +17%. 시장이 오지 않을 수 있는 실적 급감을 대비하고 있다는 취지의 분석.",
      "src": [
-      75
+      94
+     ],
+     "outside": false
+    },
+    {
+     "who": "얀 하치우스",
+     "org": "Goldman Sachs",
+     "stance": "경계",
+     "quote": "\"Monetary policy remains the biggest risk to our equity outlook\"",
+     "date": "12/15 (Yahoo 2차 보도)",
+     "detail": "12개월 침체 확률을 15%→20%로 올리고 2027년 GDP 전망을 2.3%→2.0%로 하향.",
+     "src": [
+      94
      ],
      "outside": false
     },
@@ -792,6 +803,21 @@
    "n": 91,
    "title": "Gundlach 8 predictions for 2027 and beyond (ThinkAdvisor, 2026-12-10)",
    "url": "https://thinkadvisor.com/2026/12/10/jeffrey-gundlach-8-market-predictions-for-2027-and-beyond"
+  },
+  {
+   "n": 92,
+   "title": "Inc.: Amodei, 60 Minutes (12/14)",
+   "url": "https://www.inc.com/jason-aten/dario-amodei-just-took-a-shot-at-jensen-huang-and-mark-zuckerberg-over-ai/91451570"
+  },
+  {
+   "n": 93,
+   "title": "ETV Bharat: Amodei·Suleyman (12/15)",
+   "url": "https://www.etvbharat.com/en/technology/microsoft-ai-mustafa-suleyman-humility-anthropic-dario-amodei-meta-mark-zuckerberg-nvidia-jensen-huang-enn26121505082"
+  },
+  {
+   "n": 94,
+   "title": "Yahoo Finance 라이브: Wilson·Hatzius (12/15)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-ppi-bitcoin-135520987.html"
   }
  ]
 }
