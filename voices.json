@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "window": "최근 3개월(기간 밖 항목은 표시)",
  "summary": [
-  "빅테크·AI 수장은 **안전·자금 논쟁**이 이어짐. 아모데이는 황·저커버그의 위험 인식을 비판(12/13), 머스크는 AI 데이터센터 자금난을 경고, 재시·저커버그·리사 수는 확대 기조.",
-  "투자업계는 강세·낙관(윌슨·핑크·그레이·거스트너)과 경계(달리오·그리핀·막스·버리)로 갈리며, Goldman 하치우스는 통화정책을 최대 위험으로 지목(12/15).",
-  "정책: 트럼프는 12/14 G20에서 Fed가 성장을 억누른다고 재차 비판하고 시진핑과 AI 가드레일 논의를 예고. Fed는 12/9 25bp 인상 뒤 긴축 기조."
+  "빅테크·AI 수장은 **안전·자금 논쟁** 속 확대 기조. Apple(터너스)은 Micron과 85억$ 메모리 계약을 발표(12/16), 머스크는 AI 데이터센터 자금난을, 아모데이는 AI 위험 인식 부족을 경고.",
+  "투자업계는 강세·낙관(윌슨·핑크·그레이·거스트너)과 경계(달리오·그리핀·막스·버리)로 갈림. 버리는 약세장 장기화를 경고하면서도 Nvidia 풋을 콜로 전환(12/16).",
+  "정책: 트럼프는 증시 급락을 선거 탓으로 돌리며 저금리를 요구하고 대중국 칩 수출 확대 의향을 보인 것으로 전해짐. Fed는 12/9 25bp 인상 뒤 긴축 기조."
  ],
  "groups": [
   {
@@ -40,14 +40,14 @@
     {
      "who": "쿡·터너스",
      "org": "Apple",
-     "stance": "미확인",
-     "quote": "CEO 교체(9/1). AI 발언은 못 찾음",
-     "date": "7/30",
-     "detail": "쿡의 마지막 실적콜, 9/1 터너스 CEO 취임(쿡은 executive chairman). 터너스는 재무 규율 유지를 언급. **AI 관련 직접 발언은 이번에 못 찾음.**",
+     "stance": "확대",
+     "quote": "\"Apple is committed to building an end-to-end silicon supply chain in America\"",
+     "date": "12/16 Apple 보도자료(터너스 CEO)",
+     "detail": "Micron과 약 85억$ 메모리 구매 계약. 소비자 제품용 메모리는 여전히 공급이 빠듯하다고 언급. AI 관련 직접 발언은 아님.",
      "src": [
-      20
+      95
      ],
-     "outside": true
+     "outside": false
     },
     {
      "who": "피차이",
@@ -252,12 +252,12 @@
      "who": "버리",
      "org": "Scion",
      "stance": "경계",
-     "quote": "\"I am giving the hyperscalers 3 years of crazy before they realize what they have done and start ramping down the hardware spend.\"",
-     "date": "12/7 Substack 노트",
-     "detail": "데이터센터 지출이 끝없이 이어지면 하이퍼스케일러의 내재가치가 터무니없이 낮아진다는 주장. 앞서 11/30에는 \"So, I am loaded for bear.\"(2차 보도).",
+     "quote": "\"this could be an extended bear market\"",
+     "date": "12/16 Substack(2차 보도)",
+     "detail": "장기 펀더멘털 악화로 약세장이 길어질 수 있다면서도, Nvidia 풋을 모두 정리하고 장기 콜옵션을 매수. 소비재 종목도 소폭 편입.",
      "src": [
-      78,
-      68
+      96,
+      97
      ],
      "outside": false
     },
@@ -307,12 +307,12 @@
      "who": "트럼프",
      "org": "대통령",
      "stance": "정책",
-     "quote": "\"They are not doing the proper job. They stifle growth.\"",
-     "date": "12/14 G20 개막 발언(보도 인용)",
-     "detail": "Fed가 금리를 내리면 전례 없는 수치가 나올 것이라 주장. 시진핑과 AI 가드레일을 둘지 논의하고, 미국 원유를 중국에서 정제하는 거래를 기대한다고 언급.",
+     "quote": "\"That's because of the election\"",
+     "date": "G20 질의응답(12/16 보도)",
+     "detail": "12/15 증시 급락을 선거 결과 탓으로 돌리고 미국 금리가 세계 최저여야 한다고 주장. 중국 외교부 발표로는 12/15 만찬에서 시진핑에게 칩 수출 확대 의향을 밝힘.",
      "src": [
-      89,
-      90
+      98,
+      99
      ],
      "outside": false
     },
@@ -818,6 +818,31 @@
    "n": 94,
    "title": "Yahoo Finance 라이브: Wilson·Hatzius (12/15)",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-ppi-bitcoin-135520987.html"
+  },
+  {
+   "n": 95,
+   "title": "Apple Newsroom: Micron and Apple expand partnership (12/16)",
+   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+  },
+  {
+   "n": 96,
+   "title": "24/7 Wall St.: Burry swaps NVIDIA puts for calls (12/16)",
+   "url": "https://247wallst.com/investing/2026/12/16/michael-burry-swapped-his-last-nvidia-puts-for-long-dated-calls-today-nvda-stock-is-up-4-even-as-burry-warns-of-an-extended-bear-market"
+  },
+  {
+   "n": 97,
+   "title": "Invezz: Burry exits Nvidia puts, buys long-dated calls",
+   "url": "https://invezz.com/sg/news/2026/12/16/michael-burry-exits-nvidia-puts-buys-long-dated-calls-and-consumer-stocks"
+  },
+  {
+   "n": 98,
+   "title": "Yahoo(NJ.com): Stock market wipes out 2026 gains. Trump says this is to blame",
+   "url": "https://www.yahoo.com/news/politics/articles/stock-market-wipes-2026-gains-152112042.html"
+  },
+  {
+   "n": 99,
+   "title": "Forbes: Trump told Xi he was willing to export more chips",
+   "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijing-says/"
   }
  ]
 }
