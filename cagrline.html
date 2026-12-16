@@ -56,6 +56,8 @@ ul.b b{color:var(--text)}
 .rg .e{position:absolute;top:1px;width:3px;height:10px;background:var(--text);transform:translateX(-50%)}
 td.yr{font-weight:800}
 .dt{font-size:10.5px;color:var(--dim);margin-left:4px}
+.rgm{display:block;font-size:10px;font-weight:700;color:var(--sub)}
+.rgm.hi{color:var(--up-t)}.rgm.lo{color:var(--down-t)}
 @media(max-width:560px){
   .wrap{padding:10px 10px 40px}
   .topbar{padding:7px 12px}
@@ -88,11 +90,11 @@ td.yr{font-weight:800}
   </section>
 
   <section class="panel">
-    <h2>연도별 최대 상승·하락이 연평균을 얼마나 움직였나 <small>해당 연도 고점·저점 날에 팔았다면 2000-01-03부터의 연평균</small></h2>
+    <h2>연도별 최대 상승·하락이 연평균을 얼마나 움직였나 <small>그 해 등락률·장세 + 고점·저점 날에 팔았다면 2000-01-03부터의 연평균</small></h2>
     <div class="tabs" id="ytabs"></div>
     <div id="ysum" style="margin-bottom:8px"></div>
     <div class="scroll"><table id="ytbl"></table></div>
-    <div class="note" style="margin-top:6px">막대 = 그 해 저점~고점 연평균 범위(파랑→빨강), 검은 눈금 = 연말, 회색 세로선 = 0%, 노란 점선 = 현재 연평균. 2000년은 1년이 안 돼 연율화가 무의미해 누적 수익률(%)로 표시. 2026년은 12/10까지. SOXX는 2001-07 전, SMH는 2000-06 전 구간이 SOX 환산값이라 그 해는 SOX와 거의 같습니다. VOO는 SPY와 같음.</div>
+    <div class="note" style="margin-top:6px">장세 = 연간 등락(전년 말→연말) +10% 이상 상승장, −10% 이하 하락장, 그 사이 횡보장. 연중 최대↑·↓ = 전년 말 종가 대비 그 해 종가 최고·최저까지의 등락(날짜 = 그날). 막대 = 그 해 저점~고점 연평균 범위(파랑→빨강), 검은 눈금 = 연말, 회색 세로선 = 0%, 노란 점선 = 현재 연평균. 2000년은 1년이 안 돼 연율화가 무의미해 누적 수익률(%)로 표시. 2026년은 12/10까지. SOXX는 2001-07 전, SMH는 2000-06 전 구간이 SOX 환산값이라 그 해는 SOX와 거의 같습니다. VOO는 SPY와 같음.</div>
   </section>
 
   <section class="panel">
@@ -171,22 +173,27 @@ function renderYears(){
   document.getElementById('ysum').innerHTML='<ul class="b">'
     +'<li>2001년 이후 가장 높았던 순간: <b>'+bigUp[0]+'-'+bigUp[1]+' '+p1(bigUp[2])+'/년</b>, 가장 낮았던 순간: <b>'+bigDn[0]+'-'+bigDn[3]+' '+p1(bigDn[4])+'/년</b>. 현재 <b>'+p1(cur)+'/년</b>.</li>'
     +'<li>한 해 안에서 고점과 저점 연평균 차이(폭)는 2001~05년 평균 <b>'+(avgE*100).toFixed(1)+'%p</b> → 2016년 이후 평균 <b>'+(avgW*100).toFixed(1)+'%p</b>로 줄었습니다.</li></ul>';
-  var h='<thead><tr><th>연도</th><th>연중 고점 시 연평균</th><th>연중 저점 시 연평균</th><th>폭</th><th>연말</th><th style="text-align:left">범위</th></tr></thead><tbody>';
+  var YL={}; yearList(key).forEach(function(o){YL[o.y]=o});
+  var cnt={'상승장':0,'횡보장':0,'하락장':0}; yearList(key).forEach(function(o){if(o.y>=2001&&o.y<=2025)cnt[regime(o.ret)[0]]++});
+  document.getElementById('ysum').insertAdjacentHTML('beforeend','<ul class="b" style="margin-top:2px"><li>2001~2025년 장세: <b class="hi">상승장 '+cnt['상승장']+'년</b> · <b>횡보장 '+cnt['횡보장']+'년</b> · <b class="lo">하락장 '+cnt['하락장']+'년</b> (연간 ±10% 기준)</li></ul>');
+  var h='<thead><tr><th>연도</th><th>연간 등락</th><th>연중 최대↑</th><th>연중 최대↓</th><th>연중 고점 시 연평균</th><th>연중 저점 시 연평균</th><th>폭</th><th>연말</th><th style="text-align:left">범위</th></tr></thead><tbody>';
   rows.slice().reverse().forEach(function(r){
     var y0=r[0]===2000, f=function(v){return y0?'누적 '+pct(v):p1(v)};
+    var o=YL[r[0]], rg=regime(o.ret);
+    var mv='<td class="'+(o.ret>=0?'hi':'lo')+'"><b>'+p1(o.ret)+'</b></td><td class="'+(o.up>=0?'hi':'lo')+'">'+p1(o.up)+'<span class="dt">'+r[1]+'</span></td><td class="'+(o.dn>=0?'hi':'lo')+'">'+p1(o.dn)+'<span class="dt">'+r[3]+'</span></td>';
     var bar=y0?'<span class="note">—</span>':'<div class="rg"><span class="z" style="left:'+ps(0)+'%"></span><span class="c" style="left:'+ps(cur)+'%"></span><span class="s" style="left:'+ps(r[4])+'%;width:'+Math.max(1,ps(r[2])-ps(r[4]))+'%"></span><span class="e" style="left:'+ps(r[5])+'%"></span></div>';
-    h+='<tr><td class="yr">'+r[0]+'</td><td class="'+(r[2]>=0?'hi':'lo')+'"><b>'+f(r[2])+'</b><span class="dt">'+r[1]+'</span></td><td class="'+(r[4]>=0?'hi':'lo')+'"><b>'+f(r[4])+'</b><span class="dt">'+r[3]+'</span></td><td>'+(y0?'—':((r[2]-r[4])*100).toFixed(1)+'%p')+'</td><td class="'+(r[5]>=0?'hi':'lo')+'">'+f(r[5])+'</td><td style="text-align:left">'+bar+'</td></tr>';
+    h+='<tr><td class="yr">'+r[0]+'<span class="rgm '+rg[1]+'">'+rg[0]+'</span></td>'+mv+'<td class="'+(r[2]>=0?'hi':'lo')+'"><b>'+f(r[2])+'</b><span class="dt">'+r[1]+'</span></td><td class="'+(r[4]>=0?'hi':'lo')+'"><b>'+f(r[4])+'</b><span class="dt">'+r[3]+'</span></td><td>'+(y0?'—':((r[2]-r[4])*100).toFixed(1)+'%p')+'</td><td class="'+(r[5]>=0?'hi':'lo')+'">'+f(r[5])+'</td><td style="text-align:left">'+bar+'</td></tr>';
   });
   document.getElementById('ytbl').innerHTML=h+'</tbody>';
   renderPrices();
 }
 /* 연도별 최고가·최저가: YR의 연평균 값을 가격으로 되돌림 (가격 = base × (1+연평균)^경과연수, 2000년은 base × (1+누적)) */
-function renderPrices(){
-  var key=YSEL==='SPY·VOO'?'SPY':YSEL, rows=YR[key], x=T.filter(function(t){return t.t===key})[0];
-  var base=x.base, idx=!!x.idx;
+/* 장세 구분: 연간 등락 +10% 이상 = 상승장, −10% 이하 = 하락장, 그 사이 = 횡보장 */
+function regime(r){return r>=0.10?['상승장','hi']:r<=-0.10?['하락장','lo']:['횡보장','']}
+function yearList(key){
+  var rows=YR[key], x=T.filter(function(t){return t.t===key})[0], base=x.base;
   function yrsAt(y,md){var p=md.split('-');return (Date.UTC(y,+p[0]-1,+p[1])-BASE_DATE)/(365.2425*864e5)}
   function px(y,md,v){return y===2000?base*(1+v):base*Math.pow(1+v,yrsAt(y,md))}
-  function fp(v){return idx?Math.round(v).toLocaleString('en-US'):f$(v)}
   var prev=base, list=[];
   rows.forEach(function(r){
     var y=r[0], endMd=y===2026?'12-10':'12-31';
@@ -194,6 +201,13 @@ function renderPrices(){
     list.push({y:y,hd:r[1],ld:r[3],hi:hiP,lo:loP,end:endP,ret:endP/prev-1,up:hiP/prev-1,dn:loP/prev-1});
     prev=endP;
   });
+  return list;
+}
+function renderPrices(){
+  var key=YSEL==='SPY·VOO'?'SPY':YSEL, x=T.filter(function(t){return t.t===key})[0];
+  var idx=!!x.idx;
+  function fp(v){return idx?Math.round(v).toLocaleString('en-US'):f$(v)}
+  var list=yearList(key);
   var full=list.filter(function(o){return o.y>=2001&&o.y<=2025});
   var best=full.reduce(function(a,o){return o.ret>a.ret?o:a}), worst=full.reduce(function(a,o){return o.ret<a.ret?o:a});
   var allHi=list.reduce(function(a,o){return o.hi>a.hi?o:a}), allLo=list.reduce(function(a,o){return o.lo<a.lo?o:a});
