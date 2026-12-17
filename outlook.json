@@ -1,74 +1,57 @@
 {
  "version": 2,
- "data_as_of": "2026-12-16 미국 장 마감(지수는 로이터 잠정치)",
+ "data_as_of": "2026-12-17 미국 장중(오후 1~2시 ET) 기준, 최종 종가 미확인 / Micron 실적은 장 마감 후 발표",
  "market_view": {
   "label": "Bearish",
-  "summary": "12/16 S&P 500은 1.11% 오른 6,970.32, 나스닥은 1.44% 오른 23,439.13으로 반도체가 반등을 이끌었다. 다만 1월 추가 인상 전망, OpenAI 신용 확대 난항, 유가 급등이 남아 하루 반등만으로는 Bearish를 바꾸지 않는다.",
-  "ai_line": "반도체지수(SOX) 약 +7% 반등, 자금 조달 부담은 그대로.",
+  "summary": "12/17 장중 S&P 500 +2.6~2.9%, 나스닥 +3.4~3.8%로 Nvidia(약 +11%)가 반도체 급등을 이끌었다. 그러나 10년물 4.97%, 연준 추가 인상 전망, 유가 재상승이 남아 하루 급반등만으로 Bearish를 바꾸지 않는다(종가는 미확인).",
+  "ai_line": "SOX 장중 약 +6.8%, Micron은 분기 매출 636억$·2분기 가이던스 680억$로 수요를 재확인.",
   "src": [
    "s1",
-   "s4",
-   "s5"
+   "s2",
+   "s3",
+   "s4"
   ]
  },
  "key_changes": [
   {
-   "title": "반도체 급반등(SOX 약 +7%): 나스닥 +1.44%·S&P +1.11%·다우 +0.40%",
-   "detail": "기술 업종이 약 2.5% 올랐고 Nvidia도 상승 마감했다. S&P와 나스닥은 연초 대비 겨우 플러스다.",
+   "title": "Nvidia 약 +11% 주도 반도체 급등: 나스닥 +3.4~3.8%·S&P +2.6~2.9%(장중)",
+   "detail": "SOX는 장중 약 +6.8%. 트럼프가 시진핑에게 칩 수출 확대 의향을 밝혔다는 중국 발표와 베센트의 'H200 상한 상향 가능' 발언이 겹쳤다. 두 출처 모두 종가 전 기사다.",
    "importance": "HIGH",
    "src": [
-    "s1"
+    "s1",
+    "s2",
+    "s3"
    ]
   },
   {
-   "title": "Apple, Micron과 약 85억$ 메모리 구매 계약",
-   "detail": "5G 모뎀용 메모리를 버지니아에서 2028년부터 생산한다. Micron 주가가 급등해 반도체 반등을 도왔다.",
-   "importance": "HIGH",
-   "src": [
-    "s3",
-    "s1"
-   ]
-  },
-  {
-   "title": "1월 인상 확률 82.7%로 상승(1주 전 74.1%)",
-   "detail": "Goldman은 이번 사이클 마지막 인상 예상 시점을 3월에서 1월로 앞당겼다.",
-   "importance": "HIGH",
-   "src": [
-    "s1"
-   ]
-  },
-  {
-   "title": "호르무즈·이라크 유조선 피격: 브렌트 +3.6%(86.18$)",
-   "detail": "WTI는 78.34$(+3.0%)로 마감했고 미국 원유 재고 감소도 겹쳤다.",
+   "title": "Micron 분기 매출 636.1억$·2분기 가이던스 680억$±15억$(장 마감 후)",
+   "detail": "매출·EPS 모두 가이던스 상단을 넘었고 GAAP 총마진 86.7%, 2분기 마진 약 87% 전망. 발표 후 주가 반응은 확인하지 못했다.",
    "importance": "HIGH",
    "src": [
     "s4"
    ]
   },
   {
-   "title": "OpenAI 신용한도 확대, 일부 대형은행이 난색",
-   "detail": "52억$ 회전대출 확대에 일부 은행이 저항한다고 Reuters가 소식통을 인용해 전했다.",
+   "title": "10년물 4.97%(+7bp)로 상승, 30년물 5.36%",
+   "detail": "11월 수입물가 +0.8%(예상 -0.4%)가 금리 부담을 키웠고 시장은 1분기까지 약 40bp 인상을 반영한다는 평가가 나왔다.",
    "importance": "HIGH",
    "src": [
-    "s5"
+    "s2"
+   ]
+  },
+  {
+   "title": "유가 재상승: WTI 약 81$·브렌트 약 88$",
+   "detail": "이란이 호르무즈 인근에서 유조선을 추가 공격했다. 전일 마감은 브렌트 86.18$.",
+   "importance": "MEDIUM",
+   "src": [
+    "s2"
    ]
   }
  ],
  "issues": [
   {
-   "title": "AI 투자 자금 조달과 신용 부담",
-   "detail": "OpenAI는 올해 450억$ 현금 소진이 예상되고 Oracle 5년 CDS는 1년 새 162% 올랐다. Oracle은 잉여현금흐름 -244억$에도 FY2030까지 구축 자금이 확보됐다고 설명했다.",
-   "tag": "지속",
-   "trend": "up",
-   "importance": "HIGH",
-   "src": [
-    "s5",
-    "s6"
-   ]
-  },
-  {
-   "title": "고금리와 1월 추가 인상 경계",
-   "detail": "11월 소매판매는 전월과 같아 예상에 부합했고 인상 전망은 꺾이지 않았다. 달러지수는 106.4로 2025년 3월 이후 최고다.",
+   "title": "대중국 AI 칩 수출 완화 기대",
+   "detail": "Lutnick 상원 청문회에서 H200 12.7만 개 승인이 거론됐지만 랠리는 이어졌다. 규제 완화 범위는 확정되지 않았다.",
    "tag": "지속",
    "trend": "up",
    "importance": "HIGH",
@@ -78,140 +61,112 @@
    ]
   },
   {
-   "title": "대중국 AI 칩 수출 정책",
-   "detail": "중국 외교부는 트럼프가 시진핑에게 칩 수출을 더 할 의향이 있다고 말했다고 발표했다. 첨단 칩 규제 완화 여부는 밝히지 않았다.",
+   "title": "고금리와 추가 인상 경계",
+   "detail": "윌리엄스 NY연은 총재는 내년 추가 긴축이 적절할 가능성이 높다고 했다. ECB는 25bp 인상, BOE는 2월 인상 가능성을 시사했다.",
+   "tag": "지속",
+   "trend": "up",
+   "importance": "HIGH",
+   "src": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "title": "AI 메모리 수요 확인과 고점 논란",
+   "detail": "Micron 실적이 수요를 재확인했으나 실적 대비 주가 반응이 다음 시험대다(반응 미확인).",
    "tag": "지속",
    "trend": "steady",
    "importance": "HIGH",
    "src": [
-    "s8"
+    "s4"
    ]
   },
   {
    "title": "중동 해상 공격과 유가",
-   "detail": "이란 혁명수비대는 호르무즈에서 유조선 4척이 불탔다고 주장했으나 확인되지 않았고, 이라크 바스라 인근에서도 피격이 이어졌다.",
-   "tag": "신규",
+   "detail": "Iran의 추가 유조선 공격으로 유가가 다시 올랐다.",
+   "tag": "지속",
    "trend": "up",
    "importance": "MEDIUM",
    "src": [
-    "s4"
+    "s2"
    ]
   }
  ],
  "risks": [
   {
-   "title": "Micron 가이던스 실망 시 반도체 재급락",
-   "detail": "분기 매출 기대치가 약 620억$로 높아 반등이 시험대에 선다.",
-   "watch": "12/17(현지) 장 마감 후 Micron 실적",
+   "title": "장기금리 5% 접근과 긴축 장기화",
+   "detail": "10년물 4.97%, 30년물 5.36%로 밸류에이션 부담이 커진다.",
+   "watch": "BOJ 금요일 결정, 1월 FOMC, 국채 입찰",
    "importance": "HIGH",
    "src": [
-    "s7"
+    "s2"
    ]
   },
   {
-   "title": "빅테크 AI CAPEX 삭감",
-   "detail": "BofA 펀드매니저 설문에서 56%가 6개월 내 클라우드 대기업의 투자 축소를 예상했다(10월 약 30%).",
-   "watch": "하이퍼스케일러 2027년 CAPEX 가이던스",
+   "title": "Micron 호실적에도 반도체 차익실현",
+   "detail": "하루 SOX 약 +7% 급등 직후라 재료 소멸 시 되돌림 위험이 있다.",
+   "watch": "12/18 Micron 장전 반응, SOX 종가",
    "importance": "HIGH",
    "src": [
-    "s7"
+    "s3",
+    "s4"
    ]
   },
   {
-   "title": "긴축이 경기 둔화로 번질 가능성",
-   "detail": "12월 NAHB 주택시장지수는 24로 2011년 12월 이후 최저이고 사업활동 확장 속도도 느려졌다.",
-   "watch": "주택·고용 지표와 1월 FOMC",
+   "title": "중국 칩 수출 정책 번복",
+   "detail": "의회 반발과 청문회 압박으로 완화가 지연될 수 있다.",
+   "watch": "상무부 허가 발표, 의회 동향",
    "importance": "MEDIUM",
    "src": [
-    "s2",
-    "s1"
+    "s1",
+    "s2"
    ]
   },
   {
-   "title": "AI 개발 법적 제동",
-   "detail": "4개 주 법무장관이 OpenAI·Anthropic·Google·Meta 등의 고위험 AI 개발·출시 중단을 법원에 청구했다.",
-   "watch": "로드아일랜드 법원의 가처분 판단 여부",
+   "title": "유가 급등의 물가 재자극",
+   "detail": "수입물가가 예상을 크게 웃돈 상태에서 유가가 다시 오른다.",
+   "watch": "호르무즈 상황, 브렌트 90$ 여부",
    "importance": "MEDIUM",
    "src": [
-    "s9"
+    "s2"
    ]
   }
  ],
- "flow": "Bearish 유지: Apple·Micron 계약 등으로 반도체가 급반등(나스닥 +1.44%)했지만 1월 인상 확률 82.7%, OpenAI 신용 난항, 유가 급등이 남았고 Micron 실적이 다음 시험대다.",
+ "flow": "Bearish 유지: Nvidia·반도체 급등(나스닥 장중 +3.4~3.8%)과 Micron 호실적에도 10년물 4.97%·추가 인상 전망·유가 재상승이 남았다(종가 미확인).",
  "sources": [
   {
    "id": "s1",
-   "title": "US stocks rally, powered by tech shares",
-   "publisher": "Reuters (Investing.com)",
-   "url": "https://ca.investing.com/news/economy-news/sp-500-nasdaq-climb-as-rebound-in-chips-leads-tech-higher-5017103",
-   "date": "2026-12-16",
-   "tier": "언론"
+   "title": "Dow adds about 900 points, Nasdaq gains 3.8% as Nvidia rises 11%",
+   "publisher": "Unbiased Headlines",
+   "url": "https://unbiasedheadlines.com/article/dow-adds-about-900-points-nasdaq-gains-38-as-nvidia-rises-11-for-a-second",
+   "date": "2026-12-17",
+   "tier": "집계"
   },
   {
    "id": "s2",
-   "title": "US Stocks Mixed as Investors Weigh AI Sell-Off and Flat Retail Sales",
-   "publisher": "SSBCrack News",
-   "url": "https://news.ssbcrack.com/us-stocks-mixed-as-investors-weigh-ai-sell-off-and-flat-retail-sales/",
-   "date": "2026-12-16",
-   "tier": "집계"
+   "title": "Wall Street Tech Rally Surges as Nvidia Leads Chip Stocks",
+   "publisher": "Eurasia Business News",
+   "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/",
+   "date": "2026-12-17",
+   "tier": "언론"
   },
   {
    "id": "s3",
-   "title": "Micron and Apple expand partnership with American-made memory",
-   "publisher": "Apple",
-   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-   "date": "2026-12-16",
-   "tier": "공식"
+   "title": "Nasdaq jumps 3.45%: Nvidia surges 11% in massive Wall Street technology rally",
+   "publisher": "Business Upturn",
+   "url": "https://businessupturn.com/usa/money/us-markets/nasdaq-jumps-3-45-nvidia-surges-11-in-massive-wall-street-technology-rally/",
+   "date": "2026-12-17",
+   "tier": "언론"
   },
   {
    "id": "s4",
-   "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
-   "publisher": "Reuters (AOL)",
-   "url": "https://www.aol.com/articles/oil-prices-edge-higher-us-015956000.html",
-   "date": "2026-12-16",
-   "tier": "언론"
-  },
-  {
-   "id": "s5",
-   "title": "OpenAI Faces Bank Resistance Over Expanded Credit Line Ahead of IPO",
-   "publisher": "ROIC (Reuters 인용)",
-   "url": "https://www.roic.ai/news/openais-expanded-credit-line-hits-bank-resistance-over-ai-exposure-concerns-12-16-2026",
-   "date": "2026-12-16",
-   "tier": "집계"
-  },
-  {
-   "id": "s6",
-   "title": "Oracle says AI data center build-out is fully funded through fiscal 2030",
-   "publisher": "The AI Insider",
-   "url": "https://theaiinsider.tech/2026/12/16/oracle-says-ai-data-center-build-out-is-fully-funded-through-fiscal-2030-despite-24-4b-cash-burn",
-   "date": "2026-12-16",
-   "tier": "집계"
-  },
-  {
-   "id": "s7",
-   "title": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout",
-   "publisher": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html",
-   "date": "2026-12-16",
-   "tier": "언론"
-  },
-  {
-   "id": "s8",
-   "title": "Trump told Xi he was willing to export more chips to China, Beijing says",
-   "publisher": "Forbes",
-   "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijing-says/",
-   "date": "2026-12-16",
-   "tier": "언론"
-  },
-  {
-   "id": "s9",
-   "title": "Four states sue AI giants, demand independent safety oversight",
-   "publisher": "Insurance Journal (Reuters)",
-   "url": "https://www.insurancejournal.com/news/national/2026/12/16/896100.htm",
-   "date": "2026-12-16",
-   "tier": "언론"
+   "title": "Micron Posts Record $63.61 Billion in Fiscal Q1 2027 Revenue (press release)",
+   "publisher": "StockTitan(GlobeNewswire)",
+   "url": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
+   "date": "2026-12-17",
+   "tier": "공식"
   }
  ],
- "date": "2026-12-17",
- "generated_at": "2026-12-17T06:33:08+09:00"
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T06:26:26+09:00"
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "window": "최근 3개월(기간 밖 항목은 표시)",
  "summary": [
   "빅테크·AI 수장은 **안전·자금 논쟁** 속 확대 기조. Apple(터너스)은 Micron과 85억$ 메모리 계약을 발표(12/16), 머스크는 AI 데이터센터 자금난을, 아모데이는 AI 위험 인식 부족을 경고.",
@@ -320,12 +320,12 @@
      "who": "베센트",
      "org": "미 재무장관",
      "stance": "정책",
-     "quote": "Nvidia에는 정부 지원이 필요 없다는 취지(반대)",
-     "date": "12/1 보도(2차)",
-     "detail": "정부의 Nvidia 지분 참여론에 반대(Townhall 보도, 직접 인용 아님). 앞서 11/22 CBS에서는 \"we do need answers\"라며 Fed 과잉 긴축도 경계.",
+     "quote": "\"H200 is the most advanced AI chip the U.S. sells to China\" (상한은 \"could rise later\")",
+     "date": "12/17 발언(Unbiased Headlines 2차 보도)",
+     "detail": "Nvidia H200이 현재 대중국 최고 사양이며 상한이 나중에 오를 수 있다는 취지(2차 보도, 직접 인용 아님). 앞서 12/1 Nvidia 정부 지분 참여론에 반대.",
      "src": [
-      60,
-      52
+      100,
+      60
      ],
      "outside": false
     },
@@ -843,6 +843,11 @@
    "n": 99,
    "title": "Forbes: Trump told Xi he was willing to export more chips",
    "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijing-says/"
+  },
+  {
+   "n": 100,
+   "title": "Unbiased Headlines: Dow adds ~900 points, Nasdaq +3.8% as Nvidia rises 11% (12/17 intraday)",
+   "url": "https://unbiasedheadlines.com/article/dow-adds-about-900-points-nasdaq-gains-38-as-nvidia-rises-11-for-a-second"
   }
  ]
 }
