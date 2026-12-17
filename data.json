@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-17 09:29 KST",
+ "updated_at": "2026-12-17 15:26 KST",
  "warnings": [
-  "MACRO HY Spread ← fred:BAMLH0A0HYM2 실패: FRED 실패 → BAMLH0A0HYM2: HTTPError 401 Client Error: Unauthorized for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLH0A0H | BAMLH0A0HYM2: 연결 실패 ReadTimeout | BAMLH0A0H",
+  "MACRO HY Spread ← fred:BAMLH0A0HYM2 실패: FRED 실패 → BAMLH0A0HYM2: HTTPError 403 Client Error: Forbidden for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLH0A0HYM2 | BAMLH0A0HYM2: 연결 실패 ReadTimeout | BAMLH0A0H",
   "MACRO HY Spread 전체 실패 → 캐시/static 사용",
-  "MACRO BBB Spread ← fred:BAMLC0A4CBBB 실패: FRED 실패 → BAMLC0A4CBBB: HTTPError 401 Client Error: Unauthorized for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLC0A4C | BAMLC0A4CBBB: 연결 실패 ReadTimeout | BAMLC0A4",
+  "MACRO BBB Spread ← fred:BAMLC0A4CBBB 실패: FRED 실패 → BAMLC0A4CBBB: HTTPError 403 Client Error: Forbidden for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLC0A4CBBB | BAMLC0A4CBBB: 연결 실패 ReadTimeout | BAMLC0A4",
   "MACRO BBB Spread 전체 실패 → 캐시/static 사용",
   "IPO 캘린더 3건 중 AI 관련 0건 (정상일 수 있음. 키워드는 IPO_AI_KEYWORDS)"
  ],
@@ -20,7 +20,7 @@
     "suffix": "T"
    },
    "USD/KRW": {
-    "value": 1351.18,
+    "value": 1345.38,
     "prev_month": 1331.47,
     "prev_year": 1437.91,
     "prev_2year": 1467.39,
@@ -28,7 +28,7 @@
     "kind": "pct"
    },
    "USD/JPY": {
-    "value": 162.134,
+    "value": 162.093,
     "prev_month": 159.561,
     "prev_year": 156.413,
     "prev_2year": 156.995,
@@ -274,7 +274,7 @@
    "ts": 1801083600,
    "d_day": 41,
    "eps_est": 8.7188,
-   "rev_est": 75177889320,
+   "rev_est": 75172740390,
    "quarters": [
     {
      "label": "1Q2026",
@@ -722,9 +722,9 @@
     "ticker": "BTC-USD",
     "theme": "Crypto",
     "currency": "USD",
-    "price": 44129.62,
+    "price": 45002.12,
     "prev_day": 44234.3945,
-    "turnover": 30455433216,
+    "turnover": 31633102848,
     "prev_month": 59535.6602,
     "prev_year": 87508.8281,
     "prev_2year": 93429.2031
@@ -733,8 +733,8 @@
     "ticker": "GC=F",
     "theme": "귀금속",
     "currency": "USD",
-    "price": 3681.0,
-    "prev_day": 3738.1001,
+    "price": 3697.8,
+    "prev_day": 3638.8,
     "turnover": null,
     "prev_month": 3665.8,
     "prev_year": 4341.1001,
@@ -744,8 +744,8 @@
     "ticker": "SI=F",
     "theme": "귀금속",
     "currency": "USD",
-    "price": 42.695,
-    "prev_day": 42.938,
+    "price": 43.255,
+    "prev_day": 41.381,
     "turnover": null,
     "prev_month": 42.918,
     "prev_year": 70.134,
@@ -755,8 +755,8 @@
     "ticker": "HG=F",
     "theme": "산업금속",
     "currency": "USD",
-    "price": 5.348,
-    "prev_day": 5.2435,
+    "price": 5.448,
+    "prev_day": 5.2225,
     "turnover": null,
     "prev_month": 5.462,
     "prev_year": 5.63,
@@ -766,8 +766,8 @@
     "ticker": "CL=F",
     "theme": "원유",
     "currency": "USD",
-    "price": 78.74,
-    "prev_day": 76.08,
+    "price": 79.98,
+    "prev_day": 78.34,
     "turnover": null,
     "prev_month": 82.4,
     "prev_year": 57.42,
@@ -777,8 +777,8 @@
     "ticker": "NG=F",
     "theme": "천연가스",
     "currency": "USD",
-    "price": 3.929,
-    "prev_day": 3.852,
+    "price": 3.913,
+    "prev_day": 3.897,
     "turnover": null,
     "prev_month": 3.383,
     "prev_year": 3.686,
@@ -1044,9 +1044,9 @@
     "ticker": "000660.KS",
     "theme": "DRAM · HBM",
     "currency": "KRW",
-    "price": 1217000.0,
+    "price": 1222500.0,
     "prev_day": 1176000.0,
-    "turnover": 388353219000.0,
+    "turnover": 2511496665000.0,
     "prev_month": 1237000.0,
     "prev_year": 651000.0,
     "prev_2year": 173900.0
@@ -1055,9 +1055,9 @@
     "ticker": "005930.KS",
     "theme": "메모리 · 파운드리",
     "currency": "KRW",
-    "price": 178200.0,
+    "price": 179300.0,
     "prev_day": 174000.0,
-    "turnover": 401144238000.0,
+    "turnover": 2551873264600.0,
     "prev_month": 191700.0,
     "prev_year": 119900.0,
     "prev_2year": 53200.0
@@ -1360,12 +1360,12 @@
  "growth": {
   "S&P 500": {
    "ticker": "^GSPC",
-   "price": 6893.46,
-   "3Y": 13.46,
-   "5Y": 8.33,
-   "10Y": 11.81,
-   "15Y": 12.24,
-   "20Y": 8.19
+   "price": 6974.08,
+   "3Y": 13.9,
+   "5Y": 8.58,
+   "10Y": 11.94,
+   "15Y": 12.33,
+   "20Y": 8.26
   },
   "QQQ (Nasdaq 100)": {
    "ticker": "^NDX",
@@ -1378,65 +1378,65 @@
   },
   "KOSPI": {
    "ticker": "^KS11",
-   "price": 5134.89,
-   "3Y": 25.47,
-   "5Y": 11.22,
-   "10Y": 9.66,
-   "15Y": 7.08,
-   "20Y": 6.57
+   "price": 5148.05,
+   "3Y": 25.58,
+   "5Y": 11.27,
+   "10Y": 9.69,
+   "15Y": 7.1,
+   "20Y": 6.59
   },
   "KOSDAQ": {
    "ticker": "^KQ11",
-   "price": 743.17,
-   "3Y": -4.55,
-   "5Y": -5.79,
-   "10Y": 1.79,
-   "15Y": 2.61,
-   "20Y": 1.06
+   "price": 741.29,
+   "3Y": -4.63,
+   "5Y": -5.84,
+   "10Y": 1.77,
+   "15Y": 2.6,
+   "20Y": 1.05
   }
  },
  "gpu_rental": {
   "H100 SXM": {
    "spec": "Hopper · 80GB HBM3",
-   "price": 2.73,
-   "date": "2026-12-15",
-   "prev_day": 2.71,
-   "w1": 2.98,
-   "m1": 3.06,
-   "m3": 2.62,
+   "price": 2.64,
+   "date": "2026-12-16",
+   "prev_day": 2.73,
+   "w1": 2.9,
+   "m1": 3.16,
+   "m3": 2.93,
    "m6": null,
    "y1": null
   },
   "H200": {
    "spec": "Hopper · 141GB HBM3e",
-   "price": 5.2,
-   "date": "2026-12-15",
-   "prev_day": 5.65,
-   "w1": 6.14,
-   "m1": 6.28,
-   "m3": 5.29,
+   "price": 5.04,
+   "date": "2026-12-16",
+   "prev_day": 5.2,
+   "w1": 6.54,
+   "m1": 6.51,
+   "m3": 5.26,
    "m6": null,
    "y1": null
   },
   "B200": {
    "spec": "Blackwell · 180GB HBM3e",
-   "price": 8.52,
-   "date": "2026-12-15",
-   "prev_day": 8.5,
-   "w1": 8.69,
-   "m1": 9.66,
-   "m3": 7.03,
+   "price": 8.46,
+   "date": "2026-12-16",
+   "prev_day": 8.52,
+   "w1": 8.62,
+   "m1": 9.7,
+   "m3": 7.14,
    "m6": null,
    "y1": null
   },
   "A100 SXM4": {
    "spec": "Ampere · 80GB HBM2e",
-   "price": 0.94,
-   "date": "2026-12-15",
-   "prev_day": 0.93,
+   "price": 0.96,
+   "date": "2026-12-16",
+   "prev_day": 0.94,
    "w1": 0.93,
-   "m1": 1.02,
-   "m3": 1.04,
+   "m1": 0.99,
+   "m3": 1.02,
    "m6": null,
    "y1": null
   }
@@ -1500,7 +1500,7 @@
     },
     "4Q2026": {
      "eps_est": 8.71875,
-     "rev_est": 75177889320
+     "rev_est": 75172740390
     }
    },
    "TSLA": {
@@ -1866,7 +1866,8 @@
    "2026-12-12": 3.02,
    "2026-12-13": 2.85,
    "2026-12-14": 2.71,
-   "2026-12-15": 2.73
+   "2026-12-15": 2.73,
+   "2026-12-16": 2.64
   },
   "GPU H200": {
    "2026-07-02": 4.02,
@@ -2035,7 +2036,8 @@
    "2026-12-12": 5.61,
    "2026-12-13": 5.73,
    "2026-12-14": 5.65,
-   "2026-12-15": 5.2
+   "2026-12-15": 5.2,
+   "2026-12-16": 5.04
   },
   "GPU B200": {
    "2026-07-02": 5.13,
@@ -2204,7 +2206,8 @@
    "2026-12-12": 8.57,
    "2026-12-13": 8.53,
    "2026-12-14": 8.5,
-   "2026-12-15": 8.52
+   "2026-12-15": 8.52,
+   "2026-12-16": 8.46
   },
   "GPU A100 SXM4": {
    "2026-07-02": 1.01,
@@ -2373,7 +2376,8 @@
    "2026-12-12": 0.92,
    "2026-12-13": 0.92,
    "2026-12-14": 0.93,
-   "2026-12-15": 0.94
+   "2026-12-15": 0.94,
+   "2026-12-16": 0.96
   }
  }
 }
