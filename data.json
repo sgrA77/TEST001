@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18 16:13 KST",
+ "updated_at": "2026-12-18 22:58 KST",
  "warnings": [
   "MACRO HY Spread ← fred:BAMLH0A0HYM2 실패: FRED 실패 → BAMLH0A0HYM2: HTTPError 403 Client Error: Forbidden for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLH0A0HYM2 | BAMLH0A0HYM2: 연결 실패 ReadTimeout | BAMLH0A0H",
   "MACRO HY Spread 전체 실패 → 캐시/static 사용",
@@ -20,7 +20,7 @@
     "suffix": "T"
    },
    "USD/KRW": {
-    "value": 1342.69,
+    "value": 1345.29,
     "prev_month": 1331.47,
     "prev_year": 1437.91,
     "prev_2year": 1467.39,
@@ -28,7 +28,7 @@
     "kind": "pct"
    },
    "USD/JPY": {
-    "value": 161.107,
+    "value": 161.64,
     "prev_month": 159.561,
     "prev_year": 156.413,
     "prev_2year": 156.995,
@@ -67,11 +67,11 @@
   },
   "시장금리": {
    "US 3M": {
-    "value": 4.28,
+    "value": 4.282,
     "prev_month": 4.147,
     "prev_year": 3.547,
     "prev_2year": 4.208,
-    "prev_day": 4.275,
+    "prev_day": 4.28,
     "kind": "pp",
     "suffix": "%"
    },
@@ -85,20 +85,20 @@
     "suffix": "%"
    },
    "US 10Y": {
-    "value": 4.971,
+    "value": 4.983,
     "prev_month": 4.923,
     "prev_year": 4.163,
     "prev_2year": 4.573,
-    "prev_day": 4.895,
+    "prev_day": 4.971,
     "kind": "pp",
     "suffix": "%"
    },
    "US 30Y": {
-    "value": 5.364,
+    "value": 5.381,
     "prev_month": 5.301,
     "prev_year": 4.84,
     "prev_2year": 4.786,
-    "prev_day": 5.298,
+    "prev_day": 5.364,
     "kind": "pp",
     "suffix": "%"
    }
@@ -114,11 +114,11 @@
     "suffix": "%"
    },
    "VIX": {
-    "value": 20.38,
+    "value": 20.75,
     "prev_month": 21.96,
     "prev_year": 14.95,
     "prev_2year": 17.35,
-    "prev_day": 23.77,
+    "prev_day": 20.38,
     "kind": "pct"
    },
    "HY Spread": {
@@ -178,7 +178,7 @@
    "ts": 1799933400,
    "d_day": 27,
    "eps_est": 5.1641,
-   "rev_est": 1711756495810,
+   "rev_est": 1711868195920,
    "quarters": [
     {
      "label": "1Q2026",
@@ -562,7 +562,7 @@
    "ts": 1802293200,
    "d_day": 54,
    "eps_est": 7.1233,
-   "rev_est": 12468345610,
+   "rev_est": 12468370610,
    "quarters": [
     {
      "label": "1Q2026",
@@ -686,11 +686,11 @@
   {
    "symbol": "MU",
    "name": "Micron",
-   "date": null,
-   "ts": null,
-   "d_day": null,
-   "eps_est": 42.2472,
-   "rev_est": 67380466420,
+   "date": "2027-03-24",
+   "ts": 1805918400,
+   "d_day": 96,
+   "eps_est": 43.5016,
+   "rev_est": 68063966109,
    "quarters": [
     {
      "label": "2Q2026",
@@ -722,9 +722,9 @@
     "ticker": "BTC-USD",
     "theme": "Crypto",
     "currency": "USD",
-    "price": 44780.32,
+    "price": 44002.01,
     "prev_day": 44772.5352,
-    "turnover": 28149770240,
+    "turnover": 26338936832,
     "prev_month": 59535.6602,
     "prev_year": 87508.8281,
     "prev_2year": 93429.2031
@@ -733,7 +733,7 @@
     "ticker": "GC=F",
     "theme": "귀금속",
     "currency": "USD",
-    "price": 3690.0,
+    "price": 3661.1,
     "prev_day": 3734.6001,
     "turnover": null,
     "prev_month": 3665.8,
@@ -744,7 +744,7 @@
     "ticker": "SI=F",
     "theme": "귀금속",
     "currency": "USD",
-    "price": 42.885,
+    "price": 42.62,
     "prev_day": 43.322,
     "turnover": null,
     "prev_month": 42.918,
@@ -755,7 +755,7 @@
     "ticker": "HG=F",
     "theme": "산업금속",
     "currency": "USD",
-    "price": 5.456,
+    "price": 5.447,
     "prev_day": 5.4115,
     "turnover": null,
     "prev_month": 5.462,
@@ -766,7 +766,7 @@
     "ticker": "CL=F",
     "theme": "원유",
     "currency": "USD",
-    "price": 80.61,
+    "price": 80.82,
     "prev_day": 81.51,
     "turnover": null,
     "prev_month": 82.4,
@@ -777,7 +777,7 @@
     "ticker": "NG=F",
     "theme": "천연가스",
     "currency": "USD",
-    "price": 3.573,
+    "price": 3.528,
     "prev_day": 3.607,
     "turnover": null,
     "prev_month": 3.383,
@@ -1046,7 +1046,7 @@
     "currency": "KRW",
     "price": 1225000.0,
     "prev_day": 1224000.0,
-    "turnover": 4602078775000.0,
+    "turnover": 5586742350000.0,
     "prev_month": 1237000.0,
     "prev_year": 651000.0,
     "prev_2year": 173900.0
@@ -1057,7 +1057,7 @@
     "currency": "KRW",
     "price": 178100.0,
     "prev_day": 179000.0,
-    "turnover": 4143529982800.0,
+    "turnover": 4503063480500.0,
     "prev_month": 191700.0,
     "prev_year": 119900.0,
     "prev_2year": 53200.0
@@ -1543,8 +1543,8 @@
      "rev_est": 62160857510
     },
     "1Q2027": {
-     "eps_est": 42.24722,
-     "rev_est": 67380466420
+     "eps_est": 43.50159,
+     "rev_est": 68063966109
     }
    },
    "TSM": {
@@ -1554,7 +1554,7 @@
     },
     "4Q2026": {
      "eps_est": 5.1641,
-     "rev_est": 1711756495810
+     "rev_est": 1711868195920
     }
    },
    "ASML": {
@@ -1604,7 +1604,7 @@
     },
     "4Q2026": {
      "eps_est": 7.1233,
-     "rev_est": 12468345610
+     "rev_est": 12468370610
     }
    },
    "INTC": {
