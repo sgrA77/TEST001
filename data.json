@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19 15:55 KST",
+ "updated_at": "2026-12-19 21:56 KST",
  "warnings": [
   "IPO 일정 자동 수집 실패 (MANUAL_EVENTS 로 직접 추가 가능): HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)"
  ],
@@ -716,9 +716,9 @@
     "ticker": "BTC-USD",
     "theme": "Crypto",
     "currency": "USD",
-    "price": 47024.87,
-    "prev_day": 44772.5352,
-    "turnover": 26224388096,
+    "price": 47154.38,
+    "prev_day": 45702.8281,
+    "turnover": 26323234816,
     "prev_month": 59535.6602,
     "prev_year": 87508.8281,
     "prev_2year": 93429.2031
