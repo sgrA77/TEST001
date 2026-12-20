@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20 08:17 KST",
+ "updated_at": "2026-12-20 10:59 KST",
  "warnings": [
   "MACRO HY Spread ← fred:BAMLH0A0HYM2 실패: FRED 실패 → BAMLH0A0HYM2: HTTPError 403 Client Error: Forbidden for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLH0A0HYM2 | BAMLH0A0HYM2: 연결 실패 ReadTimeout | BAMLH0A0H",
   "MACRO HY Spread 전체 실패 → 캐시/static 사용",
@@ -722,9 +722,9 @@
     "ticker": "BTC-USD",
     "theme": "Crypto",
     "currency": "USD",
-    "price": 47067.66,
+    "price": 46961.58,
     "prev_day": 45702.8281,
-    "turnover": 18636580864,
+    "turnover": 15432593408,
     "prev_month": 59535.6602,
     "prev_year": 87508.8281,
     "prev_2year": 93429.2031
@@ -1046,7 +1046,7 @@
     "currency": "KRW",
     "price": 1225000.0,
     "prev_day": 1224000.0,
-    "turnover": 4638137875000.0,
+    "turnover": 5586742350000.0,
     "prev_month": 1237000.0,
     "prev_year": 651000.0,
     "prev_2year": 173900.0
