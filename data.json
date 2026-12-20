@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20 16:53 KST",
+ "updated_at": "2026-12-20 23:03 KST",
  "warnings": [
   "IPO 일정 자동 수집 실패 (MANUAL_EVENTS 로 직접 추가 가능): HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)"
  ],
@@ -716,9 +716,9 @@
     "ticker": "BTC-USD",
     "theme": "Crypto",
     "currency": "USD",
-    "price": 46538.34,
+    "price": 46573.99,
     "prev_day": 47046.8398,
-    "turnover": 14316614656,
+    "turnover": 13499816960,
     "prev_month": 59535.6602,
     "prev_year": 87508.8281,
     "prev_2year": 93429.2031
@@ -1040,7 +1040,7 @@
     "currency": "KRW",
     "price": 1225000.0,
     "prev_day": 1224000.0,
-    "turnover": 5586742350000.0,
+    "turnover": 4638137875000.0,
     "prev_month": 1237000.0,
     "prev_year": 651000.0,
     "prev_2year": 173900.0
@@ -1051,7 +1051,7 @@
     "currency": "KRW",
     "price": 178100.0,
     "prev_day": 179000.0,
-    "turnover": 4503063480500.0,
+    "turnover": 3403138362000.0,
     "prev_month": 191700.0,
     "prev_year": 119900.0,
     "prev_2year": 53200.0
