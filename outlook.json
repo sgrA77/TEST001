@@ -1,91 +1,96 @@
 {
  "version": 2,
- "data_as_of": "2026-12-17 미국 장중(오후 1~2시 ET) 기준, 최종 종가 미확인 / Micron 실적은 장 마감 후 발표",
+ "data_as_of": "2026-12-18 미국 장 마감",
  "market_view": {
-  "label": "Bearish",
-  "summary": "12/17 장중 S&P 500 +2.6~2.9%, 나스닥 +3.4~3.8%로 Nvidia(약 +11%)가 반도체 급등을 이끌었다. 그러나 10년물 4.97%, 연준 추가 인상 전망, 유가 재상승이 남아 하루 급반등만으로 Bearish를 바꾸지 않는다(종가는 미확인).",
-  "ai_line": "SOX 장중 약 +6.8%, Micron은 분기 매출 636억$·2분기 가이던스 680억$로 수요를 재확인.",
+  "label": "Neutral",
+  "summary": "12/18 S&P 500 +1.5%(7,301.33)·나스닥 +1.9%로 주간 S&P +3.3%, 나스닥 +5.5%를 기록했고 11개 업종이 모두 올랐다. 다만 10년물이 4.98%로 5% 문턱이고 1월 인상 확률 85%(12/17 기준)가 남아 반등의 지속성은 확인이 필요하다. 이틀 연속 급반등과 VIX 17.5 아래 하락을 반영해 Bearish에서 Neutral로 올린다.",
+  "ai_line": "SOX 주간 +11.2%(4월 이후 최대)지만 Micron은 호실적에도 -6% 마감, 반도체는 기대치와의 싸움.",
   "src": [
    "s1",
-   "s2",
-   "s3",
-   "s4"
+   "s3"
   ]
  },
  "key_changes": [
   {
-   "title": "Nvidia 약 +11% 주도 반도체 급등: 나스닥 +3.4~3.8%·S&P +2.6~2.9%(장중)",
-   "detail": "SOX는 장중 약 +6.8%. 트럼프가 시진핑에게 칩 수출 확대 의향을 밝혔다는 중국 발표와 베센트의 'H200 상한 상향 가능' 발언이 겹쳤다. 두 출처 모두 종가 전 기사다.",
+   "title": "주식 급반등: S&P +1.5%(7,301.33)·나스닥 +1.9%, 주간 S&P +3.3%·나스닥 +5.5%",
+   "detail": "11개 업종이 모두 상승했고 S&P는 고점 대비 6.6% 거리까지 회복했다. 쿼드러플 위칭과 S&P 분기 리밸런싱이 겹친 날이었다.",
    "importance": "HIGH",
    "src": [
     "s1",
+    "s3"
+   ]
+  },
+  {
+   "title": "Micron 호실적에도 -6% 마감: 다음 분기 매출 가이던스 665~695억$, 총마진 약 87% 횡보",
+   "detail": "조정 EPS 39.93$로 예상(38.44$)을 상회했고 자사주 매입 한도를 360억$ 늘렸지만 마진 개선 정체와 가격 고점 우려로 메모리주가 동반 하락했다(Sandisk 장중 -8.4%).",
+   "importance": "HIGH",
+   "src": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "title": "금리 부담 지속: 10년물 4.98%, 윌리엄스 '다소 높은 금리 필요'",
+   "detail": "뉴욕 연은 윌리엄스는 CNBC에서 AI가 공급보다 수요를 먼저 키운다고 했고, 해맥은 내년 추가 인상 가능성을 언급했다. 금은 -1.7%(3,714.30$)였다.",
+   "importance": "HIGH",
+   "src": [
     "s2",
     "s3"
    ]
   },
   {
-   "title": "Micron 분기 매출 636.1억$·2분기 가이던스 680억$±15억$(장 마감 후)",
-   "detail": "매출·EPS 모두 가이던스 상단을 넘었고 GAAP 총마진 86.7%, 2분기 마진 약 87% 전망. 발표 후 주가 반응은 확인하지 못했다.",
-   "importance": "HIGH",
-   "src": [
-    "s4"
-   ]
-  },
-  {
-   "title": "10년물 4.97%(+7bp)로 상승, 30년물 5.36%",
-   "detail": "11월 수입물가 +0.8%(예상 -0.4%)가 금리 부담을 키웠고 시장은 1분기까지 약 40bp 인상을 반영한다는 평가가 나왔다.",
-   "importance": "HIGH",
-   "src": [
-    "s2"
-   ]
-  },
-  {
-   "title": "유가 재상승: WTI 약 81$·브렌트 약 88$",
-   "detail": "이란이 호르무즈 인근에서 유조선을 추가 공격했다. 전일 마감은 브렌트 86.18$.",
+   "title": "유가 주간 +4.5%: WTI 81.5$, 중동 유조선 공격이 지지",
+   "detail": "에너지 업종이 +2.4%로 상승을 이끌었다.",
    "importance": "MEDIUM",
    "src": [
-    "s2"
+    "s2",
+    "s3"
    ]
   }
  ],
  "issues": [
   {
-   "title": "대중국 AI 칩 수출 완화 기대",
-   "detail": "Lutnick 상원 청문회에서 H200 12.7만 개 승인이 거론됐지만 랠리는 이어졌다. 규제 완화 범위는 확정되지 않았다.",
-   "tag": "지속",
-   "trend": "up",
-   "importance": "HIGH",
-   "src": [
-    "s1",
-    "s2"
-   ]
-  },
-  {
-   "title": "고금리와 추가 인상 경계",
-   "detail": "윌리엄스 NY연은 총재는 내년 추가 긴축이 적절할 가능성이 높다고 했다. ECB는 25bp 인상, BOE는 2월 인상 가능성을 시사했다.",
-   "tag": "지속",
-   "trend": "up",
-   "importance": "HIGH",
-   "src": [
-    "s1",
-    "s2"
-   ]
-  },
-  {
-   "title": "AI 메모리 수요 확인과 고점 논란",
-   "detail": "Micron 실적이 수요를 재확인했으나 실적 대비 주가 반응이 다음 시험대다(반응 미확인).",
+   "title": "반도체 반등 vs Micron 차익실현",
+   "detail": "SOX가 주간 +11.2%로 4월 이후 최대 상승을 보였으나 Micron은 호실적 후 -6%였고 장중 3% 넘는 반도체 약세는 마감 때 소폭 상승으로 돌아섰다. 연간 가격 개정(1/1)이 마진 정체를 풀지가 관건이다.",
    "tag": "지속",
    "trend": "steady",
    "importance": "HIGH",
    "src": [
-    "s4"
+    "s3",
+    "s4",
+    "s5",
+    "s6"
    ]
   },
   {
-   "title": "중동 해상 공격과 유가",
-   "detail": "Iran의 추가 유조선 공격으로 유가가 다시 올랐다.",
+   "title": "연준 추가 인상 경계",
+   "detail": "12/17 기준 CME는 1월 인상 85%, 2027년 말까지 약 2회 추가를 반영했다. 윌리엄스·해맥에 이어 굴스비는 AI 데이터센터 건설로 수요 주도 과열 인플레가 나타난다고 진단했다.",
    "tag": "지속",
    "trend": "up",
+   "importance": "HIGH",
+   "src": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "title": "트럼프-연준 갈등 재점화",
+   "detail": "트럼프는 12/17 '연준에 매우 실망했고 금리를 내려야 한다'며 워시 의장에 대해서도 '지금까지는 실망'이라 했다(앞서는 '좋은 사람'). 연준 독립성 논란이 인상 국면에 겹친다.",
+   "tag": "신규",
+   "trend": "up",
+   "importance": "MEDIUM",
+   "src": [
+    "s7"
+   ]
+  },
+  {
+   "title": "중동 유조선 공격과 유가",
+   "detail": "WTI 1월물 81.5$로 주간 +4.5%. 인플레 재자극 경로로 금리 이슈와 연결된다.",
+   "tag": "지속",
+   "trend": "steady",
    "importance": "MEDIUM",
    "src": [
     "s2"
@@ -94,79 +99,102 @@
  ],
  "risks": [
   {
-   "title": "장기금리 5% 접근과 긴축 장기화",
-   "detail": "10년물 4.97%, 30년물 5.36%로 밸류에이션 부담이 커진다.",
-   "watch": "BOJ 금요일 결정, 1월 FOMC, 국채 입찰",
+   "title": "장기금리 5% 돌파와 긴축 장기화",
+   "detail": "10년물 4.98%에서 5%를 넘으면 밸류에이션 부담이 커지고, 연준 인상이 2027년까지 이어지면 성장주가 취약하다.",
+   "watch": "10년물 5% 돌파 여부, 1월 인상 확률(현재 85%)",
    "importance": "HIGH",
    "src": [
-    "s2"
+    "s3"
    ]
   },
   {
-   "title": "Micron 호실적에도 반도체 차익실현",
-   "detail": "하루 SOX 약 +7% 급등 직후라 재료 소멸 시 되돌림 위험이 있다.",
-   "watch": "12/18 Micron 장전 반응, SOX 종가",
+   "title": "AI 고객 대상 벤더 금융 확대와 신용 리스크",
+   "detail": "FT·블룸버그 보도로 Nvidia가 Amazon에 최대 1년, Meta에 90일의 대금 지급 유예를 준다고 전해졌다(2차 보도). Oracle 설비 157억$ 지원설은 Semafor 보도로 미확인이다.",
+   "watch": "Nvidia 매출채권·보증 공시, AI 데이터센터 업체 회사채 스프레드",
    "importance": "HIGH",
    "src": [
-    "s3",
-    "s4"
+    "s3"
    ]
   },
   {
-   "title": "중국 칩 수출 정책 번복",
-   "detail": "의회 반발과 청문회 압박으로 완화가 지연될 수 있다.",
-   "watch": "상무부 허가 발표, 의회 동향",
+   "title": "메모리 가격 고점 논란",
+   "detail": "Micron 주가는 6월 고점 대비 약 40% 낮고, NAND 타이트함은 2027~28년에 2026년과 비슷한 수준으로 완화 전망, 스마트폰 출하는 2027년 상반기 감소가 예상된다.",
+   "watch": "1/1 적용 연간 가격 개정과 DRAM·NAND 계약가",
    "importance": "MEDIUM",
    "src": [
-    "s1",
-    "s2"
+    "s5",
+    "s6"
    ]
   },
   {
-   "title": "유가 급등의 물가 재자극",
-   "detail": "수입물가가 예상을 크게 웃돈 상태에서 유가가 다시 오른다.",
-   "watch": "호르무즈 상황, 브렌트 90$ 여부",
+   "title": "글로벌 긴축 확산(BOJ)",
+   "detail": "일본은행이 7-2 표결로 1.5%로 인상(1995년 이후 최고)했고 우에다는 1/22 회의를 열어 뒀다. 엔 캐리 청산이 위험자산 변동성을 키울 수 있다.",
+   "watch": "1/22 BOJ 회의, 엔화·미 국채 동반 움직임",
    "importance": "MEDIUM",
    "src": [
-    "s2"
+    "s3"
    ]
   }
  ],
- "flow": "Bearish 유지: Nvidia·반도체 급등(나스닥 장중 +3.4~3.8%)과 Micron 호실적에도 10년물 4.97%·추가 인상 전망·유가 재상승이 남았다(종가 미확인).",
+ "flow": "Neutral 상향: 12/17~18 이틀 급반등(S&P 주간 +3.3%, SOX +11.2%)과 VIX 17.5 아래 하락으로 급락 국면은 진정됐지만, 10년물 4.98%·1월 인상 85%·Micron 호실적 후 하락이 남아 확신은 이르다.",
  "sources": [
   {
    "id": "s1",
-   "title": "Dow adds about 900 points, Nasdaq gains 3.8% as Nvidia rises 11%",
-   "publisher": "Unbiased Headlines",
-   "url": "https://unbiasedheadlines.com/article/dow-adds-about-900-points-nasdaq-gains-38-as-nvidia-rises-11-for-a-second",
-   "date": "2026-12-17",
+   "title": "How major US stock indexes fared Friday 12/18/2026",
+   "publisher": "La Nacion(AP 배포)",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/",
+   "date": "2026-12-18",
    "tier": "집계"
   },
   {
    "id": "s2",
-   "title": "Wall Street Tech Rally Surges as Nvidia Leads Chip Stocks",
-   "publisher": "Eurasia Business News",
-   "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/",
-   "date": "2026-12-17",
+   "title": "Dow adds 600 points as stocks secure weekly wins",
+   "publisher": "Finviz",
+   "url": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins",
+   "date": "2026-12-18",
    "tier": "언론"
   },
   {
    "id": "s3",
-   "title": "Nasdaq jumps 3.45%: Nvidia surges 11% in massive Wall Street technology rally",
-   "publisher": "Business Upturn",
-   "url": "https://businessupturn.com/usa/money/us-markets/nasdaq-jumps-3-45-nvidia-surges-11-in-massive-wall-street-technology-rally/",
-   "date": "2026-12-17",
+   "title": "Stock Market Today (12/18 live blog)",
+   "publisher": "TheStreet Pro",
+   "url": "https://pro.thestreet.com/stock-market-today/nvidia-is-increasingly-financing-its-customers",
+   "date": "2026-12-18",
    "tier": "언론"
   },
   {
    "id": "s4",
-   "title": "Micron Posts Record $63.61 Billion in Fiscal Q1 2027 Revenue (press release)",
-   "publisher": "StockTitan(GlobeNewswire)",
-   "url": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
+   "title": "Micron keeps cashing in on AI, but its stock falls",
+   "publisher": "Axios",
+   "url": "https://axios.com/2026/12/18/micron-ai-stocks-buyback",
+   "date": "2026-12-18",
+   "tier": "언론"
+  },
+  {
+   "id": "s5",
+   "title": "Micron beat forecasts, so why did its shares fall 8%? Five clues from the call",
+   "publisher": "investingLive",
+   "url": "https://investinglive.com/stocks/micron-beat-forecasts-so-why-did-its-shares-fall-8-five-clues-from-the-call/",
+   "date": "2026-12-18",
+   "tier": "언론"
+  },
+  {
+   "id": "s6",
+   "title": "Micron's Record Quarter Wasn't Enough",
+   "publisher": "Motley Fool",
+   "url": "https://www.fool.com/investing/2026/12/18/microns-record-quarter-wasn-t-enough/",
+   "date": "2026-12-18",
+   "tier": "언론"
+  },
+  {
+   "id": "s7",
+   "title": "Trump disappointed so far with Fed's Warsh, says rate cuts could help pay down debt",
+   "publisher": "GV Wire(Reuters)",
+   "url": "https://gvwire.com/2026/12/17/trump-disappointed-so-far-with-feds-warsh-says-rate-cuts-could-help-pay-down-debt/",
    "date": "2026-12-17",
-   "tier": "공식"
+   "tier": "언론"
   }
  ],
- "date": "2026-12-18",
- "generated_at": "2026-12-18T06:26:26+09:00"
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T06:26:42+09:00"
 }
