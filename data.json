@@ -1,6 +1,10 @@
 {
- "updated_at": "2026-12-20 23:03 KST",
+ "updated_at": "2026-12-21 03:16 KST",
  "warnings": [
+  "MACRO HY Spread ← fred:BAMLH0A0HYM2 실패: FRED 실패 → BAMLH0A0HYM2: HTTPError 403 Client Error: Forbidden for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLH0A0HYM2 | BAMLH0A0HYM2: 연결 실패 ReadTimeout | BAMLH0A0H",
+  "MACRO HY Spread 전체 실패 → 캐시/static 사용",
+  "MACRO BBB Spread ← fred:BAMLC0A4CBBB 실패: FRED 실패 → BAMLC0A4CBBB: HTTPError 403 Client Error: Forbidden for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLC0A4CBBB | BAMLC0A4CBBB: 연결 실패 ReadTimeout | BAMLC0A4",
+  "MACRO BBB Spread 전체 실패 → 캐시/static 사용",
   "IPO 일정 자동 수집 실패 (MANUAL_EVENTS 로 직접 추가 가능): HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)"
  ],
  "macro": {
@@ -16,7 +20,7 @@
     "suffix": "T"
    },
    "USD/KRW": {
-    "value": 1347.0,
+    "value": 1344.36,
     "prev_month": 1331.47,
     "prev_year": 1437.91,
     "prev_2year": 1467.39,
@@ -124,7 +128,8 @@
     "prev_2year": 2.92,
     "prev_day": 3.89,
     "kind": "pp",
-    "suffix": "%"
+    "suffix": "%",
+    "stale": true
    },
    "BBB Spread": {
     "value": 1.25,
@@ -133,7 +138,8 @@
     "prev_2year": 1.02,
     "prev_day": 1.29,
     "kind": "pp",
-    "suffix": "%"
+    "suffix": "%",
+    "stale": true
    }
   }
  },
@@ -142,19 +148,19 @@
    "name": "FOMC",
    "date": "2027-01-26",
    "ts": 1800990000,
-   "d_day": 37
+   "d_day": 36
   },
   {
    "name": "Fed Press",
    "date": "2027-01-26",
    "ts": 1800991800,
-   "d_day": 37
+   "d_day": 36
   },
   {
    "name": "미국 대선",
    "date": "2028-11-07",
    "ts": null,
-   "d_day": 688
+   "d_day": 687
   },
   {
    "name": "IPO · Anthropic",
@@ -170,7 +176,7 @@
    "name": "TSMC",
    "date": "2027-01-14",
    "ts": 1799933400,
-   "d_day": 25,
+   "d_day": 24,
    "eps_est": 5.1641,
    "rev_est": 1711868195920,
    "quarters": [
@@ -202,7 +208,7 @@
    "name": "Microsoft",
    "date": "2027-01-27",
    "ts": 1801083600,
-   "d_day": 38,
+   "d_day": 37,
    "eps_est": 4.8509,
    "rev_est": 96665390130,
    "quarters": [
@@ -234,7 +240,7 @@
    "name": "Meta",
    "date": "2027-01-27",
    "ts": 1801083600,
-   "d_day": 38,
+   "d_day": 37,
    "eps_est": 8.7188,
    "rev_est": 75172740390,
    "quarters": [
@@ -266,7 +272,7 @@
    "name": "Tesla",
    "date": "2027-01-27",
    "ts": 1801083600,
-   "d_day": 38,
+   "d_day": 37,
    "eps_est": 0.5015,
    "rev_est": 29089947860,
    "quarters": [
@@ -298,7 +304,7 @@
    "name": "ASML",
    "date": "2027-01-27",
    "ts": 1801056600,
-   "d_day": 38,
+   "d_day": 37,
    "eps_est": 15.3884,
    "rev_est": 14815131580,
    "quarters": [
@@ -330,7 +336,7 @@
    "name": "Lam Research",
    "date": "2027-01-27",
    "ts": 1801083600,
-   "d_day": 38,
+   "d_day": 37,
    "eps_est": 2.3494,
    "rev_est": 8643520980,
    "quarters": [
@@ -362,7 +368,7 @@
    "name": "Apple",
    "date": "2027-01-28",
    "ts": 1801170000,
-   "d_day": 39,
+   "d_day": 38,
    "eps_est": 2.9164,
    "rev_est": 156576228620,
    "quarters": [
@@ -394,7 +400,7 @@
    "name": "KLA",
    "date": "2027-01-28",
    "ts": 1801170000,
-   "d_day": 39,
+   "d_day": 38,
    "eps_est": 1.4492,
    "rev_est": 4720182520,
    "quarters": [
@@ -426,7 +432,7 @@
    "name": "Intel",
    "date": "2027-01-28",
    "ts": 1801170000,
-   "d_day": 39,
+   "d_day": 38,
    "eps_est": 0.2489,
    "rev_est": 15617278600,
    "quarters": [
@@ -458,7 +464,7 @@
    "name": "AMD",
    "date": "2027-02-02",
    "ts": 1801602000,
-   "d_day": 44,
+   "d_day": 43,
    "eps_est": 2.9324,
    "rev_est": 17056738549,
    "quarters": [
@@ -490,7 +496,7 @@
    "name": "Alphabet",
    "date": "2027-02-03",
    "ts": 1801688400,
-   "d_day": 45,
+   "d_day": 44,
    "eps_est": 3.2487,
    "rev_est": 142267911850,
    "quarters": [
@@ -522,7 +528,7 @@
    "name": "Amazon",
    "date": "2027-02-04",
    "ts": 1801774800,
-   "d_day": 46,
+   "d_day": 45,
    "eps_est": 2.4911,
    "rev_est": 245001670860,
    "quarters": [
@@ -554,7 +560,7 @@
    "name": "SanDisk",
    "date": "2027-02-10",
    "ts": 1802293200,
-   "d_day": 52,
+   "d_day": 51,
    "eps_est": 7.1233,
    "rev_est": 12468370610,
    "quarters": [
@@ -586,7 +592,7 @@
    "name": "Applied Materials",
    "date": "2027-02-11",
    "ts": 1802379600,
-   "d_day": 53,
+   "d_day": 52,
    "eps_est": 4.3682,
    "rev_est": 11121643790,
    "quarters": [
@@ -618,7 +624,7 @@
    "name": "NVIDIA",
    "date": "2027-02-24",
    "ts": 1803502800,
-   "d_day": 66,
+   "d_day": 65,
    "eps_est": 2.8671,
    "rev_est": 130265250480,
    "quarters": [
@@ -650,7 +656,7 @@
    "name": "Broadcom",
    "date": "2027-03-03",
    "ts": 1804107600,
-   "d_day": 73,
+   "d_day": 72,
    "eps_est": 3.8282,
    "rev_est": 38800472370,
    "quarters": [
@@ -682,7 +688,7 @@
    "name": "Micron",
    "date": "2027-03-24",
    "ts": 1805918400,
-   "d_day": 94,
+   "d_day": 93,
    "eps_est": 43.5917,
    "rev_est": 68548971780,
    "quarters": [
@@ -716,9 +722,9 @@
     "ticker": "BTC-USD",
     "theme": "Crypto",
     "currency": "USD",
-    "price": 46573.99,
+    "price": 46736.16,
     "prev_day": 47046.8398,
-    "turnover": 13499816960,
+    "turnover": 15345054720,
     "prev_month": 59535.6602,
     "prev_year": 87508.8281,
     "prev_2year": 93429.2031
@@ -797,7 +803,7 @@
     "currency": "USD",
     "price": 677.9,
     "prev_day": 667.39,
-    "turnover": 42458327028.0,
+    "turnover": 43649333606.0,
     "prev_month": 658.15,
     "prev_year": 614.31,
     "prev_2year": 511.23
@@ -832,7 +838,7 @@
     "currency": "USD",
     "price": 53.88,
     "prev_day": 51.51,
-    "turnover": 4342935222.0,
+    "turnover": 4421562630.0,
     "prev_month": 50.37,
     "prev_year": 52.72,
     "prev_2year": 39.565
@@ -845,7 +851,7 @@
     "currency": "USD",
     "price": 470.61,
     "prev_day": 468.28,
-    "turnover": 4651053219.0,
+    "turnover": 4677025714.0,
     "prev_month": 449.22,
     "prev_year": 360.13,
     "prev_2year": 242.17
@@ -856,7 +862,7 @@
     "currency": "USD",
     "price": 148.74,
     "prev_day": 148.78,
-    "turnover": 5625449728.0,
+    "turnover": 5671613269.0,
     "prev_month": 137.91,
     "prev_year": 100.3833,
     "prev_2year": 71.83
@@ -878,7 +884,7 @@
     "currency": "USD",
     "price": 11.66,
     "prev_day": 11.11,
-    "turnover": 735249855.0,
+    "turnover": 758470757.0,
     "prev_month": 14.07,
     "prev_year": 29.3367,
     "prev_2year": 22.13
@@ -891,7 +897,7 @@
     "currency": "USD",
     "price": 59.18,
     "prev_day": 58.15,
-    "turnover": 100155403.0,
+    "turnover": 100189669.0,
     "prev_month": 56.27,
     "prev_year": 50.86,
     "prev_2year": 38.64
@@ -902,7 +908,7 @@
     "currency": "USD",
     "price": 31.06,
     "prev_day": 30.96,
-    "turnover": 22815340.0,
+    "turnover": 22894668.0,
     "prev_month": 31.2,
     "prev_year": 36.23,
     "prev_2year": 31.95
@@ -926,7 +932,7 @@
     "currency": "USD",
     "price": 141.22,
     "prev_day": 137.77,
-    "turnover": 53020279775.0,
+    "turnover": 53801991928.0,
     "prev_month": 152.55,
     "prev_year": 186.5,
     "prev_2year": 134.29
@@ -937,7 +943,7 @@
     "currency": "USD",
     "price": 452.15,
     "prev_day": 439.2,
-    "turnover": 28097402662.0,
+    "turnover": 28427155657.0,
     "prev_month": 487.2,
     "prev_year": 483.62,
     "prev_2year": 421.5
@@ -948,7 +954,7 @@
     "currency": "USD",
     "price": 337.76,
     "prev_day": 328.73,
-    "turnover": 49098516176.0,
+    "turnover": 49384604976.0,
     "prev_month": 354.0,
     "prev_year": 271.86,
     "prev_2year": 250.42
@@ -959,7 +965,7 @@
     "currency": "USD",
     "price": 264.38,
     "prev_day": 259.43,
-    "turnover": 23670969045.0,
+    "turnover": 23717978453.0,
     "prev_month": 258.74,
     "prev_year": 230.82,
     "prev_2year": 219.39
@@ -970,7 +976,7 @@
     "currency": "USD",
     "price": 282.49,
     "prev_day": 279.92,
-    "turnover": 16222948716.0,
+    "turnover": 16862835742.0,
     "prev_month": 295.16,
     "prev_year": 313.0,
     "prev_2year": 189.3
@@ -981,7 +987,7 @@
     "currency": "USD",
     "price": 712.46,
     "prev_day": 703.8,
-    "turnover": 13990383943.0,
+    "turnover": 14038375961.0,
     "prev_month": 633.47,
     "prev_year": 660.09,
     "prev_2year": 585.51
@@ -992,7 +998,7 @@
     "currency": "USD",
     "price": 393.33,
     "prev_day": 376.03,
-    "turnover": 22470508270.0,
+    "turnover": 22569923215.0,
     "prev_month": 413.73,
     "prev_year": 449.72,
     "prev_2year": 403.84
@@ -1016,7 +1022,7 @@
     "currency": "USD",
     "price": 204.26,
     "prev_day": 194.8,
-    "turnover": 8595410727.0,
+    "turnover": 8626715614.0,
     "prev_month": 168.39,
     "prev_year": 177.75,
     "prev_2year": 75.63
@@ -1029,7 +1035,7 @@
     "currency": "USD",
     "price": 806.37,
     "prev_day": 859.81,
-    "turnover": 56281305368.0,
+    "turnover": 56602820408.0,
     "prev_month": 690.46,
     "prev_year": 285.41,
     "prev_2year": 84.16
@@ -1064,7 +1070,7 @@
     "currency": "USD",
     "price": 512.84,
     "prev_day": 507.18,
-    "turnover": 17868400512.0,
+    "turnover": 17999334205.0,
     "prev_month": 427.78,
     "prev_year": 214.16,
     "prev_2year": 120.79
@@ -1075,7 +1081,7 @@
     "currency": "USD",
     "price": 391.05,
     "prev_day": 389.05,
-    "turnover": 38740768209.0,
+    "turnover": 39251443532.0,
     "prev_month": 324.3,
     "prev_year": 346.1,
     "prev_2year": 231.84
@@ -1086,7 +1092,7 @@
     "currency": "USD",
     "price": 142.52,
     "prev_day": 141.5,
-    "turnover": 1841746197.0,
+    "turnover": 1847614173.0,
     "prev_month": 99.56,
     "prev_year": null,
     "prev_2year": null
@@ -1099,7 +1105,7 @@
     "currency": "USD",
     "price": 512.84,
     "prev_day": 507.18,
-    "turnover": 17868400512.0,
+    "turnover": 17999334205.0,
     "prev_month": 427.78,
     "prev_year": 214.16,
     "prev_2year": 120.79
@@ -1110,7 +1116,7 @@
     "currency": "USD",
     "price": 58.8,
     "prev_day": 58.59,
-    "turnover": 8995829464.0,
+    "turnover": 9041111461.0,
     "prev_month": 59.2,
     "prev_year": 36.9,
     "prev_2year": 20.05
@@ -1123,7 +1129,7 @@
     "currency": "USD",
     "price": 92.32,
     "prev_day": 96.55,
-    "turnover": 12531510061.0,
+    "turnover": 12644756050.0,
     "prev_month": 89.83,
     "prev_year": 29.6725,
     "prev_2year": null
@@ -1149,7 +1155,7 @@
     "currency": "USD",
     "price": 1434.43,
     "prev_day": 1396.2,
-    "turnover": 3718801373.0,
+    "turnover": 3740115569.0,
     "prev_month": 1316.13,
     "prev_year": 1069.86,
     "prev_2year": 693.08
@@ -1160,7 +1166,7 @@
     "currency": "USD",
     "price": 328.26,
     "prev_day": 326.57,
-    "turnover": 5140089738.0,
+    "turnover": 5199036371.0,
     "prev_month": 331.63,
     "prev_year": 256.99,
     "prev_2year": 162.63
@@ -1171,7 +1177,7 @@
     "currency": "USD",
     "price": 197.18,
     "prev_day": 199.65,
-    "turnover": 5112861231.0,
+    "turnover": 5152600100.0,
     "prev_month": 198.08,
     "prev_year": 171.18,
     "prev_2year": 72.23
@@ -1182,7 +1188,7 @@
     "currency": "USD",
     "price": 152.82,
     "prev_day": 151.3,
-    "turnover": 3552110028.0,
+    "turnover": 3571118085.0,
     "prev_month": 145.97,
     "prev_year": 121.508,
     "prev_2year": 63.012
@@ -1206,7 +1212,7 @@
     "currency": "USD",
     "price": 175.2,
     "prev_day": 176.69,
-    "turnover": 6239725049.0,
+    "turnover": 6270530114.0,
     "prev_month": 144.93,
     "prev_year": 84.98,
     "prev_2year": 110.45
@@ -1274,7 +1280,7 @@
     "currency": "USD",
     "price": 273.67,
     "prev_day": 268.03,
-    "turnover": 2597502407.0,
+    "turnover": 2598243232.0,
     "prev_month": 239.7,
     "prev_year": 353.27,
     "prev_2year": 223.71
@@ -1298,7 +1304,7 @@
     "currency": "USD",
     "price": 55.51,
     "prev_day": 51.61,
-    "turnover": 5263280957.0,
+    "turnover": 5322029576.0,
     "prev_month": 47.96,
     "prev_year": 71.61,
     "prev_2year": null
@@ -1309,7 +1315,7 @@
     "currency": "USD",
     "price": 1054.31,
     "prev_day": 1049.55,
-    "turnover": 1239751532.0,
+    "turnover": 1255627332.0,
     "prev_month": 983.3,
     "prev_year": 766.16,
     "prev_2year": 942.89
@@ -1344,7 +1350,7 @@
     "currency": "USD",
     "price": 26.06,
     "prev_day": 25.44,
-    "turnover": 1149845224.0,
+    "turnover": 1157803896.0,
     "prev_month": 23.78,
     "prev_year": 29.27,
     "prev_2year": 30.48
@@ -1698,7 +1704,8 @@
    "2026-12-17": 4.97,
    "2026-12-18": 4.97,
    "2026-12-19": 4.97,
-   "2026-12-20": 4.97
+   "2026-12-20": 4.97,
+   "2026-12-21": 4.97
   },
   "GPU H100 SXM": {
    "2026-07-02": 2.57,
