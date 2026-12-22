@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22 07:54 KST",
+ "updated_at": "2026-12-22 12:40 KST",
  "warnings": [
   "IPO 일정 자동 수집 실패 (MANUAL_EVENTS 로 직접 추가 가능): HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)"
  ],
@@ -16,19 +16,19 @@
     "suffix": "T"
    },
    "USD/KRW": {
-    "value": 1332.29,
+    "value": 1339.28,
     "prev_month": 1331.47,
     "prev_year": 1437.91,
     "prev_2year": 1467.39,
-    "prev_day": 1338.8,
+    "prev_day": 1342.4,
     "kind": "pct"
    },
    "USD/JPY": {
-    "value": 161.655,
+    "value": 161.71,
     "prev_month": 159.561,
     "prev_year": 156.413,
     "prev_2year": 156.995,
-    "prev_day": 161.496,
+    "prev_day": 161.691,
     "kind": "pct"
    }
   },
@@ -267,8 +267,8 @@
    "date": "2027-01-27",
    "ts": 1801083600,
    "d_day": 36,
-   "eps_est": 0.5015,
-   "rev_est": 29089947860,
+   "eps_est": 0.5023,
+   "rev_est": 29105940100,
    "quarters": [
     {
      "label": "1Q2026",
@@ -716,9 +716,9 @@
     "ticker": "BTC-USD",
     "theme": "Crypto",
     "currency": "USD",
-    "price": 45103.48,
+    "price": 45711.37,
     "prev_day": 46406.3281,
-    "turnover": 21468487680,
+    "turnover": 21752061952,
     "prev_month": 59535.6602,
     "prev_year": 87508.8281,
     "prev_2year": 93429.2031
@@ -727,8 +727,8 @@
     "ticker": "GC=F",
     "theme": "귀금속",
     "currency": "USD",
-    "price": 3634.6,
-    "prev_day": 3677.8999,
+    "price": 3641.3,
+    "prev_day": 3635.8999,
     "turnover": null,
     "prev_month": 3665.8,
     "prev_year": 4341.1001,
@@ -738,8 +738,8 @@
     "ticker": "SI=F",
     "theme": "귀금속",
     "currency": "USD",
-    "price": 42.285,
-    "prev_day": 42.746,
+    "price": 42.245,
+    "prev_day": 41.925,
     "turnover": null,
     "prev_month": 42.918,
     "prev_year": 70.134,
@@ -749,8 +749,8 @@
     "ticker": "HG=F",
     "theme": "산업금속",
     "currency": "USD",
-    "price": 5.4985,
-    "prev_day": 5.383,
+    "price": 5.501,
+    "prev_day": 5.416,
     "turnover": null,
     "prev_month": 5.462,
     "prev_year": 5.63,
@@ -760,8 +760,8 @@
     "ticker": "CL=F",
     "theme": "원유",
     "currency": "USD",
-    "price": 81.81,
-    "prev_day": 81.25,
+    "price": 81.45,
+    "prev_day": 81.94,
     "turnover": null,
     "prev_month": 82.4,
     "prev_year": 57.42,
@@ -771,8 +771,8 @@
     "ticker": "NG=F",
     "theme": "천연가스",
     "currency": "USD",
-    "price": 3.484,
-    "prev_day": 3.571,
+    "price": 3.523,
+    "prev_day": 3.499,
     "turnover": null,
     "prev_month": 3.383,
     "prev_year": 3.686,
@@ -1038,9 +1038,9 @@
     "ticker": "000660.KS",
     "theme": "DRAM · HBM",
     "currency": "KRW",
-    "price": 1247000.0,
-    "prev_day": 1225000.0,
-    "turnover": 3335494305000.0,
+    "price": 1190000.0,
+    "prev_day": 1247000.0,
+    "turnover": 1073546600000.0,
     "prev_month": 1237000.0,
     "prev_year": 651000.0,
     "prev_2year": 173900.0
@@ -1049,9 +1049,9 @@
     "ticker": "005930.KS",
     "theme": "메모리 · 파운드리",
     "currency": "KRW",
-    "price": 185600.0,
-    "prev_day": 178100.0,
-    "turnover": 3691611468800.0,
+    "price": 180400.0,
+    "prev_day": 185600.0,
+    "turnover": 1344304359200.0,
     "prev_month": 191700.0,
     "prev_year": 119900.0,
     "prev_2year": 53200.0
@@ -1372,21 +1372,21 @@
   },
   "KOSPI": {
    "ticker": "^KS11",
-   "price": 5290.34,
-   "3Y": 26.73,
-   "5Y": 11.92,
-   "10Y": 10.02,
-   "15Y": 7.19,
-   "20Y": 6.73
+   "price": 5198.62,
+   "3Y": 25.99,
+   "5Y": 11.53,
+   "10Y": 9.83,
+   "15Y": 7.06,
+   "20Y": 6.64
   },
   "KOSDAQ": {
    "ticker": "^KQ11",
-   "price": 759.19,
-   "3Y": -3.87,
-   "5Y": -5.5,
-   "10Y": 2.05,
-   "15Y": 2.79,
-   "20Y": 1.17
+   "price": 747.02,
+   "3Y": -4.39,
+   "5Y": -5.81,
+   "10Y": 1.89,
+   "15Y": 2.68,
+   "20Y": 1.09
   }
  },
  "gpu_rental": {
@@ -1503,8 +1503,8 @@
      "rev_est": 28253140390
     },
     "4Q2026": {
-     "eps_est": 0.50146,
-     "rev_est": 29089947860
+     "eps_est": 0.50228,
+     "rev_est": 29105940100
     }
    },
    "AMD": {
