@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-24",
  "window": "최근 3개월(기간 밖 항목은 표시)",
  "summary": [
   "빅테크·AI 수장은 **안전·자금 논쟁** 속 확대 기조. Apple(터너스)은 Micron과 85억$ 메모리 계약을 발표(12/16), 머스크는 AI 데이터센터 자금난을, 아모데이는 AI 위험 인식 부족을 경고.",
   "투자업계는 강세·낙관(윌슨·핑크·그레이·거스트너)과 경계(달리오·그리핀·막스·버리)로 갈림. 버리는 약세장 장기화를 경고하면서도 Nvidia 풋을 콜로 전환(12/16).",
-  "정책: 트럼프는 12/17 \"연준에 매우 실망, 금리를 내려야 한다\"며 워시 의장에게도 실망을 표했고 대중국 칩 수출 확대 의향을 보인 것으로 전해짐. Fed는 12/9 25bp 인상 뒤 긴축 기조(윌리엄스 12/18 \"다소 높은 금리\")."
+  "정책: 트럼프는 12/23 칩 수출통제법이 \"주가를 크게 떨어뜨릴 수 있다\"며 서명 확답을 피했고(12/17엔 연준에 \"매우 실망\"), Fed는 12/9 25bp 인상 뒤 긴축 기조(윌리엄스 12/18 \"다소 높은 금리\")."
  ],
  "groups": [
   {
@@ -307,13 +307,13 @@
      "who": "트럼프",
      "org": "대통령",
      "stance": "정책",
-     "quote": "\"I'm very disappointed in the Fed, but I can say this: they should lower interest rates\"",
-     "date": "12/17 American Business Forum(Reuters 보도)",
-     "detail": "워시 의장에 대해서도 \"지금까지는 실망\"이라고 했다(앞서는 \"좋은 사람\"). 강한 성장이면 세계 최저 금리여야 하며 인하가 부채 상환에 도움이 된다는 취지. 12/15 증시 급락을 선거 탓으로 돌리고(G20 문답) 시진핑에게 칩 수출 확대 의향을 밝혔다는 중국 발표도 있었음.",
+     "quote": "칩 법안이 \"could drive these stocks down very substantially\"",
+     "date": "12/23 WSJ 문자 답변(Fox Business 보도)",
+     "detail": "하원 331-0 통과 법안에 서명 확답을 거부했고 대규모 무역전쟁 가능성과 대중 무역 진전 중단을 경고(2차 보도). 앞서 12/17 \"연준에 매우 실망, 금리를 내려야 한다\"며 워시 의장에도 실망을 표함.",
      "src": [
+      102,
       101,
-      98,
-      99
+      98
      ],
      "outside": false
     },
@@ -854,6 +854,11 @@
    "n": 101,
    "title": "GV Wire(Reuters): Trump disappointed so far with Fed's Warsh, says rate cuts could help pay down debt",
    "url": "https://gvwire.com/2026/12/17/trump-disappointed-so-far-with-feds-warsh-says-rate-cuts-could-help-pay-down-debt/"
+  },
+  {
+   "n": 102,
+   "title": "Fox Business: Trump warns that chips bill passed unanimously by the House could drive down stocks (12/23)",
+   "url": "https://www.foxbusiness.com/politics/trump-warns-chips-bill-passed-unanimously-house-could-drive-down-stocks"
   }
  ]
 }
