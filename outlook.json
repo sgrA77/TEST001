@@ -1,10 +1,10 @@
 {
  "version": 2,
- "data_as_of": "2026-12-23 미국 장 마감",
+ "data_as_of": "2026-12-24 미국 장 마감(오후 1시 조기 마감)",
  "market_view": {
   "label": "Neutral",
-  "summary": "12/23 S&P 500은 7,378.44(+0.82%), 나스닥 25,028.96(+1.14%)로 반등해 전날 칩 규제 충격을 일부 만회했다. 다만 10년물 5.03%, 11월 근원 PCE 3.4%(3년 만의 최고)에 1월 인상 확률 82.7%라 금리 부담은 그대로다. 유가는 WTI 81.39달러(-3.5%)로 내렸다.",
-  "ai_line": "Nvidia +4.36%로 반등했으나 칩 수출통제법의 트럼프 서명 여부와 S&P의 Nvidia 등급 하향(AA-)이 부담.",
+  "summary": "12/24 조기 마감에서 S&P 500은 7,430.93(+0.7%), 다우 50,539.15(+0.9%), 나스닥 25,187.15(+0.6%)로 올랐고 VIX는 14.86이다. 미중 관세·희토류 휴전이 7/10까지 연장돼 상승을 이끌었으나, 트럼프가 칩 수출통제법에 서명하겠다고 밝혀 중국의 희토류 보복 가능성이 커졌다. 10년물은 약 5.03%로 금리 부담이 그대로다.",
+  "ai_line": "반도체지수(SOX) -0.90%로 메가캡(MSFT +1.4%, GOOGL +1.2%)에 뒤처졌고 Nvidia는 +0.7%였다.",
   "src": [
    "s1",
    "s2"
@@ -12,174 +12,191 @@
  },
  "key_changes": [
   {
-   "title": "증시 반등: S&P +0.82%(7,378.44)·나스닥 +1.14%, VIX 15.77",
-   "detail": "전날 -0.42%에서 반등했고 반도체는 안정을 찾았다. Nvidia는 +4.36%.",
+   "title": "미중 휴전 7/10로 연장: S&P +0.7%(7,430.93)·다우 +0.9%",
+   "detail": "베센트·그리어가 관세 상한과 중국 핵심광물 공급 유지를 발표했고 기존 만료일은 1/10이었다. 전 업종이 상승했고 VIX는 15.68에서 14.86으로 내렸다.",
    "importance": "HIGH",
-   "src": [
-    "s1"
-   ]
-  },
-  {
-   "title": "근원 PCE 3.4%로 3년 최고: 1월 인상 확률 82.7%",
-   "detail": "11월 헤드라인 PCE는 3.8%(10월 3.9%), 근원은 3.4%(10월 3.3%). 10년물은 5.03%로 올랐다.",
-   "importance": "HIGH",
-   "src": [
-    "s1",
-    "s2"
-   ]
-  },
-  {
-   "title": "칩 수출통제법 트럼프 서명 불투명: 서명 확답 거부",
-   "detail": "하원 331-0 통과 후 트럼프는 WSJ에 '주가를 크게 떨어뜨릴 수 있다'며 확답을 피했다. 거부권 시 1월 재추진 가능성이 거론된다.",
-   "importance": "HIGH",
-   "src": [
-    "s3",
-    "s4"
-   ]
-  },
-  {
-   "title": "유가 하락: 트럼프 이란전 발언에 WTI 81.39달러(-3.5%)",
-   "detail": "전날 유조선 피격으로 브렌트가 93.90달러(+3.7%)까지 올랐다가 되돌렸다.",
-   "importance": "MEDIUM",
    "src": [
     "s1",
     "s2",
-    "s5"
+    "s6"
    ]
   },
   {
-   "title": "Anthropic 나스닥100 상승률 1위: 152.91달러(+10.92%)",
-   "detail": "전날 -7.2% 급락 뒤 반등. 12/15 풀린 303M주에 이어 1/5에 303M주가 추가 대기 중이다.",
+   "title": "트럼프 칩 수출통제법 서명 시사: 전날 \"We'll see\"에서 선회",
+   "detail": "NBC 인터뷰(StockTitan 인용)에서 거부권을 배제하고 곧 서명하겠다고 했다. 12/22에는 서명 여부를 답하지 않으며 \"주가를 크게 떨어뜨릴 수 있다\"고 했다.",
+   "importance": "HIGH",
+   "src": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "title": "반도체 상대 약세: SOX -0.90%, 메가캡 강세",
+   "detail": "Nvidia +0.7%, AMD는 장중 -1.33%(종가 미확인)였다. 마이크로소프트 +1.4%, 알파벳 +1.2%, 애플 +0.95%가 지수를 이끌었다.",
+   "importance": "MEDIUM",
+   "src": [
+    "s2",
+    "s6"
+   ]
+  },
+  {
+   "title": "10년물 약 5.03%로 5% 상회 지속",
+   "detail": "11월 근원 PCE 3.4%와 12/9 Fed 25bp 인상(4.00~4.25%) 이후에도 장기금리가 내리지 않았다.",
    "importance": "MEDIUM",
    "src": [
     "s1",
-    "s4"
+    "s6",
+    "s8"
    ]
   }
  ],
  "issues": [
   {
-   "title": "대중 AI 칩 수출통제법: 트럼프 서명·거부권 향방",
-   "detail": "상원 만장일치, 하원 331-0 통과. 동맹의 장비 판매 제한 압박(ASML 등)과 칩 추적을 담고, 트럼프는 무역전쟁 가능성을 거론했다. Lam은 중국 매출 약 29억$ 우려로 -5.78%(장중).",
+   "title": "대중 칩 수출통제법: 서명 임박, 중국 보복 예고",
+   "detail": "상원 만장일치·하원 331-0으로 통과했고 트럼프가 서명 의사를 밝혔다. 중국 외교부는 \"resolute measures\"를 예고했으며 베이징이 광범위한 희토류 수출통제를 검토한다는 보도가 있다.",
    "tag": "지속",
-   "trend": "steady",
+   "trend": "up",
    "importance": "HIGH",
    "src": [
+    "s2",
     "s3",
     "s4",
-    "s2"
+    "s5"
    ]
   },
   {
-   "title": "Nvidia 신용등급 AA- 하향(전망 부정적)과 규제 준법 의혹",
-   "detail": "S&P가 경영진 감독 미흡과 수출 준법 조사를 이유로 한 단계 낮췄다. 주가는 +4.36% 반등했다.",
+   "title": "미중 휴전 연장과 법안 충돌 가능성",
+   "detail": "휴전은 7/10까지 늘었지만 중국의 기존 희토류 유예 통지는 1/10까지로 알려져 혼선이 있다. 미 당국자는 법안이 연장 결정에 영향을 주지 않았다고 했다.",
    "tag": "신규",
    "trend": "up",
    "importance": "MEDIUM",
    "src": [
-    "s5",
-    "s1"
+    "s2",
+    "s3"
    ]
   },
   {
-   "title": "Anthropic 편입 후 변동성과 락업 물량",
-   "detail": "상장가 대비 약 66% 높은 수준이며 급등락이 이어진다. 1/5 추가 물량이 수급 변수다.",
-   "tag": "지속",
+   "title": "반도체 vs 메가캡 차별화",
+   "detail": "조기 마감일 반도체는 하락하고 빅테크가 지수를 지탱했다. 법안이 공식화되면 반도체 부담이 먼저 반영될 수 있다.",
+   "tag": "신규",
    "trend": "steady",
    "importance": "MEDIUM",
    "src": [
-    "s1",
-    "s4"
+    "s2",
+    "s6"
    ]
   },
   {
-   "title": "중동 유가: 호르무즈 피격과 이란전 발언에 출렁",
-   "detail": "유조선 피격이면 급등, 군사행동 축소 시사면 하락하는 구조가 반복된다.",
+   "title": "중동·유가: 트럼프 \"이란 공격 계획 당장 없다\"",
+   "detail": "원유가 80.65달러 안팎으로 약 -0.8%였다(해당 기사는 WTI 여부를 표기하지 않음).",
    "tag": "지속",
    "trend": "down",
-   "importance": "MEDIUM",
+   "importance": "LOW",
    "src": [
-    "s1",
-    "s4",
-    "s5"
+    "s6"
    ]
   }
  ],
  "risks": [
   {
    "title": "10년물 5% 안착과 Fed 추가 인상",
-   "detail": "근원 PCE 3.4%와 1월 인상 확률 82.7%가 금리 상단을 누른다. 장기금리가 더 오르면 고평가 기술주 부담이 커진다.",
-   "watch": "10년물 5% 유지 여부, CME FedWatch 1월 인상 확률",
+   "detail": "12/9 점도표에서 18명 중 17명이 추가 2회 이상 인상을 예상했다. PIMCO는 1월과 3월 25bp 인상 가능성을 본다.",
+   "watch": "1/8 고용보고서, 1월 FOMC",
    "importance": "HIGH",
    "src": [
-    "s1",
+    "s7",
+    "s8",
     "s2"
    ]
   },
   {
-   "title": "소비·주택 둔화",
-   "detail": "소비자신뢰 92.2(예상 102), 11월 신규주택 판매 56.2만 채로 4년 만의 최저. KB Home은 부진했다.",
-   "watch": "다음 소비·고용 지표와 주택업체 실적",
-   "importance": "MEDIUM",
+   "title": "중국 희토류 수출통제 확대",
+   "detail": "법안 서명 시 베이징이 광범위한 희토류 통제를 꺼낼 수 있다는 관측이 있다. 아직 구체 조치는 발표되지 않았다.",
+   "watch": "트럼프 서명 시점과 중국 상무부 발표",
+   "importance": "HIGH",
    "src": [
-    "s5",
-    "s1"
-   ]
-  },
-  {
-   "title": "중국 보복과 희토류 수출 제한 확대",
-   "detail": "중국이 희토류 수출 제한 확대를 검토한다는 보도가 있고, 트럼프는 서명 시 대중 무역 진전이 끝날 수 있다고 경고했다.",
-   "watch": "트럼프 서명·거부 결정(10일 시한), 중국 상무부 대응",
-   "importance": "MEDIUM",
-   "src": [
+    "s2",
     "s3",
-    "s2"
+    "s4"
+   ]
+  },
+  {
+   "title": "동맹 반발과 장비 공급망",
+   "detail": "EU 집행위가 법 시행에 반대 의사를 밝혔고 네덜란드도 동맹 규제 조항에 반대한다. ASML의 중국 매출 비중은 약 20%이며 JPMorgan은 약 10% 매출 감소를 추정했다(11월).",
+   "watch": "EU·네덜란드 대응, 시행 세부 규정",
+   "importance": "MEDIUM",
+   "src": [
+    "s5"
    ]
   }
  ],
- "flow": "Neutral 유지: 칩 규제 충격 뒤 S&P +0.82%로 반등했지만 근원 PCE 3.4%·10년물 5.03%·1월 인상 82.7%와 법안 서명 불확실성이 남았다.",
+ "flow": "Neutral 유지: 미중 휴전 연장·메가캡 강세로 S&P +0.7%(7,430.93)였지만, 트럼프의 칩법 서명 시사·중국 희토류 보복 우려와 10년물 5.03%가 남았다.",
  "sources": [
   {
    "id": "s1",
-   "title": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges",
-   "publisher": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-   "date": "2026-12-23",
+   "title": "Stocks end the Christmas Eve half-day higher: Dow gains 433 points to 50,539 on the China truce",
+   "publisher": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026",
+   "date": "2026-12-24",
    "tier": "언론"
   },
   {
    "id": "s2",
-   "title": "Stock Market Today: Dow, S&P 500 Edge Up as Oil Slides 3.5%",
-   "publisher": "JournalArta",
-   "url": "https://journalarta.com/en/2026/12/24/stock-market-today-dow-and-sp-500-edge-higher-as-oil-prices-slide",
-   "date": "2026-12-23",
+   "title": "Stock Market Today Live, December 24, 2026: US Stocks Close Higher on Christmas Eve",
+   "publisher": "StockTitan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
+   "date": "2026-12-24",
    "tier": "집계"
   },
   {
    "id": "s3",
-   "title": "Trump warns that chips bill passed unanimously by the House could drive down stocks",
-   "publisher": "Fox Business",
-   "url": "https://www.foxbusiness.com/politics/trump-warns-chips-bill-passed-unanimously-house-could-drive-down-stocks",
-   "date": "2026-12-23",
+   "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+   "publisher": "Devdiscourse(Reuters)",
+   "url": "https://www.devdiscourse.com/article/international/4024766-trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill",
+   "date": "2026-12-22",
    "tier": "언론"
   },
   {
    "id": "s4",
-   "title": "Nasdaq Drops 1.08% as Trump Signals Doubt on Chip-Export Bill",
-   "publisher": "Chip Dispatch",
-   "url": "https://chipdispatch.com/articles/nasdaq-drops-1-08-as-trump-signals-doubt-on-chip-export-bill",
-   "date": "2026-12-23",
-   "tier": "집계"
+   "title": "China vows 'resolute' countermeasures after Congress passes chip export bill",
+   "publisher": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/china-countermeasures-chip-export-controls-act/",
+   "date": "2026-12-22",
+   "tier": "언론"
   },
   {
    "id": "s5",
-   "title": "The Spread #014",
-   "publisher": "That Finance Bro",
-   "url": "https://thatfinancebro.substack.com/p/issue-014",
-   "date": "2026-12-23",
+   "title": "EU and China criticize US chip export bill awaiting Trump's signature",
+   "publisher": "Let's Data Science",
+   "url": "https://letsdatascience.com/news/eu-and-china-criticize-us-chip-export-bill-awaiting-trumps-s-3e993858",
+   "date": "2026-12-24",
    "tier": "집계"
+  },
+  {
+   "id": "s6",
+   "title": "US Stocks Close Christmas Eve Higher as S&P 500 Gains 0.7% to 7,431",
+   "publisher": "The Private Banker",
+   "url": "https://leprivatebanker.com/2026/12/24/us-stocks-close-christmas-eve-higher-as-sp-500-gains-0-7-to-7431-and-tech-rebound-extends-with-all-11-sectors-up/",
+   "date": "2026-12-24",
+   "tier": "언론"
+  },
+  {
+   "id": "s7",
+   "title": "Fed Chair Kevin Warsh downplays stock market concerns and reiterates 2% inflation goal",
+   "publisher": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/fed-signals-rate-hikes-2027/",
+   "date": "2026-12-09",
+   "tier": "언론"
+  },
+  {
+   "id": "s8",
+   "title": "A Hawkish Fed Meets a Peaking Economy?",
+   "publisher": "PIMCO(Advisor Perspectives)",
+   "url": "https://www.advisorperspectives.com/commentaries/2026/12/10/hawkish-fed-meets-peaking-economy?topic=energy",
+   "date": "2026-12-10",
+   "tier": "리서치"
   }
  ],
- "date": "2026-12-24",
- "generated_at": "2026-12-24T06:26:19+09:00"
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T06:26:05+09:00"
 }
