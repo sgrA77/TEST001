@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26 00:15 KST",
+ "updated_at": "2026-12-26 05:37 KST",
  "warnings": [
   "MACRO Korea Policy Rate ← bis:KR 실패: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.KR+JP+US?detail=dataonly&format=csv&startPeriod=2024-03-31",
   "MACRO Korea Policy Rate 전체 실패 → 캐시/static 사용",
@@ -7,6 +7,10 @@
   "MACRO US Policy Rate 전체 실패 → 캐시/static 사용",
   "MACRO Japan Policy Rate ← bis:JP 실패: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.KR+JP+US?detail=dataonly&format=csv&startPeriod=2024-03-31",
   "MACRO Japan Policy Rate 전체 실패 → 캐시/static 사용",
+  "MACRO HY Spread ← fred:BAMLH0A0HYM2 실패: FRED 실패 → BAMLH0A0HYM2: HTTPError 401 Client Error: Unauthorized for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLH0A0H | BAMLH0A0HYM2: 연결 실패 ReadTimeout | BAMLH0A0H",
+  "MACRO HY Spread 전체 실패 → 캐시/static 사용",
+  "MACRO BBB Spread ← fred:BAMLC0A4CBBB 실패: FRED 실패 → BAMLC0A4CBBB: HTTPError 401 Client Error: Unauthorized for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLC0A4C | BAMLC0A4CBBB: 연결 실패 ReadTimeout | BAMLC0A4",
+  "MACRO BBB Spread 전체 실패 → 캐시/static 사용",
   "IPO 일정 자동 수집 실패 (MANUAL_EVENTS 로 직접 추가 가능): HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)"
  ],
  "macro": {
@@ -22,7 +26,7 @@
     "suffix": "T"
    },
    "USD/KRW": {
-    "value": 1342.14,
+    "value": 1332.86,
     "prev_month": 1331.47,
     "prev_year": 1437.91,
     "prev_2year": 1467.39,
@@ -133,7 +137,8 @@
     "prev_2year": 2.92,
     "prev_day": 3.58,
     "kind": "pp",
-    "suffix": "%"
+    "suffix": "%",
+    "stale": true
    },
    "BBB Spread": {
     "value": 1.21,
@@ -142,7 +147,8 @@
     "prev_2year": 1.02,
     "prev_day": 1.22,
     "kind": "pp",
-    "suffix": "%"
+    "suffix": "%",
+    "stale": true
    }
   }
  },
@@ -725,9 +731,9 @@
     "ticker": "BTC-USD",
     "theme": "Crypto",
     "currency": "USD",
-    "price": 49210.24,
+    "price": 49320.66,
     "prev_day": 49187.4961,
-    "turnover": 33700421632,
+    "turnover": 27117049856,
     "prev_month": 59535.6602,
     "prev_year": 87508.8281,
     "prev_2year": 93429.2031
