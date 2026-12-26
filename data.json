@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26 15:35 KST",
+ "updated_at": "2026-12-26 22:41 KST",
  "warnings": [
   "MACRO Korea Policy Rate ← bis:KR 실패: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.KR+JP+US?detail=dataonly&format=csv&startPeriod=2024-03-31",
   "MACRO Korea Policy Rate 전체 실패 → 캐시/static 사용",
@@ -725,9 +725,9 @@
     "ticker": "BTC-USD",
     "theme": "Crypto",
     "currency": "USD",
-    "price": 48927.29,
-    "prev_day": 49187.4961,
-    "turnover": 26240212992,
+    "price": 49324.46,
+    "prev_day": 49856.1289,
+    "turnover": 18824534016,
     "prev_month": 59535.6602,
     "prev_year": 87508.8281,
     "prev_2year": 93429.2031
