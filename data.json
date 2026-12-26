@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26 05:37 KST",
+ "updated_at": "2026-12-26 09:33 KST",
  "warnings": [
   "MACRO Korea Policy Rate ← bis:KR 실패: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.KR+JP+US?detail=dataonly&format=csv&startPeriod=2024-03-31",
   "MACRO Korea Policy Rate 전체 실패 → 캐시/static 사용",
@@ -7,10 +7,6 @@
   "MACRO US Policy Rate 전체 실패 → 캐시/static 사용",
   "MACRO Japan Policy Rate ← bis:JP 실패: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.KR+JP+US?detail=dataonly&format=csv&startPeriod=2024-03-31",
   "MACRO Japan Policy Rate 전체 실패 → 캐시/static 사용",
-  "MACRO HY Spread ← fred:BAMLH0A0HYM2 실패: FRED 실패 → BAMLH0A0HYM2: HTTPError 401 Client Error: Unauthorized for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLH0A0H | BAMLH0A0HYM2: 연결 실패 ReadTimeout | BAMLH0A0H",
-  "MACRO HY Spread 전체 실패 → 캐시/static 사용",
-  "MACRO BBB Spread ← fred:BAMLC0A4CBBB 실패: FRED 실패 → BAMLC0A4CBBB: HTTPError 401 Client Error: Unauthorized for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLC0A4C | BAMLC0A4CBBB: 연결 실패 ReadTimeout | BAMLC0A4",
-  "MACRO BBB Spread 전체 실패 → 캐시/static 사용",
   "IPO 일정 자동 수집 실패 (MANUAL_EVENTS 로 직접 추가 가능): HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)"
  ],
  "macro": {
@@ -26,11 +22,11 @@
     "suffix": "T"
    },
    "USD/KRW": {
-    "value": 1332.86,
+    "value": 1332.78,
     "prev_month": 1331.47,
     "prev_year": 1437.91,
     "prev_2year": 1467.39,
-    "prev_day": 1336.25,
+    "prev_day": 1336.33,
     "kind": "pct"
    },
    "USD/JPY": {
@@ -38,7 +34,7 @@
     "prev_month": 159.561,
     "prev_year": 156.413,
     "prev_2year": 156.995,
-    "prev_day": 161.809,
+    "prev_day": 161.609,
     "kind": "pct"
    }
   },
@@ -137,8 +133,7 @@
     "prev_2year": 2.92,
     "prev_day": 3.58,
     "kind": "pp",
-    "suffix": "%",
-    "stale": true
+    "suffix": "%"
    },
    "BBB Spread": {
     "value": 1.21,
@@ -147,8 +142,7 @@
     "prev_2year": 1.02,
     "prev_day": 1.22,
     "kind": "pp",
-    "suffix": "%",
-    "stale": true
+    "suffix": "%"
    }
   }
  },
@@ -731,9 +725,9 @@
     "ticker": "BTC-USD",
     "theme": "Crypto",
     "currency": "USD",
-    "price": 49320.66,
+    "price": 49916.08,
     "prev_day": 49187.4961,
-    "turnover": 27117049856,
+    "turnover": 25898256384,
     "prev_month": 59535.6602,
     "prev_year": 87508.8281,
     "prev_2year": 93429.2031
@@ -1055,7 +1049,7 @@
     "currency": "KRW",
     "price": 1178000.0,
     "prev_day": 1177000.0,
-    "turnover": 2283114784000.0,
+    "turnover": 2143299142000.0,
     "prev_month": 1237000.0,
     "prev_year": 651000.0,
     "prev_2year": 173900.0
