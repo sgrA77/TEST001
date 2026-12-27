@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27 10:40 KST",
+ "updated_at": "2026-12-27 16:49 KST",
  "warnings": [
   "MACRO Korea Policy Rate ← bis:KR 실패: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.KR+JP+US?detail=dataonly&format=csv&startPeriod=2024-04-01",
   "MACRO Korea Policy Rate 전체 실패 → 캐시/static 사용",
@@ -7,10 +7,6 @@
   "MACRO US Policy Rate 전체 실패 → 캐시/static 사용",
   "MACRO Japan Policy Rate ← bis:JP 실패: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.KR+JP+US?detail=dataonly&format=csv&startPeriod=2024-04-01",
   "MACRO Japan Policy Rate 전체 실패 → 캐시/static 사용",
-  "MACRO HY Spread ← fred:BAMLH0A0HYM2 실패: FRED 실패 → BAMLH0A0HYM2: HTTPError 401 Client Error: Unauthorized for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLH0A0H | BAMLH0A0HYM2: 연결 실패 ReadTimeout | BAMLH0A0H",
-  "MACRO HY Spread 전체 실패 → 캐시/static 사용",
-  "MACRO BBB Spread ← fred:BAMLC0A4CBBB 실패: FRED 실패 → BAMLC0A4CBBB: HTTPError 401 Client Error: Unauthorized for url: https://r.jina.ai/https://fred.stlouisfed.org/data/BAMLC0A4C | BAMLC0A4CBBB: 연결 실패 ReadTimeout | BAMLC0A4",
-  "MACRO BBB Spread 전체 실패 → 캐시/static 사용",
   "IPO 일정 자동 수집 실패 (MANUAL_EVENTS 로 직접 추가 가능): HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)"
  ],
  "macro": {
@@ -137,8 +133,7 @@
     "prev_2year": 2.92,
     "prev_day": 3.58,
     "kind": "pp",
-    "suffix": "%",
-    "stale": true
+    "suffix": "%"
    },
    "BBB Spread": {
     "value": 1.21,
@@ -147,8 +142,7 @@
     "prev_2year": 1.02,
     "prev_day": 1.22,
     "kind": "pp",
-    "suffix": "%",
-    "stale": true
+    "suffix": "%"
    }
   }
  },
@@ -731,9 +725,9 @@
     "ticker": "BTC-USD",
     "theme": "Crypto",
     "currency": "USD",
-    "price": 49241.73,
-    "prev_day": 49856.1289,
-    "turnover": 14992307200,
+    "price": 49509.35,
+    "prev_day": 49297.6445,
+    "turnover": 11596369920,
     "prev_month": 59535.6602,
     "prev_year": 87508.8281,
     "prev_2year": 93429.2031
@@ -742,7 +736,7 @@
     "ticker": "GC=F",
     "theme": "귀금속",
     "currency": "USD",
-    "price": 3646.7,
+    "price": 3651.5,
     "prev_day": 3618.6001,
     "turnover": null,
     "prev_month": 3665.8,
@@ -753,7 +747,7 @@
     "ticker": "SI=F",
     "theme": "귀금속",
     "currency": "USD",
-    "price": 42.753,
+    "price": 42.81,
     "prev_day": 41.461,
     "turnover": null,
     "prev_month": 42.918,
@@ -764,7 +758,7 @@
     "ticker": "HG=F",
     "theme": "산업금속",
     "currency": "USD",
-    "price": 5.5135,
+    "price": 5.5125,
     "prev_day": 5.411,
     "turnover": null,
     "prev_month": 5.462,
@@ -1055,7 +1049,7 @@
     "currency": "KRW",
     "price": 1178000.0,
     "prev_day": 1177000.0,
-    "turnover": 2283114784000.0,
+    "turnover": 2143299142000.0,
     "prev_month": 1237000.0,
     "prev_year": 651000.0,
     "prev_2year": 173900.0
@@ -1066,7 +1060,7 @@
     "currency": "KRW",
     "price": 183700.0,
     "prev_day": 180800.0,
-    "turnover": 2245299519100.0,
+    "turnover": 2498270033600.0,
     "prev_month": 191700.0,
     "prev_year": 119900.0,
     "prev_2year": 53200.0
@@ -1407,45 +1401,45 @@
  "gpu_rental": {
   "H100 SXM": {
    "spec": "Hopper · 80GB HBM3",
-   "price": 2.65,
-   "date": "2026-12-25",
+   "price": 2.66,
+   "date": "2026-12-26",
    "prev_day": 2.65,
-   "w1": 2.52,
-   "m1": 3.1,
-   "m3": 2.56,
+   "w1": 2.62,
+   "m1": 3.19,
+   "m3": 2.5,
    "m6": null,
    "y1": null
   },
   "H200": {
    "spec": "Hopper · 141GB HBM3e",
-   "price": 4.57,
-   "date": "2026-12-25",
-   "prev_day": 4.63,
-   "w1": 4.94,
-   "m1": 6.69,
-   "m3": 4.66,
+   "price": 4.6,
+   "date": "2026-12-26",
+   "prev_day": 4.57,
+   "w1": 5.0,
+   "m1": 6.79,
+   "m3": 4.74,
    "m6": null,
    "y1": null
   },
   "B200": {
    "spec": "Blackwell · 180GB HBM3e",
-   "price": 7.78,
-   "date": "2026-12-25",
-   "prev_day": 7.81,
-   "w1": 8.13,
-   "m1": 9.76,
-   "m3": 8.05,
+   "price": 7.76,
+   "date": "2026-12-26",
+   "prev_day": 7.78,
+   "w1": 7.98,
+   "m1": 9.78,
+   "m3": 8.09,
    "m6": null,
    "y1": null
   },
   "A100 SXM4": {
    "spec": "Ampere · 80GB HBM2e",
-   "price": 0.94,
-   "date": "2026-12-25",
-   "prev_day": 0.95,
-   "w1": 0.91,
-   "m1": 1.03,
-   "m3": 0.92,
+   "price": 0.93,
+   "date": "2026-12-26",
+   "prev_day": 0.94,
+   "w1": 0.85,
+   "m1": 1.04,
+   "m3": 0.91,
    "m6": null,
    "y1": null
   }
@@ -1899,7 +1893,8 @@
    "2026-12-22": 2.79,
    "2026-12-23": 2.58,
    "2026-12-24": 2.65,
-   "2026-12-25": 2.65
+   "2026-12-25": 2.65,
+   "2026-12-26": 2.66
   },
   "GPU H200": {
    "2026-07-02": 4.02,
@@ -2078,7 +2073,8 @@
    "2026-12-22": 5.01,
    "2026-12-23": 4.99,
    "2026-12-24": 4.63,
-   "2026-12-25": 4.57
+   "2026-12-25": 4.57,
+   "2026-12-26": 4.6
   },
   "GPU B200": {
    "2026-07-02": 5.13,
@@ -2257,7 +2253,8 @@
    "2026-12-22": 7.86,
    "2026-12-23": 7.87,
    "2026-12-24": 7.81,
-   "2026-12-25": 7.78
+   "2026-12-25": 7.78,
+   "2026-12-26": 7.76
   },
   "GPU A100 SXM4": {
    "2026-07-02": 1.01,
@@ -2436,7 +2433,8 @@
    "2026-12-22": 0.94,
    "2026-12-23": 0.92,
    "2026-12-24": 0.95,
-   "2026-12-25": 0.94
+   "2026-12-25": 0.94,
+   "2026-12-26": 0.93
   }
  }
 }
