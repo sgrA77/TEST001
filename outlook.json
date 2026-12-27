@@ -1,10 +1,10 @@
 {
  "version": 2,
- "data_as_of": "2026-12-24 미국 장 마감(오후 1시 조기 마감)",
+ "data_as_of": "2026-12-24 미국 장 마감(12/25 휴장·12/26 주말, 신규 거래일 없음)",
  "market_view": {
   "label": "Neutral",
-  "summary": "12/24 조기 마감에서 S&P 500은 7,430.93(+0.7%), 다우 50,539.15(+0.9%), 나스닥 25,187.15(+0.6%)로 올랐고 VIX는 14.86이다. 미중 관세·희토류 휴전이 7/10까지 연장돼 상승을 이끌었으나, 트럼프가 칩 수출통제법에 서명하겠다고 밝혀 중국의 희토류 보복 가능성이 커졌다. 10년물은 약 5.03%로 금리 부담이 그대로다.",
-  "ai_line": "반도체지수(SOX) -0.90%로 메가캡(MSFT +1.4%, GOOGL +1.2%)에 뒤처졌고 Nvidia는 +0.7%였다.",
+  "summary": "12/25 휴장과 주말로 새 마감은 없고, 최근 마감(12/24 조기 마감)은 S&P 500 7,430.92(+0.71%), 다우 50,539.15(+0.86%), 나스닥 25,187.15(+0.63%)다. 주간으로는 S&P +1.78%·나스닥 +1.2%였지만 필라델피아 반도체지수는 -4.4%로 뒤처졌다. 칩 수출통제법 서명(시한 1/1)과 중국 보복, 1월 Fed 인상 기대가 이번 주 변수다.",
+  "ai_line": "주간 기준 반도체지수 -4.4%로 S&P 500(+1.78%)에 뒤처졌고, 법안은 서명 의사만 밝혀졌을 뿐 미서명 상태다.",
   "src": [
    "s1",
    "s2"
@@ -12,18 +12,8 @@
  },
  "key_changes": [
   {
-   "title": "미중 휴전 7/10로 연장: S&P +0.7%(7,430.93)·다우 +0.9%",
-   "detail": "베센트·그리어가 관세 상한과 중국 핵심광물 공급 유지를 발표했고 기존 만료일은 1/10이었다. 전 업종이 상승했고 VIX는 15.68에서 14.86으로 내렸다.",
-   "importance": "HIGH",
-   "src": [
-    "s1",
-    "s2",
-    "s6"
-   ]
-  },
-  {
-   "title": "트럼프 칩 수출통제법 서명 시사: 전날 \"We'll see\"에서 선회",
-   "detail": "NBC 인터뷰(StockTitan 인용)에서 거부권을 배제하고 곧 서명하겠다고 했다. 12/22에는 서명 여부를 답하지 않으며 \"주가를 크게 떨어뜨릴 수 있다\"고 했다.",
+   "title": "칩 수출통제법 서명 시한 1/1, 트럼프 \"서명하겠다\"(미서명)",
+   "detail": "트럼프는 12/24 NBC에서 \"문제를 일으킬 수 있는 법안이지만 서명하겠다\"고 했고, 12/25자 보도까지 서명 소식은 없다. 라이선스 거부 의무화와 위반 과징금 120만$ 상향이 담겼다.",
    "importance": "HIGH",
    "src": [
     "s2",
@@ -31,172 +21,149 @@
    ]
   },
   {
-   "title": "반도체 상대 약세: SOX -0.90%, 메가캡 강세",
-   "detail": "Nvidia +0.7%, AMD는 장중 -1.33%(종가 미확인)였다. 마이크로소프트 +1.4%, 알파벳 +1.2%, 애플 +0.95%가 지수를 이끌었다.",
-   "importance": "MEDIUM",
+   "title": "중국, 광범위한 희토류 제한 검토 보도: 외교부 \"resolute countermeasures\"",
+   "detail": "로이터(TechTimes 인용)는 베이징이 전면 금지까지 포함한 희토류 제한을 검토한다고 전했다. 미중 휴전 연장은 수출통제를 포함하지 않는다고 미 당국자가 밝혔다.",
+   "importance": "HIGH",
    "src": [
     "s2",
-    "s6"
+    "s3"
    ]
   },
   {
-   "title": "10년물 약 5.03%로 5% 상회 지속",
-   "detail": "11월 근원 PCE 3.4%와 12/9 Fed 25bp 인상(4.00~4.25%) 이후에도 장기금리가 내리지 않았다.",
+   "title": "반도체 주간 -4.4% vs S&P +1.78%: 차별화 확인",
+   "detail": "12/24 주간 마감 기준이며 Nvidia는 당일 +0.7%였다. 거래량은 20일 평균(186억 주)의 약 절반(104억 주)이었다.",
    "importance": "MEDIUM",
    "src": [
-    "s1",
-    "s6",
-    "s8"
+    "s1"
+   ]
+  },
+  {
+   "title": "유가 Brent 90.80달러·WTI 80.93달러: 이란 공습 우려 완화에도 후티·호르무즈 공격 지속",
+   "detail": "12/23 -3% 이상 하락 뒤 12/24 보합권이다. 트럼프가 \"즉각적 계획 없다\"고 했으나 후티의 사우디 시설 공격 주장과 오만 앞바다 유조선 피격이 이어졌다.",
+   "importance": "MEDIUM",
+   "src": [
+    "s5",
+    "s6"
    ]
   }
  ],
  "issues": [
   {
-   "title": "대중 칩 수출통제법: 서명 임박, 중국 보복 예고",
-   "detail": "상원 만장일치·하원 331-0으로 통과했고 트럼프가 서명 의사를 밝혔다. 중국 외교부는 \"resolute measures\"를 예고했으며 베이징이 광범위한 희토류 수출통제를 검토한다는 보도가 있다.",
+   "title": "대중 칩 수출통제법 서명과 중국 보복",
+   "detail": "상원 만장일치·하원 331-0 통과, 시행 시 ASML·도쿄일렉트론에 150일 내 정렬 시한이 걸린다. 중국 상무부는 \"국가안보 개념 확대\"라 비판했다.",
    "tag": "지속",
    "trend": "up",
    "importance": "HIGH",
-   "src": [
-    "s2",
-    "s3",
-    "s4",
-    "s5"
-   ]
-  },
-  {
-   "title": "미중 휴전 연장과 법안 충돌 가능성",
-   "detail": "휴전은 7/10까지 늘었지만 중국의 기존 희토류 유예 통지는 1/10까지로 알려져 혼선이 있다. 미 당국자는 법안이 연장 결정에 영향을 주지 않았다고 했다.",
-   "tag": "신규",
-   "trend": "up",
-   "importance": "MEDIUM",
    "src": [
     "s2",
     "s3"
    ]
   },
   {
-   "title": "반도체 vs 메가캡 차별화",
-   "detail": "조기 마감일 반도체는 하락하고 빅테크가 지수를 지탱했다. 법안이 공식화되면 반도체 부담이 먼저 반영될 수 있다.",
-   "tag": "신규",
+   "title": "금리: 10년물 5%대와 1월 인상 기대",
+   "detail": "10년물은 12/21 5.00%였고 시장은 1월 25bp 인상을 대체로 가격에 반영했다. 12/23 지표는 끈질긴 물가를 시사했다.",
+   "tag": "지속",
    "trend": "steady",
-   "importance": "MEDIUM",
+   "importance": "HIGH",
    "src": [
-    "s2",
-    "s6"
+    "s1",
+    "s4"
    ]
   },
   {
-   "title": "중동·유가: 트럼프 \"이란 공격 계획 당장 없다\"",
-   "detail": "원유가 80.65달러 안팎으로 약 -0.8%였다(해당 기사는 WTI 여부를 표기하지 않음).",
+   "title": "중동·유가",
+   "detail": "Brent 약 90.8달러로 연간 약 +48% 흐름이다. 공습 우려는 줄었으나 \"잠재 공급 위험은 남아 있다\"(Energy Aspects).",
    "tag": "지속",
    "trend": "down",
-   "importance": "LOW",
+   "importance": "MEDIUM",
    "src": [
+    "s5",
     "s6"
    ]
   }
  ],
  "risks": [
   {
-   "title": "10년물 5% 안착과 Fed 추가 인상",
-   "detail": "12/9 점도표에서 18명 중 17명이 추가 2회 이상 인상을 예상했다. PIMCO는 1월과 3월 25bp 인상 가능성을 본다.",
-   "watch": "1/8 고용보고서, 1월 FOMC",
+   "title": "Fed 추가 인상과 10년물 재상승",
+   "detail": "시장은 2027년 2회 인상을 가격에 반영한다(JPMorgan). 10년물 고점은 10월 5.36%였다.",
+   "watch": "1/8 12월 고용보고서, 1/13 CPI, 1월 FOMC",
    "importance": "HIGH",
    "src": [
-    "s7",
-    "s8",
-    "s2"
-   ]
-  },
-  {
-   "title": "중국 희토류 수출통제 확대",
-   "detail": "법안 서명 시 베이징이 광범위한 희토류 통제를 꺼낼 수 있다는 관측이 있다. 아직 구체 조치는 발표되지 않았다.",
-   "watch": "트럼프 서명 시점과 중국 상무부 발표",
-   "importance": "HIGH",
-   "src": [
-    "s2",
-    "s3",
     "s4"
    ]
   },
   {
-   "title": "동맹 반발과 장비 공급망",
-   "detail": "EU 집행위가 법 시행에 반대 의사를 밝혔고 네덜란드도 동맹 규제 조항에 반대한다. ASML의 중국 매출 비중은 약 20%이며 JPMorgan은 약 10% 매출 감소를 추정했다(11월).",
-   "watch": "EU·네덜란드 대응, 시행 세부 규정",
+   "title": "중국 희토류 전면 제한",
+   "detail": "아직 발표된 조치는 없고 검토 보도 단계다. 현실화하면 휴전 합의와 반도체 공급망에 직격이다.",
+   "watch": "트럼프 서명(시한 1/1)과 중국 상무부 발표",
+   "importance": "HIGH",
+   "src": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "title": "걸프 에너지 인프라 공격 확산",
+   "detail": "후티가 사우디 Jazan 항·Uthmaniyah 가스 플랜트·Aramco 시설 공격을 주장했고 쿠웨이트가 드론 공격에 대응했다(후티 주장은 사우디 측 미확인).",
+   "watch": "호르무즈 해상 피격, 유가 급등 여부",
    "importance": "MEDIUM",
    "src": [
-    "s5"
+    "s5",
+    "s6"
    ]
   }
  ],
- "flow": "Neutral 유지: 미중 휴전 연장·메가캡 강세로 S&P +0.7%(7,430.93)였지만, 트럼프의 칩법 서명 시사·중국 희토류 보복 우려와 10년물 5.03%가 남았다.",
+ "flow": "Neutral 유지: 새 마감 없이 휴장 주간이 지났고, 칩법 서명(1/1 시한)·중국 희토류 보복 검토·1월 Fed 인상 기대가 남아 방향 확신은 이르다.",
  "sources": [
   {
    "id": "s1",
-   "title": "Stocks end the Christmas Eve half-day higher: Dow gains 433 points to 50,539 on the China truce",
-   "publisher": "The Company Chronicle",
-   "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026",
+   "title": "Wall Street ends higher on Christmas Eve on trade truce",
+   "publisher": "Spokesman-Review(Reuters)",
+   "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
    "date": "2026-12-24",
    "tier": "언론"
   },
   {
    "id": "s2",
-   "title": "Stock Market Today Live, December 24, 2026: US Stocks Close Higher on Christmas Eve",
-   "publisher": "StockTitan",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
-   "date": "2026-12-24",
-   "tier": "집계"
-  },
-  {
-   "id": "s3",
-   "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
-   "publisher": "Devdiscourse(Reuters)",
-   "url": "https://www.devdiscourse.com/article/international/4024766-trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill",
-   "date": "2026-12-22",
+   "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/amp/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+   "date": "2026-12-25",
    "tier": "언론"
   },
   {
+   "id": "s3",
+   "title": "Trump will sign AI chip export law; China truce extension leaves curbs outside deal",
+   "publisher": "TechTimes",
+   "url": "https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs-outside-deal.htm",
+   "date": "2026-12-25",
+   "tier": "집계"
+  },
+  {
    "id": "s4",
-   "title": "China vows 'resolute' countermeasures after Congress passes chip export bill",
-   "publisher": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/china-countermeasures-chip-export-controls-act/",
-   "date": "2026-12-22",
+   "title": "Bond traders look beyond holidays and expect testing January",
+   "publisher": "Advisor Perspectives(Bloomberg)",
+   "url": "https://www.advisorperspectives.com/articles/2026/12/21/bond-traders-beyond-holidays-expect-testing-january",
+   "date": "2026-12-21",
    "tier": "언론"
   },
   {
    "id": "s5",
-   "title": "EU and China criticize US chip export bill awaiting Trump's signature",
-   "publisher": "Let's Data Science",
-   "url": "https://letsdatascience.com/news/eu-and-china-criticize-us-chip-export-bill-awaiting-trumps-s-3e993858",
-   "date": "2026-12-24",
-   "tier": "집계"
+   "title": "Brent steadies at US$90.80 a barrel on Christmas Eve",
+   "publisher": "Nation Thailand(Reuters)",
+   "url": "https://www.nationthailand.com/news/world/40075037",
+   "date": "2026-12-25",
+   "tier": "언론"
   },
   {
    "id": "s6",
-   "title": "US Stocks Close Christmas Eve Higher as S&P 500 Gains 0.7% to 7,431",
-   "publisher": "The Private Banker",
-   "url": "https://leprivatebanker.com/2026/12/24/us-stocks-close-christmas-eve-higher-as-sp-500-gains-0-7-to-7431-and-tech-rebound-extends-with-all-11-sectors-up/",
-   "date": "2026-12-24",
+   "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+   "publisher": "bdnews24(Reuters)",
+   "url": "https://bdnews24.com/business/8wk2b5grbk",
+   "date": "2026-12-25",
    "tier": "언론"
-  },
-  {
-   "id": "s7",
-   "title": "Fed Chair Kevin Warsh downplays stock market concerns and reiterates 2% inflation goal",
-   "publisher": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/fed-signals-rate-hikes-2027/",
-   "date": "2026-12-09",
-   "tier": "언론"
-  },
-  {
-   "id": "s8",
-   "title": "A Hawkish Fed Meets a Peaking Economy?",
-   "publisher": "PIMCO(Advisor Perspectives)",
-   "url": "https://www.advisorperspectives.com/commentaries/2026/12/10/hawkish-fed-meets-peaking-economy?topic=energy",
-   "date": "2026-12-10",
-   "tier": "리서치"
   }
  ],
- "date": "2026-12-25",
- "generated_at": "2026-12-25T06:26:05+09:00"
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T06:25:56+09:00"
 }
