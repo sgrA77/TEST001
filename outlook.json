@@ -1,10 +1,10 @@
 {
  "version": 2,
- "data_as_of": "2026-12-24 미국 장 마감(12/25 휴장·12/26 주말, 신규 거래일 없음)",
+ "data_as_of": "2026-12-28 미국 장 마감 전 오후 거래(AP, 최종 종가 미확인)",
  "market_view": {
   "label": "Neutral",
-  "summary": "12/25 휴장과 주말로 새 마감은 없고, 최근 마감(12/24 조기 마감)은 S&P 500 7,430.92(+0.71%), 다우 50,539.15(+0.86%), 나스닥 25,187.15(+0.63%)다. 주간으로는 S&P +1.78%·나스닥 +1.2%였지만 필라델피아 반도체지수는 -4.4%로 뒤처졌다. 칩 수출통제법 서명(시한 1/1)과 중국 보복, 1월 Fed 인상 기대가 이번 주 변수다.",
-  "ai_line": "주간 기준 반도체지수 -4.4%로 S&P 500(+1.78%)에 뒤처졌고, 법안은 서명 의사만 밝혀졌을 뿐 미서명 상태다.",
+  "summary": "12/28 오후 거래에서 S&P 500 -0.2%, 나스닥 -0.4%, 다우 -0.1% 미만으로 2주 연속 상승 뒤 숨 고르기다. 트럼프가 칩 수출통제법에 서명하지 않되 거부권도 쓰지 않겠다고 밝혀 1/1 자동 발효가 유력하고, 미국의 쿠바 공습과 외교 단절이 겹쳤다. 10년물 5.03%와 1월 Fed 인상 기대가 남아 방향 확신은 이르다.",
+  "ai_line": "칩법 발효 유력으로 Micron -2%·Nvidia -0.5%·AMD -0.6%(오후 거래), 중국 보복 가능성이 반도체의 핵심 변수.",
   "src": [
    "s1",
    "s2"
@@ -12,8 +12,8 @@
  },
  "key_changes": [
   {
-   "title": "칩 수출통제법 서명 시한 1/1, 트럼프 \"서명하겠다\"(미서명)",
-   "detail": "트럼프는 12/24 NBC에서 \"문제를 일으킬 수 있는 법안이지만 서명하겠다\"고 했고, 12/25자 보도까지 서명 소식은 없다. 라이선스 거부 의무화와 위반 과징금 120만$ 상향이 담겼다.",
+   "title": "트럼프 \"칩법 서명 안 함\"이나 거부권도 안 씀: 1/1 자동 발효 유력",
+   "detail": "12/24 \"서명하겠다\"에서 12/27 \"서명하지 않되 이 잘못된 법안이 진행되도록 허용\"으로 바뀌었다. 의회가 1/3까지 회기라 pocket veto는 불가하고, 법안은 상원 만장일치·하원 331-0 통과였다.",
    "importance": "HIGH",
    "src": [
     "s2",
@@ -21,36 +21,26 @@
    ]
   },
   {
-   "title": "중국, 광범위한 희토류 제한 검토 보도: 외교부 \"resolute countermeasures\"",
-   "detail": "로이터(TechTimes 인용)는 베이징이 전면 금지까지 포함한 희토류 제한을 검토한다고 전했다. 미중 휴전 연장은 수출통제를 포함하지 않는다고 미 당국자가 밝혔다.",
-   "importance": "HIGH",
-   "src": [
-    "s2",
-    "s3"
-   ]
-  },
-  {
-   "title": "반도체 주간 -4.4% vs S&P +1.78%: 차별화 확인",
-   "detail": "12/24 주간 마감 기준이며 Nvidia는 당일 +0.7%였다. 거래량은 20일 평균(186억 주)의 약 절반(104억 주)이었다.",
+   "title": "미국, 쿠바 드론·미사일 시설 공습: 쿠바 외교 단절 선언",
+   "detail": "트럼프는 아바나항 군사시설·조선소를 파괴했다고 밝혔고, 쿠바는 잔여 외교관계를 끊고 미국 외교관 퇴거를 명령했다. 크루즈주 -1.9~3.6%, 항공주 -0.7~1.3%.",
    "importance": "MEDIUM",
    "src": [
     "s1"
    ]
   },
   {
-   "title": "유가 Brent 90.80달러·WTI 80.93달러: 이란 공습 우려 완화에도 후티·호르무즈 공격 지속",
-   "detail": "12/23 -3% 이상 하락 뒤 12/24 보합권이다. 트럼프가 \"즉각적 계획 없다\"고 했으나 후티의 사우디 시설 공격 주장과 오만 앞바다 유조선 피격이 이어졌다.",
+   "title": "칩법 여파로 반도체 약세: Micron -2%·Nvidia -0.5%, S&P -0.2%(오후)",
+   "detail": "S&P는 9월 초 이후 첫 2주 연속 상승 뒤 하락했다. 10년물은 5.03%로 직전 5.04%에서 소폭 내렸다.",
    "importance": "MEDIUM",
    "src": [
-    "s5",
-    "s6"
+    "s1"
    ]
   }
  ],
  "issues": [
   {
-   "title": "대중 칩 수출통제법 서명과 중국 보복",
-   "detail": "상원 만장일치·하원 331-0 통과, 시행 시 ASML·도쿄일렉트론에 150일 내 정렬 시한이 걸린다. 중국 상무부는 \"국가안보 개념 확대\"라 비판했다.",
+   "title": "대중 칩 수출통제법: 서명 없이 1/1 발효 유력, 중국 보복 예고",
+   "detail": "Blackwell급 최첨단 칩 대중 판매와 원격 접속을 막고 장비 수출·서비스도 제한한다. 중국 상무부는 \"단호히 대응\"을 밝혔고 희토류 제한 검토가 보도됐다.",
    "tag": "지속",
    "trend": "up",
    "importance": "HIGH",
@@ -60,42 +50,31 @@
    ]
   },
   {
-   "title": "금리: 10년물 5%대와 1월 인상 기대",
-   "detail": "10년물은 12/21 5.00%였고 시장은 1월 25bp 인상을 대체로 가격에 반영했다. 12/23 지표는 끈질긴 물가를 시사했다.",
+   "title": "금리: 10년물 5.03%, 1월 Fed 인상 기대와 12/30 의사록",
+   "detail": "12월 인상 뒤 월가는 1월 추가 인상을 예상한다. 12월 FOMC 의사록이 수요일(12/30) 공개되고 11월 고용은 6,000명 감소했다.",
    "tag": "지속",
    "trend": "steady",
    "importance": "HIGH",
    "src": [
-    "s1",
-    "s4"
+    "s1"
    ]
   },
   {
-   "title": "중동·유가",
-   "detail": "Brent 약 90.8달러로 연간 약 +48% 흐름이다. 공습 우려는 줄었으나 \"잠재 공급 위험은 남아 있다\"(Energy Aspects).",
-   "tag": "지속",
-   "trend": "down",
+   "title": "미국-쿠바 군사 충돌과 외교 단절",
+   "detail": "공습과 쿠바의 외교 단절로 지정학 변수가 중동에서 카리브해로 확장됐다. 시장 영향은 현재 여행주 약세에 한정된다.",
+   "tag": "신규",
+   "trend": "up",
    "importance": "MEDIUM",
    "src": [
-    "s5",
-    "s6"
+    "s1"
    ]
   }
  ],
  "risks": [
   {
-   "title": "Fed 추가 인상과 10년물 재상승",
-   "detail": "시장은 2027년 2회 인상을 가격에 반영한다(JPMorgan). 10년물 고점은 10월 5.36%였다.",
-   "watch": "1/8 12월 고용보고서, 1/13 CPI, 1월 FOMC",
-   "importance": "HIGH",
-   "src": [
-    "s4"
-   ]
-  },
-  {
-   "title": "중국 희토류 전면 제한",
-   "detail": "아직 발표된 조치는 없고 검토 보도 단계다. 현실화하면 휴전 합의와 반도체 공급망에 직격이다.",
-   "watch": "트럼프 서명(시한 1/1)과 중국 상무부 발표",
+   "title": "중국 희토류 광범위 수출 제한",
+   "detail": "칩법 발효 시 중국이 희토류 전면 제한 등 보복에 나설 수 있어 반도체·방산 공급망에 타격이 크다.",
+   "watch": "1/1 법 발효 전후 중국 상무부 대응 발표",
    "importance": "HIGH",
    "src": [
     "s2",
@@ -103,67 +82,51 @@
    ]
   },
   {
-   "title": "걸프 에너지 인프라 공격 확산",
-   "detail": "후티가 사우디 Jazan 항·Uthmaniyah 가스 플랜트·Aramco 시설 공격을 주장했고 쿠웨이트가 드론 공격에 대응했다(후티 주장은 사우디 측 미확인).",
-   "watch": "호르무즈 해상 피격, 유가 급등 여부",
+   "title": "Fed 추가 인상과 10년물 5%대 고착",
+   "detail": "1월 인상 기대가 이어지면 고평가 성장주 부담이 커진다. 11월 고용 감소는 경기 둔화 신호이기도 하다.",
+   "watch": "12/30 FOMC 의사록, 12/31 주간 실업수당 청구",
+   "importance": "HIGH",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "title": "쿠바 확전과 유가",
+   "detail": "공습 이후 확전 시 에너지·위험회피 변수가 될 수 있다. Brent 87.88달러(-0.4%)로 이란 전쟁 전 72달러 대비 높은 수준이다.",
+   "watch": "쿠바·미국 추가 군사 행동, Brent 추이",
    "importance": "MEDIUM",
    "src": [
-    "s5",
-    "s6"
+    "s1"
    ]
   }
  ],
- "flow": "Neutral 유지: 새 마감 없이 휴장 주간이 지났고, 칩법 서명(1/1 시한)·중국 희토류 보복 검토·1월 Fed 인상 기대가 남아 방향 확신은 이르다.",
+ "flow": "Neutral 유지: 서명 없이 발효될 칩법·쿠바 공습으로 오후 거래 S&P -0.2%·Micron -2%, 10년물 5.03%·1월 인상 기대가 남았다.",
  "sources": [
   {
    "id": "s1",
-   "title": "Wall Street ends higher on Christmas Eve on trade truce",
-   "publisher": "Spokesman-Review(Reuters)",
-   "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
-   "date": "2026-12-24",
+   "title": "US stocks lower following US strikes on Cuba, pullback in big tech stocks (AP)",
+   "publisher": "WEAU/AP",
+   "url": "https://www.weau.com/2026/12/28/us-stocks-lower-following-us-strikes-cuba-pullback-big-tech-stocks/",
+   "date": "2026-12-28",
    "tier": "언론"
   },
   {
    "id": "s2",
-   "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-   "publisher": "Al Jazeera",
-   "url": "https://www.aljazeera.com/amp/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
-   "date": "2026-12-25",
+   "title": "Trump flip-flops on chip export bill, says he won't sign it but will allow it to become law",
+   "publisher": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/27/trump-flip-flops-on-chip-export-bill-says-he-wont-sign-it-after-all-but-will-allow-it-to-become-law/",
+   "date": "2026-12-27",
    "tier": "언론"
   },
   {
    "id": "s3",
    "title": "Trump will sign AI chip export law; China truce extension leaves curbs outside deal",
-   "publisher": "TechTimes",
+   "publisher": "Tech Times",
    "url": "https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs-outside-deal.htm",
-   "date": "2026-12-25",
-   "tier": "집계"
-  },
-  {
-   "id": "s4",
-   "title": "Bond traders look beyond holidays and expect testing January",
-   "publisher": "Advisor Perspectives(Bloomberg)",
-   "url": "https://www.advisorperspectives.com/articles/2026/12/21/bond-traders-beyond-holidays-expect-testing-january",
-   "date": "2026-12-21",
-   "tier": "언론"
-  },
-  {
-   "id": "s5",
-   "title": "Brent steadies at US$90.80 a barrel on Christmas Eve",
-   "publisher": "Nation Thailand(Reuters)",
-   "url": "https://www.nationthailand.com/news/world/40075037",
-   "date": "2026-12-25",
-   "tier": "언론"
-  },
-  {
-   "id": "s6",
-   "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-   "publisher": "bdnews24(Reuters)",
-   "url": "https://bdnews24.com/business/8wk2b5grbk",
    "date": "2026-12-25",
    "tier": "언론"
   }
  ],
- "date": "2026-12-28",
- "generated_at": "2026-12-28T06:25:56+09:00"
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T06:26:21+09:00"
 }
