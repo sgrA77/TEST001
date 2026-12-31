@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29",
+ "updated": "2027-01-01",
  "window": "최근 3개월(기간 밖 항목은 표시)",
  "summary": [
   "빅테크·AI 수장은 **안전·자금 논쟁** 속 확대 기조. Apple(터너스)은 Micron과 85억$ 메모리 계약을 발표(12/16), 머스크는 AI 데이터센터 자금난을, 아모데이는 AI 위험 인식 부족을 경고.",
@@ -119,10 +119,11 @@
      "who": "아모데이",
      "org": "Anthropic",
      "stance": "신중",
-     "quote": "\"I don't think they understand the nature of these systems, that there's no one specific bug\"",
-     "date": "12/13 CBS 60 Minutes(2차 보도)",
-     "detail": "젠슨 황·저커버그 등이 AI 위험의 성격을 이해하지 못한다고 보며 안전 중시 문화를 요구(Inc.·ETV Bharat 인용).",
+     "quote": "\"even if it slows down model development\" (1월 보안 연구인력 확대 관련)",
+     "date": "12/31 (Yahoo 라이브 블로그 2차 보도)",
+     "detail": "Anthropic이 1월 보안 연구인력을 더 투입하겠다고 밝힘(모델 개발이 느려져도). 앞서 12/13 CBS 60 Minutes(2차 보도): 황·저커버그 등이 AI 위험의 성격을 이해하지 못한다고 비판.",
      "src": [
+      105,
       92,
       93
      ],
@@ -869,6 +870,11 @@
    "n": 104,
    "title": "SiliconANGLE: Trump flip-flops on chip export bill (12/27)",
    "url": "https://siliconangle.com/2026/12/27/trump-flip-flops-on-chip-export-bill-says-he-wont-sign-it-after-all-but-will-allow-it-to-become-law/"
+  },
+  {
+   "n": 105,
+   "title": "Yahoo Finance: Stock market today 12/31 (아모데이 보안 발언, 라이브 블로그 2차 보도)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
   }
  ]
 }
