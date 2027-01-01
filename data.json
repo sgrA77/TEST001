@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 07:35 KST",
+ "updated_at": "2027-01-01 12:12 KST",
  "warnings": [
   "MACRO Korea Policy Rate ← bis:KR 실패: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.KR+JP+US?detail=dataonly&format=csv&startPeriod=2024-04-06",
   "MACRO Korea Policy Rate 전체 실패 → 캐시/static 사용",
@@ -23,7 +23,7 @@
     "suffix": "T"
    },
    "USD/KRW": {
-    "value": 1330.3,
+    "value": 1330.31,
     "prev_month": 1331.47,
     "prev_year": 1437.91,
     "prev_2year": 1467.39,
@@ -31,11 +31,11 @@
     "kind": "pct"
    },
    "USD/JPY": {
-    "value": 162.75,
-    "prev_month": 159.561,
-    "prev_year": 156.413,
-    "prev_2year": 156.995,
-    "prev_day": 162.736,
+    "value": 162.864,
+    "prev_month": 162.427,
+    "prev_year": 162.427,
+    "prev_2year": 156.413,
+    "prev_day": 162.427,
     "kind": "pct"
    }
   },
@@ -278,7 +278,7 @@
    "ts": 1801083600,
    "d_day": 26,
    "eps_est": 0.5039,
-   "rev_est": 29135453040,
+   "rev_est": 29134046370,
    "quarters": [
     {
      "label": "1Q2026",
@@ -501,8 +501,8 @@
    "date": "2027-02-02",
    "ts": 1801602000,
    "d_day": 32,
-   "eps_est": 2.9376,
-   "rev_est": 17056738549,
+   "eps_est": 2.9365,
+   "rev_est": 17054088220,
    "quarters": [
     {
      "label": "1Q2026",
@@ -662,7 +662,7 @@
    "ts": 1804107600,
    "d_day": 61,
    "eps_est": 3.8282,
-   "rev_est": 38800472370,
+   "rev_est": 38801644780,
    "quarters": [
     {
      "label": "1Q2026",
@@ -682,7 +682,7 @@
      "label": "3Q2026",
      "eps_est": 3.8282,
      "eps_act": 3.91,
-     "rev_est": 38800472370,
+     "rev_est": 38801644780,
      "rev_act": 35442000000
     }
    ]
@@ -726,12 +726,12 @@
     "ticker": "BTC-USD",
     "theme": "Crypto",
     "currency": "USD",
-    "price": 49480.87,
+    "price": 49244.34,
     "prev_day": 49938.2031,
-    "turnover": 29491128320,
-    "prev_month": 59535.6602,
-    "prev_year": 87508.8281,
-    "prev_2year": 93429.2031
+    "turnover": 24449251328,
+    "prev_month": 49938.2031,
+    "prev_year": 49938.2031,
+    "prev_2year": 87508.8281
    },
    "Gold": {
     "ticker": "GC=F",
@@ -1273,7 +1273,7 @@
     "currency": "USD",
     "price": 324.49,
     "prev_day": 331.14,
-    "turnover": 473549349.0,
+    "turnover": 476822804.0,
     "prev_month": 330.46,
     "prev_year": 318.51,
     "prev_2year": 331.87
@@ -1514,7 +1514,7 @@
     },
     "4Q2026": {
      "eps_est": 0.50388,
-     "rev_est": 29135453040
+     "rev_est": 29134046370
     }
    },
    "AMD": {
@@ -1523,14 +1523,14 @@
      "rev_est": 13093900260
     },
     "4Q2026": {
-     "eps_est": 2.93762,
-     "rev_est": 17056738549
+     "eps_est": 2.93647,
+     "rev_est": 17054088220
     }
    },
    "AVGO": {
     "3Q2026": {
      "eps_est": 3.82818,
-     "rev_est": 38800472370
+     "rev_est": 38801644780
     },
     "4Q2026": {
      "eps_est": 4.26081,
